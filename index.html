@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="ko" data-wide>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>매일 방산소식</title>
+<style>
+  :root {
+    --ground: #F6F7F9;
+    --card: #FFFFFF;
+    --fill: #F3F4F6;
+    --text: #111214;
+    --quiet: #6B7078;
+    --faint: #9AA0A8;
+    --key: #111214;
+    --on-key: #FFFFFF;
+    --green-bg: #E7F5EE;
+    --green-fg: #146C43;
+    --blue-bg: #EBF2FE;
+    --blue-fg: #1A56B0;
+    --amber-bg: #FEF4E2;
+    --amber-fg: #9A5B00;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --ground: #101114;
+      --card: #1B1D22;
+      --fill: rgba(255,255,255,0.07);
+      --text: #F4F5F7;
+      --quiet: #B6BAC4;
+      --faint: #7E8490;
+      --key: #F4F5F7;
+      --on-key: #111214;
+      --green-bg: rgba(34,197,94,0.16);
+      --green-fg: #86EFAC;
+      --blue-bg: rgba(59,130,246,0.18);
+      --blue-fg: #93C5FD;
+      --amber-bg: rgba(245,158,11,0.18);
+      --amber-fg: #FCD34D;
+    }
+  }
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: var(--ground);
+    color: var(--text);
+    font-family: Pretendard, -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+    font-variant-numeric: tabular-nums;
+    word-break: keep-all;
+    overflow-wrap: break-word;
+    -webkit-tap-highlight-color: transparent;
+  }
+  .wrap {
+    max-width: 820px;
+    margin: 0 auto;
+    padding: 16px 16px calc(36px + env(safe-area-inset-bottom));
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+  .dates {
+    display: flex;
+    gap: 8px;
+    overflow-x: auto;
+    padding: 2px 0;
+    scrollbar-width: none;
+  }
+  .dates::-webkit-scrollbar { display: none; }
+  .date-btn {
+    appearance: none;
+    border: none;
+    min-height: 40px;
+    padding: 0 14px;
+    border-radius: 999px;
+    background: var(--card);
+    color: var(--quiet);
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    flex-shrink: 0;
+    transition: transform 120ms ease-out, opacity 120ms ease-out;
+  }
+  .date-btn.active {
+    background: var(--key);
+    color: var(--on-key);
+  }
+  .date-btn:active { transform: scale(0.97); }
+
+  .card {
+    background: var(--card);
+    border-radius: 20px;
+    padding: 20px;
+  }
+  .hero h1 {
+    margin: 0 0 8px;
+    font-size: 26px;
+    line-height: 1.2;
+    letter-spacing: -0.02em;
+    font-weight: 700;
+    text-wrap: balance;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 14px;
+    font-size: 13px;
+    color: var(--quiet);
+  }
+  .section-head {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    margin: 0 0 14px;
+    gap: 8px;
+  }
+  .section-head h2 {
+    margin: 0;
+    font-size: 18px;
+    font-weight: 700;
+    letter-spacing: -0.015em;
+  }
+  .section-head .count {
+    font-size: 13px;
+    color: var(--quiet);
+    font-weight: 500;
+  }
+  .headline-list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 11px;
+  }
+  .headline-item {
+    display: grid;
+    grid-template-columns: 24px 1fr;
+    gap: 10px;
+    align-items: start;
+    font-size: 15px;
+    line-height: 1.48;
+  }
+  .headline-num {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--quiet);
+    padding-top: 2px;
+  }
+  .cat-block + .cat-block {
+    margin-top: 20px;
+  }
+  .cat-title {
+    margin: 0 0 10px;
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--quiet);
+  }
+  .news-item {
+    padding: 13px 14px;
+    background: var(--fill);
+    border-radius: 14px;
+  }
+  .news-item + .news-item {
+    margin-top: 8px;
+  }
+  .news-title {
+    margin: 0 0 6px;
+    font-size: 15px;
+    font-weight: 700;
+    line-height: 1.4;
+  }
+  .news-summary {
+    margin: 0 0 10px;
+    font-size: 14px;
+    line-height: 1.55;
+    color: var(--quiet);
+  }
+  .link-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  .src-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    min-height: 30px;
+    padding: 4px 10px;
+    border-radius: 999px;
+    background: var(--card);
+    color: var(--text);
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 500;
+    line-height: 1.2;
+    transition: transform 120ms ease-out;
+  }
+  .src-chip:active { transform: scale(0.97); }
+  .src-name {
+    font-weight: 700;
+    color: var(--quiet);
+  }
+
+  .event-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .event-item {
+    padding: 13px 14px;
+    background: var(--fill);
+    border-radius: 14px;
+  }
+  .event-top {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 4px;
+  }
+  .event-date {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--text);
+  }
+  .tag {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 999px;
+    font-size: 11px;
+    font-weight: 700;
+  }
+  .tag-mine { background: var(--green-bg); color: var(--green-fg); }
+  .tag-kr { background: var(--blue-bg); color: var(--blue-fg); }
+  .tag-en { background: var(--amber-bg); color: var(--amber-fg); }
+  .event-name {
+    margin: 0 0 3px;
+    font-size: 15px;
+    font-weight: 700;
+    line-height: 1.38;
+  }
+  .event-name a {
+    color: inherit;
+    text-decoration: none;
+  }
+  .event-loc {
+    margin: 0 0 4px;
+    font-size: 13px;
+    color: var(--quiet);
+  }
+  .event-desc {
+    margin: 0;
+    font-size: 13px;
+    line-height: 1.48;
+    color: var(--quiet);
+  }
+
+  details summary {
+    list-style: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 44px;
+    font-size: 16px;
+    font-weight: 700;
+    user-select: none;
+  }
+  details summary::-webkit-details-marker { display: none; }
+  details summary .toggle-label {
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--quiet);
+  }
+  .raw-list {
+    margin: 12px 0 0;
+    padding: 0;
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .raw-item {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding: 10px 12px;
+    border-radius: 12px;
+    background: var(--fill);
+  }
+  .raw-meta {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 12px;
+    color: var(--quiet);
+  }
+  .raw-link {
+    color: var(--text);
+    text-decoration: none;
+    font-size: 14px;
+    line-height: 1.42;
+    font-weight: 500;
+  }
+  .footer-note {
+    text-align: center;
+    font-size: 12px;
+    color: var(--faint);
+    padding: 6px 8px 0;
+  }
+  @media (min-width: 700px) {
+    .wrap { padding: 24px 24px 48px; }
+    .hero h1 { font-size: 30px; }
+  }
+</style>
+</head>
+<body>
+<main class="wrap">
+  <nav class="dates" id="dateNav" aria-label="날짜 선택"></nav>
+  <article id="content"></article>
+  <p class="footer-note">매일 오전 06:00 KST 갱신 · 요약 전용 큐레이션 · 원문 저작권은 각 언론사에 있습니다.</p>
+</main>
+<script src="data.js"></script>
+<script>
+  const editions = window.BRIEFING_EDITIONS || [];
+  let activeIdx = 0;
+
+  function esc(str) {
+    return String(str == null ? "" : str)
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;");
+  }
+
+  function renderNav() {
+    const nav = document.getElementById("dateNav");
+    if (editions.length <= 1) {
+      nav.style.display = "none";
+      return;
+    }
+    nav.style.display = "flex";
+    nav.innerHTML = editions.map((ed, idx) =>
+      `<button class="date-btn ${idx === activeIdx ? "active" : ""}" data-idx="${idx}">${esc(ed.label)}</button>`
+    ).join("");
+    nav.querySelectorAll(".date-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        activeIdx = Number(btn.dataset.idx);
+        sessionStorage.setItem("defense_active_date", editions[activeIdx].date);
+        renderNav();
+        renderEdition(editions[activeIdx]);
+      });
+    });
+  }
+
+  function renderEdition(ed) {
+    if (!ed) return;
+    const el = document.getElementById("content");
+
+    const headlinesHtml = (ed.headlines || []).map((h, i) => `
+      <li class="headline-item">
+        <span class="headline-num">${i + 1}</span>
+        <span>${esc(h)}</span>
+      </li>
+    `).join("");
+
+    const sectionsHtml = (ed.sections || []).map(sec => `
+      <div class="cat-block">
+        <h3 class="cat-title">${esc(sec.name)}</h3>
+        ${(sec.items || []).map(item => `
+          <div class="news-item">
+            <p class="news-title">${esc(item.title)}</p>
+            <p class="news-summary">${esc(item.summary)}</p>
+            <div class="link-row">
+              ${(item.links || []).map(lk => `
+                <a class="src-chip" href="${esc(lk.url)}" target="_blank" rel="noopener noreferrer">
+                  <span class="src-name">${esc(lk.source || "원문")}</span>
+                  <span>${esc((lk.title || "").slice(0, 26))}${(lk.title || "").length > 26 ? "…" : ""}</span>
+                </a>
+              `).join("")}
+            </div>
+          </div>
+        `).join("")}
+      </div>
+    `).join("");
+
+    const eventsHtml = (ed.events || []).map(ev => `
+      <div class="event-item">
+        <div class="event-top">
+          <span class="event-date">${esc(ev.date)}</span>
+          ${ev.mine ? '<span class="tag tag-mine">원재 님 일정</span>' : ""}
+        </div>
+        <p class="event-name">${ev.url ? `<a href="${esc(ev.url)}" target="_blank" rel="noopener noreferrer">${esc(ev.name)}</a>` : esc(ev.name)}</p>
+        <p class="event-loc">${esc(ev.location)}</p>
+        <p class="event-desc">${esc(ev.desc)}</p>
+      </div>
+    `).join("");
+
+    const rawHtml = (ed.raw || []).map((r, idx) => `
+      <li class="raw-item">
+        <div class="raw-meta">
+          <span>${idx + 1}</span>
+          <span class="tag ${r.lang === "KR" ? "tag-kr" : "tag-en"}">${esc(r.lang)}</span>
+          <span>${esc(r.source || "")}</span>
+          <span>${esc(r.pub || "")}</span>
+        </div>
+        <a class="raw-link" href="${esc(r.link)}" target="_blank" rel="noopener noreferrer">${esc(r.title)}</a>
+      </li>
+    `).join("");
+
+    el.innerHTML = `
+      <div style="display:flex;flex-direction:column;gap:14px;">
+        <section class="card hero">
+          <h1>${esc(ed.title)}</h1>
+          <div class="meta">
+            <span>기준일 ${esc(ed.date)}</span>
+            <span>분석 기사 ${esc(ed.article_count)}건 (국내 ${esc(ed.kr_count)} · 해외 ${esc(ed.en_count)})</span>
+            <span>향후 60일 일정 ${esc((ed.events || []).length)}건</span>
+            <span>생성 ${esc(ed.generated_at)}</span>
+          </div>
+        </section>
+
+        <section class="card">
+          <div class="section-head">
+            <h2>오늘의 핵심 헤드라인 10선</h2>
+          </div>
+          <ol class="headline-list">${headlinesHtml}</ol>
+        </section>
+
+        <section class="card">
+          <div class="section-head">
+            <h2>분야별 주요 동향</h2>
+          </div>
+          ${sectionsHtml}
+        </section>
+
+        <section class="card">
+          <div class="section-head">
+            <h2>향후 60일 주요 방산 일정</h2>
+            <span class="count">국내·국제</span>
+          </div>
+          <div class="event-list">${eventsHtml}</div>
+        </section>
+
+        <section class="card">
+          <details>
+            <summary>
+              <span>수집 원문 전체 목록 (${esc((ed.raw || []).length)}건)</span>
+              <span class="toggle-label">펼쳐보기</span>
+            </summary>
+            <ul class="raw-list">${rawHtml}</ul>
+          </details>
+        </section>
+      </div>
+    `;
+
+    const det = el.querySelector("details");
+    const lbl = el.querySelector(".toggle-label");
+    if (det && lbl) {
+      det.addEventListener("toggle", () => {
+        lbl.textContent = det.open ? "접기" : "펼쳐보기";
+      });
+    }
+  }
+
+  const savedDate = sessionStorage.getItem("defense_active_date");
+  if (savedDate) {
+    const found = editions.findIndex(e => e.date === savedDate);
+    if (found >= 0) activeIdx = found;
+  }
+  renderNav();
+  renderEdition(editions[activeIdx]);
+</script>
+</body>
+</html>
