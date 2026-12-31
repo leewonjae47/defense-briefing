@@ -358,7 +358,7 @@ window.BRIEFING_EDITIONS = [
         "name": "SNA 2027 (미 해군 수상함 협회 연례 심포지엄)",
         "location": "미국 버지니아주 알링턴",
         "desc": "미 해군 수상전력 현대화, 함정 MRO, 해상 무인체계 및 방공·미사일 방어 논의",
-        "url": "https://www.navysna.org/national-symposium",
+        "url": "https://snanational.com/",
         "mine": false
       },
       {
@@ -394,11 +394,11 @@ window.BRIEFING_EDITIONS = [
         "mine": false
       },
       {
-        "date": "2027-02-15 ~ 02-19",
+        "date": "2027-02-08 ~ 02-12",
         "name": "Aero India 2027 (인도 국제 항공우주·방위 전시회)",
         "location": "인도 벵갈루루",
         "desc": "전투기·무인기·항공전자 및 인도 현지 공동생산 협력 논의",
-        "url": "https://www.aeroindia.gov.in/",
+        "url": "https://aeroindia.gov.in/",
         "mine": false
       }
     ],
@@ -1030,7 +1030,7 @@ window.BRIEFING_EDITIONS = [
         "name": "SNA 2027 (미 해군 수상함 협회 연례 심포지엄)",
         "location": "미국 버지니아주 알링턴",
         "desc": "미 해군 수상전력 현대화, 함정 MRO, 해상 무인체계 및 방공·미사일 방어 논의",
-        "url": "https://www.navysna.org/national-symposium",
+        "url": "https://snanational.com/",
         "mine": false
       },
       {
@@ -1066,11 +1066,11 @@ window.BRIEFING_EDITIONS = [
         "mine": false
       },
       {
-        "date": "2027-02-15 ~ 02-19",
+        "date": "2027-02-08 ~ 02-12",
         "name": "Aero India 2027 (인도 국제 항공우주·방위 전시회)",
         "location": "인도 벵갈루루",
         "desc": "전투기·무인기·항공전자 및 인도 현지 공동생산 협력 논의",
-        "url": "https://www.aeroindia.gov.in/",
+        "url": "https://aeroindia.gov.in/",
         "mine": false
       }
     ],
