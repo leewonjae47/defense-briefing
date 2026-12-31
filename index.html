@@ -59,6 +59,11 @@
     flex-direction: column;
     gap: 14px;
   }
+  .stack {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
   .dates {
     display: flex;
     gap: 8px;
@@ -86,7 +91,6 @@
     color: var(--on-key);
   }
   .date-btn:active { transform: scale(0.97); }
-
   .card {
     background: var(--card);
     border-radius: 20px;
@@ -147,9 +151,7 @@
     color: var(--quiet);
     padding-top: 2px;
   }
-  .cat-block + .cat-block {
-    margin-top: 20px;
-  }
+  .cat-block + .cat-block { margin-top: 20px; }
   .cat-title {
     margin: 0 0 10px;
     font-size: 14px;
@@ -161,9 +163,7 @@
     background: var(--fill);
     border-radius: 14px;
   }
-  .news-item + .news-item {
-    margin-top: 8px;
-  }
+  .news-item + .news-item { margin-top: 8px; }
   .news-title {
     margin: 0 0 6px;
     font-size: 15px;
@@ -201,7 +201,6 @@
     font-weight: 700;
     color: var(--quiet);
   }
-
   .event-list {
     display: flex;
     flex-direction: column;
@@ -240,10 +239,7 @@
     font-weight: 700;
     line-height: 1.38;
   }
-  .event-name a {
-    color: inherit;
-    text-decoration: none;
-  }
+  .event-name a { color: inherit; text-decoration: none; }
   .event-loc {
     margin: 0 0 4px;
     font-size: 13px;
@@ -255,7 +251,6 @@
     line-height: 1.48;
     color: var(--quiet);
   }
-
   details summary {
     list-style: none;
     cursor: pointer;
@@ -317,160 +312,231 @@
 </head>
 <body>
 <main class="wrap">
-  <nav class="dates" id="dateNav" aria-label="날짜 선택"></nav>
-  <article id="content"></article>
+  <nav class="dates" id="dateNav" aria-label="날짜 선택">
+    <button type="button" class="date-btn active" data-date="2027-01-01">01.01(금)</button><button type="button" class="date-btn" data-date="2026-12-31">12.31(목)</button>
+  </nav>
+  <article class="edition-panel" data-date="2027-01-01">
+  <div class="stack">
+    <section class="card hero">
+      <h1>01.01(금) 방산소식</h1>
+      <div class="meta">
+        <span>기준일 2027-01-01</span>
+        <span>분석 기사 44건 (국내 22 · 해외 22)</span>
+        <span>향후 60일 일정 6건</span>
+        <span>생성 2027-01-01 05:52 KST</span>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="section-head"><h2>오늘의 핵심 헤드라인 10선</h2></div>
+      <ol class="headline-list"><li class="headline-item"><span class="headline-num">1</span><span>한화에어로스페이스, 자동화 자주포 &#x27;K9A2&#x27; 개발 완료·전투용 적합 판정…3명 운용·2028년 양산</span></li>
+<li class="headline-item"><span class="headline-num">2</span><span>KAI, 공군에 KF-21 양산 8호기 인도 완료…첫해 공급 목표 100% 달성(2028년까지 40대)</span></li>
+<li class="headline-item"><span class="headline-num">3</span><span>방위사업청, 무인수색차량 블록-I 체계개발 완료…유·무인 복합전투체계 확장</span></li>
+<li class="headline-item"><span class="headline-num">4</span><span>폴란드, 현대로템 K2 전차 대대에 주야간 정찰 무인기 배치</span></li>
+<li class="headline-item"><span class="headline-num">5</span><span>KAI, 장거리 저가 타격 무인기 &#x27;루카스&#x27; 2027년 1월 첫 비행 목표</span></li>
+<li class="headline-item"><span class="headline-num">6</span><span>미 국방부, SpaceX와 28.4억 달러 수의계약…Palantir 국방 계약 급증으로 주가 사상 최고</span></li>
+<li class="headline-item"><span class="headline-num">7</span><span>RTX, 미 해군과 대규모 방산 계약 체결·튀르키예 아셀산과 2.74억 달러 유도탄 계약</span></li>
+<li class="headline-item"><span class="headline-num">8</span><span>이스라엘 아이언돔, 드론 군집·순항미사일 대응 시험 완료 및 대드론 그물망 100만㎡ 배치</span></li>
+<li class="headline-item"><span class="headline-num">9</span><span>미 국방부 &#x27;Swarm Forge&#x27;로 1인 다중 드론 통제 시험…유럽 무인전투기(CCA) 2027 가속</span></li>
+<li class="headline-item"><span class="headline-num">10</span><span>후티, 홍해 남부 해협 기뢰 부설…러시아 Kh-69 미사일서 미국산 부품 37종 식별</span></li></ol>
+    </section>
+
+    <section class="card">
+      <div class="section-head"><h2>분야별 주요 동향</h2></div>
+      <div class="cat-block"><h3 class="cat-title">정책·예산·획득</h3><div class="news-item"><p class="news-title">방사청, 무인수색차량 블록-I 체계개발 완료</p><p class="news-summary">방위사업청이 무인수색차량 블록-I 체계개발을 마치며 유·무인 복합전투체계(MUM-T) 전력화 기반을 확보했다. 지자체들도 2027년 방산혁신클러스터·경기북부 거점 육성을 신년 과제로 제시했다.</p><div class="link-row"><a class="src-chip" href="https://news.google.com/rss/articles/CBMiggFBVV95cUxQUU53UnVqd05sYUdlWHhzZlIwbi1Nc1FRbnN1N3ZxcUVBYWJGZEpwVGs1d0xjYUxGTERjTkdqQjRrMnhJd3lkUG9VZmRHcTE0cUh3UnE5dGczSEt1c0piMnVNZjBsbWxrUTVrVElkTGYydVVOTGpBblhUbXRtZDg2eFJB?oc=5"><span class="src-name">글로벌이코노믹</span><span>방위사업청, 무인수색차량 블록-I 체계개발 완료…</span></a><a class="src-chip" href="https://news.google.com/rss/articles/CBMiTkFVX3lxTE1uM2hmYmE4NFNpXzZObUQ2dERjcFFKOWlzdVhGSTNwaG5RSXhxaHdPcU1LZkNPcTljZF9ISU12WHBERDlNb3d2aHhuejZzQQ?oc=5"><span class="src-name">전자신문</span><span>[신년사]박형덕 동두천시장, &#x27;통합과 협력&#x27;…경…</span></a><a class="src-chip" href="https://news.google.com/rss/articles/CBMic0FVX3lxTE5jSE9YcHB6MFhYeGZyc1JfZ1RsRVU1ZnJuZXdoQmpCUklKVmdhOV9QMFJvVlk0QjZuMG9ZRnVxU3VWdVZhUUJ4LWNBMVNZaXpjLVB1c2hlX3JKMmpabkNkMWpnZUk0b3gyTDItNFFtRE1IdjQ?oc=5"><span class="src-name">충남일보</span><span>논산시, 방산혁신클러스터에서 세계딸기엑스포까지……</span></a></div></div><div class="news-item"><p class="news-title">미 국방부 대규모 계약 및 대중국·쿠바 안보 동향</p><p class="news-summary">미 국방부가 SpaceX에 28.4억 달러 수의계약을 부여하고 RTX의 해군 대형 계약, Palantir의 국방 매출 급증이 이어졌다. 미 정보당국은 쿠바 미사일 개발 정황을 확인하지 못했고, 중국 핵탄두 생산 둔화 배경도 주시 중이다.</p><div class="link-row"><a class="src-chip" href="https://news.google.com/rss/articles/CBMiywFBVV95cUxPYWE1SEpjT3hxZnllSEZmU1BGZVYxc25WaTA4eC1PMEdJdmd3Qm9FY0drTHUxVWstNjczVGpmT21lc2FxVjc5U0dEMGZMLVVLUnozczlDbl9iR0Y4QVdhRXpwV1RnYWlLR1hvOHZfUGtwZ0hkemtING9MQ3pGM1Y4WnBtWkl3eXBzVGJBNTN1NDhMU05mc0xfR1dCRnpkVlgxT3lERFRuSzdoSEU1MFEtYWtfYXZCdHYxTVhPZ0JIamY1VGhJSmkzemFoQQ?oc=5"><span class="src-name">Yahoo Finance</span><span>Palantir stock hits record…</span></a><a class="src-chip" href="https://news.google.com/rss/articles/CBMi1wFBVV95cUxNOUktZmdQSmhkaWVwa2NCY3hCYzFGaGhlNnYwSW1TN0hISGduRjBIRzNkLTVyNGU0NWNkWlAydGRsVEFYTG9SbjdoMjJsOUg5QTRqdHVZS0lRYXFjUnl5VG1PYWJ3WW5Ga0dMaFlLanFPdXRzOUduWXl6cjhIS0JIck8wOWVSdEpRZEhvcUdadEFVdHVXOGt6Zms0c2VGcWtQS3dEWXdJY3FMTzRRR29GNTk1T0RGQVkybWtaRERFcmtnR1RiVDdkNUlFajh5RU82eEtxWXJzTQ?oc=5"><span class="src-name">Reuters</span><span>US intelligence has not fo…</span></a><a class="src-chip" href="https://news.google.com/rss/articles/CBMixgFBVV95cUxPd2psUVFQLUUybTRmYVBzMkhaZmdkLXZGdUxZZG9lSS1tVVhob29Xd0hsQUphY1paUDN0TF93MFI3czB1LW5fWEFjQ0h4Tnc0dHhHNXF5eW50MnNuSlhYQVBWUzFYY3MyQVJEbk92TERKVTdqVi1wcS1ZLXJzdlFEbEwySExjLTc2RW9YaFItaWNFWTNMUE9aN0haWUEwRk1uNklvN0h3NmNRX3hwajdzb2Vxdms5anZHZG5RRTkwZWNHbGxPSGc?oc=5"><span class="src-name">TheStreet</span><span>RTX lands another massive …</span></a><a class="src-chip" href="https://news.google.com/rss/articles/CBMipwFBVV95cUxOLWp3ck1yTEZkbHVLVXZqYm53a1BYQUNENW56aVdScU5vMGlPd1Z5TXBZT2RmdGdyRXJYTi04YWdFTHRtSGZ2Z2gzR3J1SnBMempjcTJHdkNPWkg3ZHY3VW9jNEhjNmgyX0JiV3AwRk1SR3ZuRlQydDJWWEp4OHZuWl9BQklPaUc0ZVVUN1BHckNnak5XNXFXdC1WekFxejJnLWhCQnY0WQ?oc=5"><span class="src-name">Military.com</span><span>DoD Gave SpaceX $2.84B No-…</span></a><a class="src-chip" href="https://news.google.com/rss/articles/CBMirgFBVV95cUxQWUNtZHNSV2ZuU2E5NW5wTGVHS0hoYkkzSi1hS1VDS2NPTDR5bTR5dnVIemVBdE9HaFZYeUw1UW8yVWpBMzQzVjlaUF9ncnE0eGlrRlpMTFVfdTJQVWhEbk0wcEZ4T0VKMVFGcEdETGt6UE9zdFotUWVrTzJ5V2dMeVo5bjB6emZ1TUs4NExDSU9TOEw3em9JN2VpbWxudzhaem92UjlhM3FDVWhFX1E?oc=5"><span class="src-name">TWZ</span><span>China’s Nuclear Warhead Pr…</span></a></div></div></div>
+<div class="cat-block"><h3 class="cat-title">수출·글로벌 시장</h3><div class="news-item"><p class="news-title">폴란드 K2 대대 드론 통합·HD현대重 해양방산 현지화</p><p class="news-summary">폴란드가 현대로템 K2 전차 대대에 주야간 정찰 무인기를 배치해 기갑·무인기 결합 운용을 강화한다. HD현대중공업은 단순 수출을 넘어 설계·현지화 중심 K-해양방산 확장 전략을 가속하고 있다.</p><div class="link-row"><a class="src-chip" href="https://news.google.com/rss/articles/CBMia0FVX3lxTE5CX0NEdEJrc1hYc2J5RHVaTTN5ZUpyd1lULU9raGc2bGN2YnhXRVcwSGZMYUcxcXhfYjhoaHcyZXl3dlgtZldRNU9SSDBzM2lhcXpZMHpELUZRTXNyOVZkdHVaWFFiTmJpMDA00gFvQVVfeXFMTjJBM1pxc0JSSkQwUkw1QzBGNk9WQkdLaVdGbnpEM09zWElkQjg3cDgwazZTblM4cW1ER1Y4cENVMkJrQnVMM21PMWtUc0VlVURtTzhCSm50aUc2RldLN0VEbHV5WE81NXNuYmJXMWtN?oc=5"><span class="src-name">투데이신문</span><span>수출 넘어 설계·현지화로…HD현대重, K-해양방…</span></a><a class="src-chip" href="https://news.google.com/rss/articles/CBMia0FVX3lxTFBPY0Nhd3lxeEpWVnR2RGY1V3hNLVBxa0dMN3Jjc1JSbm44OVFOaHVaTC1MUy1fcWt1RVQ3NVhQMXBSUFJsenF4VGR1REtMVGVkaFFjTnFOSG9SLUFwWUpwZURTaks2N2l0MDUw?oc=5"><span class="src-name">한국신용신문</span><span>폴란드, 현대로템 K2 전차 대대에 주야간 정찰…</span></a></div></div><div class="news-item"><p class="news-title">튀르키예 아셀산 2.74억 달러 유도탄 계약·중동·유럽 안보 위기</p><p class="news-summary">튀르키예가 아셀산과 2억 7,400만 달러 규모 유도탄 계약을 체결했다. 홍해 남부 후티 기뢰 부설 및 리야드행 미사일 요격, 러시아 순항미사일의 NATO 영공 진입 시인 등 안보 긴장이 지속되고 있다.</p><div class="link-row"><a class="src-chip" href="https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMHNpY3NoMURZbFpWekhkZ0ZyTk9kdEdjcFJmUDJ2RVIxdFg2OF92ekRQSWp1SEJ5eVpCdjJVRkR0dzBFWW52ZlE1WEZ3UTB5WkZxeXhxbW9oemhiaGRlUjRwMDlyZkxEQThaWXp2TkVJcEN1WjRBYmxyNEtoSnpJRjh4dTlfUWNiOE4xYXFTRmJWMU1fZUdiOVFqR21hY19vbi1takREVUZ0dlEzMVRCWWd0Sl96MEI4a1YteG9WSm0?oc=5"><span class="src-name">France 24</span><span>Why Putin finally admitted…</span></a><a class="src-chip" href="https://news.google.com/rss/articles/CBMihAFBVV95cUxPOVhQeXdiOFFnMng4TEFROGJIaS1UMUdRd1JaQUNpY3ZQVWtscGVaTGdCVXR2d1NSWTBqMDVlb0t0Mm5ySHF2N3VkMV9aNmpsTHZTY0FpU3IwUjRGbk40ZmlQNXFFTmNhU043c1JMM0EyRlRkamlZcGhZZHEyLXRSYjRXa07SAYoBQVVfeXFMTkFQWTBsM1p5Q2xDeVYzbFgxNmNMYTQwN2xzQUlyZHJZdU9CZ2JibWJzcE8yNFdiM2xpRmh2ZHdOLWdYV0xLUUJ1WEpQQmJubWpyU1dsR0ZnNmpQZGprNDg4UF80eTFVYjlnOGZtcFhEZkNPUkVmTjhQa0VWMFh2bTB1eEpRNWlhWlB3?oc=5"><span class="src-name">CNBC</span><span>Houthis deploy mines at oi…</span></a><a class="src-chip" href="https://news.google.com/rss/articles/CBMiekFVX3lxTE4xN2FwTXU2c2RLMTZKbGNoSDRYdVVzQXVDVVA2M2p0UXZoNUpfMHdrLXk1d1NXbDg1RGhkeFRrd0hwakx1a2paMkZNdVliODd3dmxmMkZZX1J2RGtBYkpzY3luOHBUdXhGajR0enZzcFY5NnZ6RmlEakh3?oc=5"><span class="src-name">The Defense Post</span><span>Turkey Signs $274 Million …</span></a><a class="src-chip" href="https://news.google.com/rss/articles/CBMidEFVX3lxTE5DVm5rdDJXcUF1VElxUWpiVW5kSGJqQ1dfUGtobVN3UUlQLUNiODkzeXUxWTV4Vi1uMEFIZmd2YnZmME9NVGJOc0NJa2YwTnZWVU5MQkEzMGVFSkc1WFlWMGFrT3pKU09vM290X0hWajBCOEdk?oc=5"><span class="src-name">The Defense Post</span><span>Saudi-Led Coalition Says I…</span></a><a class="src-chip" href="https://news.google.com/rss/articles/CBMimwFBVV95cUxOZTcxdjdWbWVHRWlLaTNOSVAxdkxmTV9HTUhkcm9IR1FzTUFOZWdFdXMtd2huN2lHdEpiVVhGRG14M2UwQl9xV2N6aTBfU3BmQ3lDSVpURFFUWkE3eWYtdHZIcDFmQ0U1ZDF5X2hJNThaVHNGdm1va01qNzJVb3lTOG1HQ0h4Z2VPbTlPVVkxTzh0ZmFPQjF2dEs4Zw?oc=5"><span class="src-name">www.dukagjini.com</span><span>Why Putin acknowledged a R…</span></a></div></div></div>
+<div class="cat-block"><h3 class="cat-title">육·해·공 핵심전력</h3><div class="news-item"><p class="news-title">한화에어로스페이스 &#x27;K9A2&#x27; 개발 완료·전투용 적합 판정</p><p class="news-summary">자동화 포탑을 적용해 운용 인원을 3명으로 줄인 K9A2 자주포가 개발 완료 및 전투용 적합 판정을 받았다. 2028년 본격 양산을 목표로 추진된다.</p><div class="link-row"><a class="src-chip" href="https://news.google.com/rss/articles/CBMiZkFVX3lxTE85V3A2a0pzRnhkbFhXTTh6WVVOaks5RDBKREVKY0ktX2JpWEUzbXd5QVhsMGJ0bmllRGljWXR2emxKSklUa1l0Tkd0cDJ4enUyLVVOcV9vMGVpWUFZaDFHd2hia2NsZw?oc=5"><span class="src-name">디일렉</span><span>한화에어로스페이스, K9A2 자주포 개발 완료</span></a><a class="src-chip" href="https://news.google.com/rss/articles/CBMiaEFVX3lxTFBaaURJLXpWRVlmc0pTNDcycXp0OVhCbEVtUkRhaEZoSlpyaEE3bVIwREJiZ0Z5V0ZGQmtnWjZqYlVfdmVtVDNreHdnX0JYTVVXdTdMVW8tX29ZeGMweGdzYmZHY2NTVHNn?oc=5"><span class="src-name">자본시장뉴스</span><span>한화에어로스페이스 K9A2 적합 판정…자주포 3…</span></a><a class="src-chip" href="https://news.google.com/rss/articles/CBMibkFVX3lxTFBPMXNNdGdRSEp6SUxZRFlPclRCX1B6bS1LU0RTWFJOTFhSeC00bEk0MjRrYXJ4R2E1NnducnNVek1OMktxMW1yY1d2S1JKaWJDYTlHOEIwUGN0NC1HSkowVWREVjRaVXhVdDZOV2dn0gFzQVVfeXFMUHB0ZEp2NFdsWWFhRFViMGsxcXlIa1Jnc3RPWUNLTi1HeGhlYVlYSFgza2NyY0ZkVjBBTmFoYndsd1ExajByQU5CVFpzNjR1MTVteTNTZlZhYmJhbkdtMVZjT0tIbkZjX0FJWGxJWE8wczU4cw?oc=5"><span class="src-name">한국일보</span><span>한화에어로스페이스 &#x27;K9A2&#x27; 자주포 개발 완료…</span></a><a class="src-chip" href="https://news.google.com/rss/articles/CBMiSkFVX3lxTE5vRmp5Vi1VRHQ5MEp5dUZkR19MQW04TUdGb3A0RUlJVF9sVVhGOTJPX0V2VFQyRzZaM2hpOU91WkJBWVZGbVQ1d0NR?oc=5"><span class="src-name">국민뉴스</span><span>한화에어로스페이스, 자동화 자주포 ‘K9A2’ …</span></a><a class="src-chip" href="https://news.google.com/rss/articles/CBMia0FVX3lxTE9oaDRmNjhLVHJHZXc4VHduVUNsLUhyY3Z2VE5ZdUpOSFg1SjZVY2ktbFVLUDVZMEM0azZTQjd5UnY0RHRzQThaa2ZkVVZJSGpSUXFvMmc1bUh2RDE5dzhzMnR3d3IzQl94MEo0?oc=5"><span class="src-name">BBS불교방송</span><span>한화에어로스페이스 K9A2 자주포, 전투용 적합…</span></a></div></div><div class="news-item"><p class="news-title">KAI, KF-21 양산 1년 차 8대 인도 완료</p><p class="news-summary">한국항공우주산업(KAI)이 KF-21 양산 8호기를 공군에 인도하며 첫해 공급 목표를 100% 달성했다. 2028년까지 총 40대를 순차 인도할 계획이다.</p><div class="link-row"><a class="src-chip" href="https://news.google.com/rss/articles/CBMid0FVX3lxTE9NRzFCUV84ckJ1bDFybnNlQUpTREdlV2x2aUotR2UxNVVFdEdZOFAyeFhpMXpPaWdhN2dTcWtXUDRZVzN6ZkpoMFZXZFRfXzFVR0hTcHVCbDNNRFRVeGtVZTNJdE1jN2ZpdFVoalBLZ21sdDJtM0xJ0gF3QVVfeXFMT01HMUJRXzhyQnVsMXJuc2VBSlNER2VXbHZpSi1HZTE1VUV0R1k4UDJ4WGkxek9pZ2E3Z1Nxa1dQNFlXM3pmSmgwVldkVF9fMVVHSFNwdUJsM01EVFV4a1VlM0l0TWM3Zml0VWhqUEtnbWx0Mm0zTEk?oc=5"><span class="src-name">스트레이트뉴스</span><span>KAI, KF-21 올해 인도 목표 달성…202…</span></a><a class="src-chip" href="https://news.google.com/rss/articles/CBMiW0FVX3lxTE9mMEtJNEkySV9NOU1saVJGU3NHV0tFVkVqV21ERFpTVzh2ZmJPWVlVM1BjZ3J6Ym5WaEJ5QmJQT2p5b3F6TVU4M2ZJaE93VU5menlDUk5VRklRaVXSAWBBVV95cUxONGxUSlc0cE56c1JWOTVlU1JTOU11Rm1uTENnei0xZUZmM2FLQUhmdndtNFp0QS1WaXR6Tm0xNWRwNGF4ZGZnOElFZTNYVjd1SEhfQl9JX1MxdGRGektYT2M?oc=5"><span class="src-name">연합뉴스</span><span>KAI, 공군에 KF-21 올해 8대 인도…첫해…</span></a><a class="src-chip" href="https://news.google.com/rss/articles/CBMibkFVX3lxTE9MMnFuRDN5MktULVhRYlhTNnNLMG5QdVBBWnBJSkQzRmJSUU4zZ0lVMHlDbWVQQXgzSlNvc0VKUWJYS3FVY1FGSU5KRjRVQUYwa01rR2xxeWs5S2VNcFlnWk1hOGJDbTVKS3ZlVXp3?oc=5"><span class="src-name">아시아투데이</span><span>KAI, KF-21 양산 첫해 8대 인도 완료……</span></a><a class="src-chip" href="https://news.google.com/rss/articles/CBMicEFVX3lxTE8zdVNrRC1rcVdGeGNDLXNMdnRtaVpNMFh1OEFidXd5bm1yelhtNHRUZ2VubG14WEg4cnBBdkFvYW5ZWTRmdGVuOHBNRVh5eEduaVM4YjBxVFhuZUJRVGJiU1dXYWtOZmJFdzFycG1ib00?oc=5"><span class="src-name">코리아리포트</span><span>KAI, ‘KF-21’ 양산 8호기 공군에 인도…</span></a><a class="src-chip" href="https://news.google.com/rss/articles/CBMiUEFVX3lxTFBXbXBOMXc3N1JXYzJlOGpyZXE4NmF1RkRocFdWOUZJUmpqUTg2V3JZX091dmw0Z2g0UVZHc0lJSXVOTVY5TWlvdWJYbXZQMjl1?oc=5"><span class="src-name">문화일보</span><span>KAI “KF-21 연내 8대 공군 인도 약속 …</span></a><a class="src-chip" href="https://news.google.com/rss/articles/CBMibEFVX3lxTE1oUHZacFBpUDJSNjZUVHdnb2o5dGFjLUQySnNVNDBTR2MtRXpRdC14YU9wOGxxTDFfdmNyYUt3VkJQWVFqZjBEaE1YVnZiTnFOckE0YjJCRTlIQ3hkWGZlU0w0WXJOcEtRSmgyag?oc=5"><span class="src-name">베이비타임즈</span><span>KAI, 공군에 KF-21 8대 연내 인도 약속…</span></a></div></div></div>
+<div class="cat-block"><h3 class="cat-title">미래기술·무인·AI·우주</h3><div class="news-item"><p class="news-title">저가 장거리 타격 무인기 &#x27;루카스&#x27;·유럽 CCA·미 국방부 Swarm Forge</p><p class="news-summary">KAI의 장거리 저가 타격 무인기 &#x27;루카스&#x27;가 2027년 1월 첫 비행을 목표로 개발 중이다. 미 국방부는 1명이 몇 대의 드론을 통제할 수 있는지 검증하는 &#x27;Swarm Forge&#x27;에 착수했고 유럽의 무인전투기(CCA) 투자도 주목된다.</p><div class="link-row"><a class="src-chip" href="https://news.google.com/rss/articles/CBMiYEFVX3lxTFBCMFgyZXpTYjVkeWtHVEk0XzJiamRvRmgtUDJ5V2ZaRGdFdnlOaHNhWmtrQjJ3ckNrRks0ODBDel8yY1dQNlN4STJBUlNtRVd0by1raWFBMXZPTDh2cm1JbA?oc=5"><span class="src-name">시큐리티팩트</span><span>[2027 신무기⑪] KAI, 장거리 저가 타격…</span></a><a class="src-chip" href="https://news.google.com/rss/articles/CBMioAFBVV95cUxQa2tMa3FORFlTQUtlU2lnaGI3bkNjVWxnaWFuX0dsVnk4aFVqV0ZzM3Z2SmlNZ3BYaWw3dXJha0NSU05JVjlZTEt4akYzUnA0NWdTSjctZFlrVmdrTW0tS0lJXzVYb1J2MFJ3OC1tWUZRcDhKMVBYREd3bGJYenBJRTNIYkJVam8za0MtOW9JWGRGUS0tVnJkMjNPSDZIeVBH?oc=5"><span class="src-name">Breaking Defense</span><span>Will Europe’s CCA push ins…</span></a><a class="src-chip" href="https://news.google.com/rss/articles/CBMikwFBVV95cUxQSVEtN3ltQWNyNnpPWU5hN0JteUdNaUhudEhiUWp1MXp5ZVFYaDJyOVhyYXlTU2dWZTg5cWppM3AyaURKdUpnTDdVb1U2TGsteWRqTWs0eDN5SjBhbGZSRXp5bHRta1ZIRGN3YzlFUHk2TG1yWXM2U0FfSWxOT1lzeXJfM2JMUHRNUllHOEh1bmQ2MmM?oc=5"><span class="src-name">DroneXL</span><span>Pentagon&#x27;s Swarm Forge Wil…</span></a></div></div><div class="news-item"><p class="news-title">대드론(C-UAS)·방공 시험 강화</p><p class="news-summary">이스라엘 아이언돔이 드론 군집·로켓·순항미사일 동시 대응 시험을 마쳤고, 이스라엘은 2026년 한 해 100만㎡ 규모의 대드론 그물망을 배치했다. 미국 핵시설에서도 레이저 기반 대드론 시험이 진행됐다.</p><div class="link-row"><a class="src-chip" href="https://news.google.com/rss/articles/CBMiY0FVX3lxTE16RGVQemI2b05rdmtLYVlKQi1VZnU5X0FTMlRweE5JZnNzNFhBZ0lDUkZuemotRm5BRXVwMUc1dzBySmVHSmlDVkVPbXB6MXcyMHVkMm9GS1V6NVBkUEJPUWN5MA?oc=5"><span class="src-name">The Jerusalem Post</span><span>Iron Dome completes tests …</span></a><a class="src-chip" href="https://news.google.com/rss/articles/CBMijwFBVV95cUxNdjNxTTZNbWVkY2RkWWUyVm83LVl2bHBZSlEwaVNoSmc1dHU1ZlRIdlNWRjJpaFBhbWt1RGtpNFVKTlVNbUFtbDE5QmhfM2d3M2J4S3J3TncwS2VGc3VTOUNXV3h5X2s0ZmNIZEZrR1FIcjRLWjBYbFFQaTBEVGc0N2R2YTk4dUk4emFDa2VaWQ?oc=5"><span class="src-name">DroneXL</span><span>S4B Defense Launches Count…</span></a><a class="src-chip" href="https://news.google.com/rss/articles/CBMickFVX3lxTFA2UkRvN3E3WkdxNXJqT1A0d3BPa0M5d2w2ZUx5LXQ3WXVlY0pnWjZDQzhFTlA3WGs4VTJDU3ZsN3czbEF2SDhfUm5CekJFMWN4SU9xSFItanZROERSbHpOT1J2SXVMNmdPSl9nRVdfMjQ2Zw?oc=5"><span class="src-name">The Defense Post</span><span>Israel Says It Deployed 1 …</span></a><a class="src-chip" href="https://news.google.com/rss/articles/CBMibkFVX3lxTE5XXzlLWkdNdmt6ZjBiM05zODdNUXVFRlZZeHZnaW1jeDd2MVZYaXpxdUxTUjRTeVE1UVpBMDdkSnF2NlF4YVpzSl81M1U0NnZmUVNPVmxyX3VSNXJYVW16bmQ2dkRYV1ZZUzdUUVlR?oc=5"><span class="src-name">The Jerusalem Post</span><span>Israel seeks clarity on US…</span></a><a class="src-chip" href="https://news.google.com/rss/articles/CBMiiAFBVV95cUxQc1R1MkRPRURVMkN3VWktQkVjcmFEYXEyOXZEOS1hel9kRzBkSkJJaVlYbG1UdTV3M0dNdW1KbndoVkd6WDI0T2NHTWE1U2RKbURqdXRONFIwWGNsZzlhLXRLbUIwNkI1c1REdGpjc3p4alFyazh1UWlyVVlwMm1DSUUyRW5aUXdX?oc=5"><span class="src-name">Israel Hayom</span><span>US nuclear sites test lase…</span></a></div></div></div>
+<div class="cat-block"><h3 class="cat-title">방산기업·공급망·MRO</h3><div class="news-item"><p class="news-title">러시아 Kh-69 미사일 미국산 부품 37종 식별·글로벌 공급망 리스크</p><p class="news-summary">우크라이나가 러시아 Kh-69 순항미사일에서 식별된 부품 87종 중 37종이 미국산이라고 밝히며 제재 우회·부품 공급망 통제가 재조명됐다. 이스라엘은 아이언돔·다윗의 돌팔매·애로우 미사일 방어체계의 미 지원 예산 명확화를 요청 중이다.</p><div class="link-row"><a class="src-chip" href="https://news.google.com/rss/articles/CBMitAFBVV95cUxPR1NzZVh6U25EbTEzMHdFM2RqX0hYeEVfMWY5WE1XTi1Ja3FxNkMzZ2VadE0wRDRXU1NwNmp4Z2FhYXNQZDZyWHNrTGJjSWV1VXIwQlI1ZFlkbTVCMWVzYzMxMEtTWnhiaExHM1BhUU1uVk4tTzVUbHIxWXctaUhvMkFjOVNtdW5vbWh4OUxkZnc2MmlPZ2QtUDVsSFZqbC1XZl9JMnlBUXJfb0ZlUE41Zjd6d28?oc=5"><span class="src-name">The Defense Post</span><span>Ukraine Says 37 of 87 Iden…</span></a><a class="src-chip" href="https://news.google.com/rss/articles/CBMisAFBVV95cUxOWTVzOVNqR3k0cmRJX3ZiZTFmTzY0OEEzR1c3QmNoQUNYZjd5XzlOZXItaXFNY0kwOXg5dnpuSHpjQnFKeWJFSmNNWDlmbGdfMElBUHU5QWRSczdvWlRacHo2d1pjdDhtdnRoNFlCYnlKMUxuUmlfNVZIcnJTTUs4b3FpQ05MLUgzdThxWjlnYjRzSzlxU2VzRHp2UWNNWFlzb1BNM0VRRkhaVWN1SlFKVQ?oc=5"><span class="src-name">USA Today</span><span>Navy, Marine Corps taking …</span></a><a class="src-chip" href="https://news.google.com/rss/articles/CBMibkFVX3lxTE5XXzlLWkdNdmt6ZjBiM05zODdNUXVFRlZZeHZnaW1jeDd2MVZYaXpxdUxTUjRTeVE1UVpBMDdkSnF2NlF4YVpzSl81M1U0NnZmUVNPVmxyX3VSNXJYVW16bmQ2dkRYV1ZZUzdUUVlR?oc=5"><span class="src-name">The Jerusalem Post</span><span>Israel seeks clarity on US…</span></a></div></div><div class="news-item"><p class="news-title">국내 방산·항공 연간 결산 및 도심 방공 수요</p><p class="news-summary">2026년 한 해 K-방산의 실전 입증과 메가 캐리어 출범 등 항공·방산 분야 10대 뉴스가 정리됐다. 미 육군 팜비치 지대공 방어체계 배치 연장 논란과 함께 도심·주요시설 방공 수요도 지속되고 있다.</p><div class="link-row"><a class="src-chip" href="https://news.google.com/rss/articles/CBMiakFVX3lxTE41NnZ4MzRYZ25neUNtUXJmSkJ4cnZENjFqSjg3UGZoV0JMSmxCb3dVUkxKNTlINWxCcUE2clRmOTJCVlJSeVFOX2puNlpZM0NUaTc4YzI0eEpaSW0weFJBdWpObGlBZGhXa3c?oc=5"><span class="src-name">월요신문</span><span>[병오년을 관통한 10대 뉴스-항공·방산] &#x27;메…</span></a><a class="src-chip" href="https://news.google.com/rss/articles/CBMisAFBVV95cUxQRlQySFluYnpmZC1YQXNBZWQ3aFhTUjhKc0VDVGt6QjRqNjhReEFneVpZLWVyQU1fME1FUTRKSVg2ajRUZ0lZVGl1TEpWSm9WQ29aN19CQVhjcjZNc19XN08wRHI4dG9vSllhSVctRWtwQlFKX2w3RkVmeTlieEdyUmt6S0g0OU1GZVNLWGw2T1dTR3pSZ1FVR25iWllQVGxZbGdvNGgwNVVTcE5IbXpCVg?oc=5"><span class="src-name">KTUL</span><span>Missile launchers on the s…</span></a><a class="src-chip" href="https://news.google.com/rss/articles/CBMizAFBVV95cUxOQndjN2hXb1VWRExYYkFVaWhRY0phUHFqT3dtRVIwdGNac1QwYXhQejB3VWtER0F2eFNfTWo4UjJ5TVU2Sk54RnBBdkl0MDdkNmdWWDF4c2dnSnNiSlBPa09BaGhfMG5Da3lxd3kzcnVDODE1MlNmSms2SjNfVmx2TkxCakd1X3RJQ2J1VmhBTGdLbHJVekZ3M3ZUVnM4eUxOU2ptRkFuRzdISkVzUkNnYmVxRGVQOGZkOWxod2FSMk9JY3RFRFVTMnQ5Ym3SAeABQVVfeXFMTjNNenhmRlhQYXBLUUtScDBpRjEwaC10WkZyNEo2QXZqNTVtZU9uVk81eDVPc2hTUXpiV3hYejFrMktyaV9SVlQwaG5pc2tFTF9qRTZFeElmR1VhNmFtLXE4RU55Y3llc0pwWUI2NVZXRGRoWWJCaVVHTW5nNS1WOExmUi1CRXlxRXR2T3U2N1ZURXk0TnZTRTJkN05UYkgyMWRXdzJKbWtWNnJLZVoyelpMVWhGdjdIVDBEOUU3Q0J3aEo1LWEtc1dXYlp4c2ZIalBNaC1xcmFCd0tGaUxuSUk?oc=5"><span class="src-name">WFLX</span><span>U.S. Army seeks to keep mi…</span></a><a class="src-chip" href="https://news.google.com/rss/articles/CBMi4wFBVV95cUxNLVZQMTcwTjBoUGpuYkE0NmVjZzFIbGkwdTJrZ0hBSWVVdW1ZQ0JTbGswWGhkem45Q05xQ2I5MU04N0NFUklqVWFXU2dPVUtMdUU5ZVpHQ2U3RVl3WnRNend3d0U0VHl2NE9lMGZaOUpDOVB2VmZsOTFkb1o5TGRnX0VUTHB2WkVkc25xWUc1ZFVMSWQzRE1SSkNYVlU4T0dNMi1ObTZmWV9OUTI2cU1HbkFCcXNxT2ljTWZTOEg0VHhJSlM0dktob1ppdTBMN0F2bENRMDJMOUpBUWdsNlRSVnhZRQ?oc=5"><span class="src-name">Newsradio WFLA Orlando</span><span>Surface-To-Air Missile Def…</span></a></div></div></div>
+    </section>
+
+    <section class="card">
+      <div class="section-head"><h2>향후 60일 주요 방산 일정</h2><span class="count">국내·국제</span></div>
+      <div class="event-list"><div class="event-item"><div class="event-top"><span class="event-date">2027-01-12 ~ 01-14</span></div><p class="event-name"><a href="https://www.navysna.org/national-symposium">SNA 2027 (미 해군 수상함 협회 연례 심포지엄)</a></p><p class="event-loc">미국 버지니아주 알링턴</p><p class="event-desc">미 해군 수상전력 현대화, 함정 MRO, 해상 무인체계 및 방공·미사일 방어 논의</p></div>
+<div class="event-item"><div class="event-top"><span class="event-date">2027-01-19 ~ 01-21</span></div><p class="event-name"><a href="https://www.defenceiq.com/events-internationalarmouredvehicles">IAV 2027 (국제 장갑차량 컨퍼런스)</a></p><p class="event-loc">영국 판버러</p><p class="event-desc">차세대 전차·장갑차, 능동방호체계(APS), 지상 무인전투차량(UGV) 획득 전략</p></div>
+<div class="event-item"><div class="event-top"><span class="event-date">2027-01-19 ~ 01-22</span></div><p class="event-name"><a href="https://shotshow.org/">SHOT Show 2027 (국제 총기·전술장비 전시회)</a></p><p class="event-loc">미국 네바다주 라스베이거스</p><p class="event-desc">소화기·탄약·광학장비·전술장비 및 특수전 장비 종합 전시회</p></div>
+<div class="event-item"><div class="event-top"><span class="event-date">2027-01-25 ~ 01-29</span></div><p class="event-name"><a href="https://www.idexuae.ae/">IDEX &amp; NAVDEX 2027 (아부다비 국제 방위·해양방위 전시회)</a></p><p class="event-loc">UAE 아부다비 (ADNEC)</p><p class="event-desc">중동·아프리카 최대 격년 종합 방산·해양방위 전시회로 지상·해상·방공·유도무기 수출 상담이 집중되는 핵심 행사</p></div>
+<div class="event-item"><div class="event-top"><span class="event-date">2027-01-26 ~ 01-28</span></div><p class="event-name"><a href="https://www.militaryam.com/">Military Additive Manufacturing Summit</a></p><p class="event-loc">미국 플로리다주 탬파</p><p class="event-desc">3D 프린팅·적층제조 기반 군수·MRO 혁신 논의</p></div>
+<div class="event-item"><div class="event-top"><span class="event-date">2027-02-15 ~ 02-19</span></div><p class="event-name"><a href="https://www.aeroindia.gov.in/">Aero India 2027 (인도 국제 항공우주·방위 전시회)</a></p><p class="event-loc">인도 벵갈루루</p><p class="event-desc">전투기·무인기·항공전자 및 인도 현지 공동생산 협력 논의</p></div></div>
+    </section>
+
+    <section class="card">
+      <details>
+        <summary>
+          <span>수집 원문 전체 목록 (44건)</span>
+          <span class="toggle-label">펼쳐보기</span>
+        </summary>
+        <ul class="raw-list"><li class="raw-item"><div class="raw-meta"><span>1</span><span class="tag tag-kr">KR</span><span>디일렉</span><span>12.31 20:48</span></div><a class="raw-link" href="https://news.google.com/rss/articles/CBMiZkFVX3lxTE85V3A2a0pzRnhkbFhXTTh6WVVOaks5RDBKREVKY0ktX2JpWEUzbXd5QVhsMGJ0bmllRGljWXR2emxKSklUa1l0Tkd0cDJ4enUyLVVOcV9vMGVpWUFZaDFHd2hia2NsZw?oc=5">한화에어로스페이스, K9A2 자주포 개발 완료</a></li>
+<li class="raw-item"><div class="raw-meta"><span>2</span><span class="tag tag-kr">KR</span><span>글로벌이코노믹</span><span>01.01 03:11</span></div><a class="raw-link" href="https://news.google.com/rss/articles/CBMiggFBVV95cUxQUU53UnVqd05sYUdlWHhzZlIwbi1Nc1FRbnN1N3ZxcUVBYWJGZEpwVGs1d0xjYUxGTERjTkdqQjRrMnhJd3lkUG9VZmRHcTE0cUh3UnE5dGczSEt1c0piMnVNZjBsbWxrUTVrVElkTGYydVVOTGpBblhUbXRtZDg2eFJB?oc=5">방위사업청, 무인수색차량 블록-I 체계개발 완료...유·무인 복합전투체계 확장</a></li>
+<li class="raw-item"><div class="raw-meta"><span>3</span><span class="tag tag-kr">KR</span><span>전자신문</span><span>01.01 04:13</span></div><a class="raw-link" href="https://news.google.com/rss/articles/CBMiTkFVX3lxTE1uM2hmYmE4NFNpXzZObUQ2dERjcFFKOWlzdVhGSTNwaG5RSXhxaHdPcU1LZkNPcTljZF9ISU12WHBERDlNb3d2aHhuejZzQQ?oc=5">[신년사]박형덕 동두천시장, &#x27;통합과 협력&#x27;…경기북부 방위산업 거점 육성</a></li>
+<li class="raw-item"><div class="raw-meta"><span>4</span><span class="tag tag-kr">KR</span><span>자본시장뉴스</span><span>12.31 19:00</span></div><a class="raw-link" href="https://news.google.com/rss/articles/CBMiaEFVX3lxTFBaaURJLXpWRVlmc0pTNDcycXp0OVhCbEVtUkRhaEZoSlpyaEE3bVIwREJiZ0Z5V0ZGQmtnWjZqYlVfdmVtVDNreHdnX0JYTVVXdTdMVW8tX29ZeGMweGdzYmZHY2NTVHNn?oc=5">한화에어로스페이스 K9A2 적합 판정…자주포 3명이 쏜다</a></li>
+<li class="raw-item"><div class="raw-meta"><span>5</span><span class="tag tag-kr">KR</span><span>스트레이트뉴스</span><span>12.31 19:13</span></div><a class="raw-link" href="https://news.google.com/rss/articles/CBMid0FVX3lxTE9NRzFCUV84ckJ1bDFybnNlQUpTREdlV2x2aUotR2UxNVVFdEdZOFAyeFhpMXpPaWdhN2dTcWtXUDRZVzN6ZkpoMFZXZFRfXzFVR0hTcHVCbDNNRFRVeGtVZTNJdE1jN2ZpdFVoalBLZ21sdDJtM0xJ0gF3QVVfeXFMT01HMUJRXzhyQnVsMXJuc2VBSlNER2VXbHZpSi1HZTE1VUV0R1k4UDJ4WGkxek9pZ2E3Z1Nxa1dQNFlXM3pmSmgwVldkVF9fMVVHSFNwdUJsM01EVFV4a1VlM0l0TWM3Zml0VWhqUEtnbWx0Mm0zTEk?oc=5">KAI, KF-21 올해 인도 목표 달성…2028년까지 40대 공급</a></li>
+<li class="raw-item"><div class="raw-meta"><span>6</span><span class="tag tag-kr">KR</span><span>연합뉴스</span><span>12.31 14:53</span></div><a class="raw-link" href="https://news.google.com/rss/articles/CBMiW0FVX3lxTE9mMEtJNEkySV9NOU1saVJGU3NHV0tFVkVqV21ERFpTVzh2ZmJPWVlVM1BjZ3J6Ym5WaEJ5QmJQT2p5b3F6TVU4M2ZJaE93VU5menlDUk5VRklRaVXSAWBBVV95cUxONGxUSlc0cE56c1JWOTVlU1JTOU11Rm1uTENnei0xZUZmM2FLQUhmdndtNFp0QS1WaXR6Tm0xNWRwNGF4ZGZnOElFZTNYVjd1SEhfQl9JX1MxdGRGektYT2M?oc=5">KAI, 공군에 KF-21 올해 8대 인도…첫해 목표 100% 달성</a></li>
+<li class="raw-item"><div class="raw-meta"><span>7</span><span class="tag tag-kr">KR</span><span>월요신문</span><span>12.31 17:08</span></div><a class="raw-link" href="https://news.google.com/rss/articles/CBMiakFVX3lxTE41NnZ4MzRYZ25neUNtUXJmSkJ4cnZENjFqSjg3UGZoV0JMSmxCb3dVUkxKNTlINWxCcUE2clRmOTJCVlJSeVFOX2puNlpZM0NUaTc4YzI0eEpaSW0weFJBdWpObGlBZGhXa3c?oc=5">[병오년을 관통한 10대 뉴스-항공·방산] &#x27;메가 캐리어&#x27; 출범부터 K-방산 실전 입증까지...파란만장했던 항공·방산</a></li>
+<li class="raw-item"><div class="raw-meta"><span>8</span><span class="tag tag-kr">KR</span><span>한국일보</span><span>12.31 15:20</span></div><a class="raw-link" href="https://news.google.com/rss/articles/CBMibkFVX3lxTFBPMXNNdGdRSEp6SUxZRFlPclRCX1B6bS1LU0RTWFJOTFhSeC00bEk0MjRrYXJ4R2E1NnducnNVek1OMktxMW1yY1d2S1JKaWJDYTlHOEIwUGN0NC1HSkowVWREVjRaVXhVdDZOV2dn0gFzQVVfeXFMUHB0ZEp2NFdsWWFhRFViMGsxcXlIa1Jnc3RPWUNLTi1HeGhlYVlYSFgza2NyY0ZkVjBBTmFoYndsd1ExajByQU5CVFpzNjR1MTVteTNTZlZhYmJhbkdtMVZjT0tIbkZjX0FJWGxJWE8wczU4cw?oc=5">한화에어로스페이스 &#x27;K9A2&#x27; 자주포 개발 완료… 2028년 양산</a></li>
+<li class="raw-item"><div class="raw-meta"><span>9</span><span class="tag tag-kr">KR</span><span>아시아투데이</span><span>12.31 14:56</span></div><a class="raw-link" href="https://news.google.com/rss/articles/CBMibkFVX3lxTE9MMnFuRDN5MktULVhRYlhTNnNLMG5QdVBBWnBJSkQzRmJSUU4zZ0lVMHlDbWVQQXgzSlNvc0VKUWJYS3FVY1FGSU5KRjRVQUYwa01rR2xxeWs5S2VNcFlnWk1hOGJDbTVKS3ZlVXp3?oc=5">KAI, KF-21 양산 첫해 8대 인도 완료…연간 목표 달성</a></li>
+<li class="raw-item"><div class="raw-meta"><span>10</span><span class="tag tag-kr">KR</span><span>국민뉴스</span><span>01.01 00:02</span></div><a class="raw-link" href="https://news.google.com/rss/articles/CBMiSkFVX3lxTE5vRmp5Vi1VRHQ5MEp5dUZkR19MQW04TUdGb3A0RUlJVF9sVVhGOTJPX0V2VFQyRzZaM2hpOU91WkJBWVZGbVQ1d0NR?oc=5">한화에어로스페이스, 자동화 자주포 ‘K9A2’ 개발 완료… 2028년 본격 양산</a></li>
+<li class="raw-item"><div class="raw-meta"><span>11</span><span class="tag tag-kr">KR</span><span>투데이신문</span><span>12.31 18:13</span></div><a class="raw-link" href="https://news.google.com/rss/articles/CBMia0FVX3lxTE5CX0NEdEJrc1hYc2J5RHVaTTN5ZUpyd1lULU9raGc2bGN2YnhXRVcwSGZMYUcxcXhfYjhoaHcyZXl3dlgtZldRNU9SSDBzM2lhcXpZMHpELUZRTXNyOVZkdHVaWFFiTmJpMDA00gFvQVVfeXFMTjJBM1pxc0JSSkQwUkw1QzBGNk9WQkdLaVdGbnpEM09zWElkQjg3cDgwazZTblM4cW1ER1Y4cENVMkJrQnVMM21PMWtUc0VlVURtTzhCSm50aUc2RldLN0VEbHV5WE81NXNuYmJXMWtN?oc=5">수출 넘어 설계·현지화로…HD현대重, K-해양방산 확장 승부수</a></li>
+<li class="raw-item"><div class="raw-meta"><span>12</span><span class="tag tag-kr">KR</span><span>코리아리포트</span><span>12.31 16:40</span></div><a class="raw-link" href="https://news.google.com/rss/articles/CBMicEFVX3lxTE8zdVNrRC1rcVdGeGNDLXNMdnRtaVpNMFh1OEFidXd5bm1yelhtNHRUZ2VubG14WEg4cnBBdkFvYW5ZWTRmdGVuOHBNRVh5eEduaVM4YjBxVFhuZUJRVGJiU1dXYWtOZmJFdzFycG1ib00?oc=5">KAI, ‘KF-21’ 양산 8호기 공군에 인도...올해 계획 물량 달성</a></li>
+<li class="raw-item"><div class="raw-meta"><span>13</span><span class="tag tag-kr">KR</span><span>BBS불교방송</span><span>12.31 16:39</span></div><a class="raw-link" href="https://news.google.com/rss/articles/CBMia0FVX3lxTE9oaDRmNjhLVHJHZXc4VHduVUNsLUhyY3Z2VE5ZdUpOSFg1SjZVY2ktbFVLUDVZMEM0azZTQjd5UnY0RHRzQThaa2ZkVVZJSGpSUXFvMmc1bUh2RDE5dzhzMnR3d3IzQl94MEo0?oc=5">한화에어로스페이스 K9A2 자주포, 전투용 적합 판정 획득</a></li>
+<li class="raw-item"><div class="raw-meta"><span>14</span><span class="tag tag-kr">KR</span><span>문화일보</span><span>12.31 17:34</span></div><a class="raw-link" href="https://news.google.com/rss/articles/CBMiUEFVX3lxTFBXbXBOMXc3N1JXYzJlOGpyZXE4NmF1RkRocFdWOUZJUmpqUTg2V3JZX091dmw0Z2g0UVZHc0lJSXVOTVY5TWlvdWJYbXZQMjl1?oc=5">KAI “KF-21 연내 8대 공군 인도 약속 지켰다”…첫해 목표 100% 달성</a></li>
+<li class="raw-item"><div class="raw-meta"><span>15</span><span class="tag tag-kr">KR</span><span>베이비타임즈</span><span>12.31 15:10</span></div><a class="raw-link" href="https://news.google.com/rss/articles/CBMibEFVX3lxTE1oUHZacFBpUDJSNjZUVHdnb2o5dGFjLUQySnNVNDBTR2MtRXpRdC14YU9wOGxxTDFfdmNyYUt3VkJQWVFqZjBEaE1YVnZiTnFOckE0YjJCRTlIQ3hkWGZlU0w0WXJOcEtRSmgyag?oc=5">KAI, 공군에 KF-21 8대 연내 인도 약속 지켰다 &#x27;목표 100% 달성&#x27;</a></li>
+<li class="raw-item"><div class="raw-meta"><span>16</span><span class="tag tag-kr">KR</span><span>매일일보</span><span>12.31 15:14</span></div><a class="raw-link" href="https://news.google.com/rss/articles/CBMiZEFVX3lxTE9RLTdSNDRGTkNBMGNqcE5sRWpuU0xoVW9wNkVYZzRCeWFXUS12eW1VaGR1RHB3ZE04c0hxUnBoZU9nbEtLa1pZbjBmVWtLTlFOTFQzSWw4TDNReDlSRVdJc1BTVW4?oc=5">KAI, KF-21 8대 공군 인도 완료…양산 첫해 목표 100% 달성</a></li>
+<li class="raw-item"><div class="raw-meta"><span>17</span><span class="tag tag-kr">KR</span><span>충남일보</span><span>12.31 23:17</span></div><a class="raw-link" href="https://news.google.com/rss/articles/CBMic0FVX3lxTE5jSE9YcHB6MFhYeGZyc1JfZ1RsRVU1ZnJuZXdoQmpCUklKVmdhOV9QMFJvVlk0QjZuMG9ZRnVxU3VWdVZhUUJ4LWNBMVNZaXpjLVB1c2hlX3JKMmpabkNkMWpnZUk0b3gyTDItNFFtRE1IdjQ?oc=5">논산시, 방산혁신클러스터에서 세계딸기엑스포까지… 2027년 ‘논산의 때’ 잡는다</a></li>
+<li class="raw-item"><div class="raw-meta"><span>18</span><span class="tag tag-kr">KR</span><span>한국신용신문</span><span>12.31 20:53</span></div><a class="raw-link" href="https://news.google.com/rss/articles/CBMia0FVX3lxTFBPY0Nhd3lxeEpWVnR2RGY1V3hNLVBxa0dMN3Jjc1JSbm44OVFOaHVaTC1MUy1fcWt1RVQ3NVhQMXBSUFJsenF4VGR1REtMVGVkaFFjTnFOSG9SLUFwWUpwZURTaks2N2l0MDUw?oc=5">폴란드, 현대로템 K2 전차 대대에 주야간 정찰 무인기 배치</a></li>
+<li class="raw-item"><div class="raw-meta"><span>19</span><span class="tag tag-kr">KR</span><span>전자신문</span><span>12.31 15:55</span></div><a class="raw-link" href="https://news.google.com/rss/articles/CBMiTkFVX3lxTE5xbnZERFlDWEh1V1RQVnFyTlNZVHJ2M1B1TkVvTi1ScGJoeDVEaG5GSXpocTBhZzRPVWJVd1FpaVJiakVqU19FTDJ5ZFZRUQ?oc=5">KAI, KF-21 양산 8호기 공군에 인도…첫해 목표 달성</a></li>
+<li class="raw-item"><div class="raw-meta"><span>20</span><span class="tag tag-kr">KR</span><span>글로벌이코노믹</span><span>12.31 16:01</span></div><a class="raw-link" href="https://news.google.com/rss/articles/CBMihAFBVV95cUxOX0ZGUWY4YlVqU25TTGlobm0tYkp5bkpFR1MwR2tEODRLRVlpVVNxN1BJaUVyN0YwZVdfSVlKTUs0THlubE1Jcm1jaXluZlM4bWNnVXlUX0hXcWs1TVl5UnYxal9XdE9yVndPSEZVQWRuMXM0bGV1X1AxVk5HMmlSSTZwa2w?oc=5">KAI, KF-21 양산 8호기 공군 인도…올해 공급 목표 100% 달성</a></li>
+<li class="raw-item"><div class="raw-meta"><span>21</span><span class="tag tag-kr">KR</span><span>부산일보</span><span>12.31 15:57</span></div><a class="raw-link" href="https://news.google.com/rss/articles/CBMidEFVX3lxTE9UaUlTXzFNVWVael9jVDRZby1GUWZmdkZSZF9VMkxfUEpSaG1TSTBuMTV6b003aGh1MmZfRUVOWTFKRmVzcUhtWEwxaGhldWtsaU5GYml6NGt3dENUTW0tbmg3Z19jSV9PeTJkbGZSai12TGN5?oc=5">KAI, KF-21 올해 8대 인도 완료…첫해 양산 목표 달성</a></li>
+<li class="raw-item"><div class="raw-meta"><span>22</span><span class="tag tag-kr">KR</span><span>시큐리티팩트</span><span>12.31 18:22</span></div><a class="raw-link" href="https://news.google.com/rss/articles/CBMiYEFVX3lxTFBCMFgyZXpTYjVkeWtHVEk0XzJiamRvRmgtUDJ5V2ZaRGdFdnlOaHNhWmtrQjJ3ckNrRks0ODBDel8yY1dQNlN4STJBUlNtRVd0by1raWFBMXZPTDh2cm1JbA?oc=5">[2027 신무기⑪] KAI, 장거리 저가 타격 무인기 &#x27;루카스&#x27; 개발…2027년 1월 첫 비행 목표</a></li>
+<li class="raw-item"><div class="raw-meta"><span>23</span><span class="tag tag-en">EN</span><span>Yahoo Finance</span><span>12.31 22:36</span></div><a class="raw-link" href="https://news.google.com/rss/articles/CBMiywFBVV95cUxPYWE1SEpjT3hxZnllSEZmU1BGZVYxc25WaTA4eC1PMEdJdmd3Qm9FY0drTHUxVWstNjczVGpmT21lc2FxVjc5U0dEMGZMLVVLUnozczlDbl9iR0Y4QVdhRXpwV1RnYWlLR1hvOHZfUGtwZ0hkemtING9MQ3pGM1Y4WnBtWkl3eXBzVGJBNTN1NDhMU05mc0xfR1dCRnpkVlgxT3lERFRuSzdoSEU1MFEtYWtfYXZCdHYxTVhPZ0JIamY1VGhJSmkzemFoQQ?oc=5">Palantir stock hits record high as its biggest Pentagon contract surges</a></li>
+<li class="raw-item"><div class="raw-meta"><span>24</span><span class="tag tag-en">EN</span><span>France 24</span><span>01.01 01:26</span></div><a class="raw-link" href="https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMHNpY3NoMURZbFpWekhkZ0ZyTk9kdEdjcFJmUDJ2RVIxdFg2OF92ekRQSWp1SEJ5eVpCdjJVRkR0dzBFWW52ZlE1WEZ3UTB5WkZxeXhxbW9oemhiaGRlUjRwMDlyZkxEQThaWXp2TkVJcEN1WjRBYmxyNEtoSnpJRjh4dTlfUWNiOE4xYXFTRmJWMU1fZUdiOVFqR21hY19vbi1takREVUZ0dlEzMVRCWWd0Sl96MEI4a1YteG9WSm0?oc=5">Why Putin finally admitted that a Russian cruise missile entered NATO territory</a></li>
+<li class="raw-item"><div class="raw-meta"><span>25</span><span class="tag tag-en">EN</span><span>Breaking Defense</span><span>01.01 02:07</span></div><a class="raw-link" href="https://news.google.com/rss/articles/CBMioAFBVV95cUxQa2tMa3FORFlTQUtlU2lnaGI3bkNjVWxnaWFuX0dsVnk4aFVqV0ZzM3Z2SmlNZ3BYaWw3dXJha0NSU05JVjlZTEt4akYzUnA0NWdTSjctZFlrVmdrTW0tS0lJXzVYb1J2MFJ3OC1tWUZRcDhKMVBYREd3bGJYenBJRTNIYkJVam8za0MtOW9JWGRGUS0tVnJkMjNPSDZIeVBH?oc=5">Will Europe’s CCA push instill industry confidence? 2027 preview</a></li>
+<li class="raw-item"><div class="raw-meta"><span>26</span><span class="tag tag-en">EN</span><span>Reuters</span><span>01.01 04:19</span></div><a class="raw-link" href="https://news.google.com/rss/articles/CBMi1wFBVV95cUxNOUktZmdQSmhkaWVwa2NCY3hCYzFGaGhlNnYwSW1TN0hISGduRjBIRzNkLTVyNGU0NWNkWlAydGRsVEFYTG9SbjdoMjJsOUg5QTRqdHVZS0lRYXFjUnl5VG1PYWJ3WW5Ga0dMaFlLanFPdXRzOUduWXl6cjhIS0JIck8wOWVSdEpRZEhvcUdadEFVdHVXOGt6Zms0c2VGcWtQS3dEWXdJY3FMTzRRR29GNTk1T0RGQVkybWtaRERFcmtnR1RiVDdkNUlFajh5RU82eEtxWXJzTQ?oc=5">US intelligence has not found that Cuba is developing missiles cited by Trump, sources say</a></li>
+<li class="raw-item"><div class="raw-meta"><span>27</span><span class="tag tag-en">EN</span><span>TheStreet</span><span>12.31 21:37</span></div><a class="raw-link" href="https://news.google.com/rss/articles/CBMixgFBVV95cUxPd2psUVFQLUUybTRmYVBzMkhaZmdkLXZGdUxZZG9lSS1tVVhob29Xd0hsQUphY1paUDN0TF93MFI3czB1LW5fWEFjQ0h4Tnc0dHhHNXF5eW50MnNuSlhYQVBWUzFYY3MyQVJEbk92TERKVTdqVi1wcS1ZLXJzdlFEbEwySExjLTc2RW9YaFItaWNFWTNMUE9aN0haWUEwRk1uNklvN0h3NmNRX3hwajdzb2Vxdms5anZHZG5RRTkwZWNHbGxPSGc?oc=5">RTX lands another massive defense contract from the US Navy</a></li>
+<li class="raw-item"><div class="raw-meta"><span>28</span><span class="tag tag-en">EN</span><span>The Jerusalem Post</span><span>01.01 01:36</span></div><a class="raw-link" href="https://news.google.com/rss/articles/CBMiY0FVX3lxTE16RGVQemI2b05rdmtLYVlKQi1VZnU5X0FTMlRweE5JZnNzNFhBZ0lDUkZuemotRm5BRXVwMUc1dzBySmVHSmlDVkVPbXB6MXcyMHVkMm9GS1V6NVBkUEJPUWN5MA?oc=5">Iron Dome completes tests against drone swarms, rockets, cruise missiles</a></li>
+<li class="raw-item"><div class="raw-meta"><span>29</span><span class="tag tag-en">EN</span><span>KTUL</span><span>12.31 20:55</span></div><a class="raw-link" href="https://news.google.com/rss/articles/CBMisAFBVV95cUxQRlQySFluYnpmZC1YQXNBZWQ3aFhTUjhKc0VDVGt6QjRqNjhReEFneVpZLWVyQU1fME1FUTRKSVg2ajRUZ0lZVGl1TEpWSm9WQ29aN19CQVhjcjZNc19XN08wRHI4dG9vSllhSVctRWtwQlFKX2w3RkVmeTlieEdyUmt6S0g0OU1GZVNLWGw2T1dTR3pSZ1FVR25iWllQVGxZbGdvNGgwNVVTcE5IbXpCVg?oc=5">Missile launchers on the shoreline: Trump&#x27;s Palm Beach defenses staying longer</a></li>
+<li class="raw-item"><div class="raw-meta"><span>30</span><span class="tag tag-en">EN</span><span>WFLX</span><span>12.31 20:15</span></div><a class="raw-link" href="https://news.google.com/rss/articles/CBMizAFBVV95cUxOQndjN2hXb1VWRExYYkFVaWhRY0phUHFqT3dtRVIwdGNac1QwYXhQejB3VWtER0F2eFNfTWo4UjJ5TVU2Sk54RnBBdkl0MDdkNmdWWDF4c2dnSnNiSlBPa09BaGhfMG5Da3lxd3kzcnVDODE1MlNmSms2SjNfVmx2TkxCakd1X3RJQ2J1VmhBTGdLbHJVekZ3M3ZUVnM4eUxOU2ptRkFuRzdISkVzUkNnYmVxRGVQOGZkOWxod2FSMk9JY3RFRFVTMnQ5Ym3SAeABQVVfeXFMTjNNenhmRlhQYXBLUUtScDBpRjEwaC10WkZyNEo2QXZqNTVtZU9uVk81eDVPc2hTUXpiV3hYejFrMktyaV9SVlQwaG5pc2tFTF9qRTZFeElmR1VhNmFtLXE4RU55Y3llc0pwWUI2NVZXRGRoWWJCaVVHTW5nNS1WOExmUi1CRXlxRXR2T3U2N1ZURXk0TnZTRTJkN05UYkgyMWRXdzJKbWtWNnJLZVoyelpMVWhGdjdIVDBEOUU3Q0J3aEo1LWEtc1dXYlp4c2ZIalBNaC1xcmFCd0tGaUxuSUk?oc=5">U.S. Army seeks to keep missile defense systems near Mar-a-Lago longer, raising questions among residents</a></li>
+<li class="raw-item"><div class="raw-meta"><span>31</span><span class="tag tag-en">EN</span><span>CNBC</span><span>01.01 01:18</span></div><a class="raw-link" href="https://news.google.com/rss/articles/CBMihAFBVV95cUxPOVhQeXdiOFFnMng4TEFROGJIaS1UMUdRd1JaQUNpY3ZQVWtscGVaTGdCVXR2d1NSWTBqMDVlb0t0Mm5ySHF2N3VkMV9aNmpsTHZTY0FpU3IwUjRGbk40ZmlQNXFFTmNhU043c1JMM0EyRlRkamlZcGhZZHEyLXRSYjRXa07SAYoBQVVfeXFMTkFQWTBsM1p5Q2xDeVYzbFgxNmNMYTQwN2xzQUlyZHJZdU9CZ2JibWJzcE8yNFdiM2xpRmh2ZHdOLWdYV0xLUUJ1WEpQQmJubWpyU1dsR0ZnNmpQZGprNDg4UF80eTFVYjlnOGZtcFhEZkNPUkVmTjhQa0VWMFh2bTB1eEpRNWlhWlB3?oc=5">Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says</a></li>
+<li class="raw-item"><div class="raw-meta"><span>32</span><span class="tag tag-en">EN</span><span>The Defense Post</span><span>01.01 02:35</span></div><a class="raw-link" href="https://news.google.com/rss/articles/CBMitAFBVV95cUxPR1NzZVh6U25EbTEzMHdFM2RqX0hYeEVfMWY5WE1XTi1Ja3FxNkMzZ2VadE0wRDRXU1NwNmp4Z2FhYXNQZDZyWHNrTGJjSWV1VXIwQlI1ZFlkbTVCMWVzYzMxMEtTWnhiaExHM1BhUU1uVk4tTzVUbHIxWXctaUhvMkFjOVNtdW5vbWh4OUxkZnc2MmlPZ2QtUDVsSFZqbC1XZl9JMnlBUXJfb0ZlUE41Zjd6d28?oc=5">Ukraine Says 37 of 87 Identified Parts in Russia’s Kh-69 Missile Are US-Made</a></li>
+<li class="raw-item"><div class="raw-meta"><span>33</span><span class="tag tag-en">EN</span><span>Military.com</span><span>12.31 23:45</span></div><a class="raw-link" href="https://news.google.com/rss/articles/CBMipwFBVV95cUxOLWp3ck1yTEZkbHVLVXZqYm53a1BYQUNENW56aVdScU5vMGlPd1Z5TXBZT2RmdGdyRXJYTi04YWdFTHRtSGZ2Z2gzR3J1SnBMempjcTJHdkNPWkg3ZHY3VW9jNEhjNmgyX0JiV3AwRk1SR3ZuRlQydDJWWEp4OHZuWl9BQklPaUc0ZVVUN1BHckNnak5XNXFXdC1WekFxejJnLWhCQnY0WQ?oc=5">DoD Gave SpaceX $2.84B No-Bid Deal Days Before Naming Elon Musk to New War Panel</a></li>
+<li class="raw-item"><div class="raw-meta"><span>34</span><span class="tag tag-en">EN</span><span>USA Today</span><span>12.31 22:12</span></div><a class="raw-link" href="https://news.google.com/rss/articles/CBMisAFBVV95cUxOWTVzOVNqR3k0cmRJX3ZiZTFmTzY0OEEzR1c3QmNoQUNYZjd5XzlOZXItaXFNY0kwOXg5dnpuSHpjQnFKeWJFSmNNWDlmbGdfMElBUHU5QWRSczdvWlRacHo2d1pjdDhtdnRoNFlCYnlKMUxuUmlfNVZIcnJTTUs4b3FpQ05MLUgzdThxWjlnYjRzSzlxU2VzRHp2UWNNWFlzb1BNM0VRRkhaVWN1SlFKVQ?oc=5">Navy, Marine Corps taking new approaches to reduce battlefield casualties</a></li>
+<li class="raw-item"><div class="raw-meta"><span>35</span><span class="tag tag-en">EN</span><span>TWZ</span><span>01.01 03:00</span></div><a class="raw-link" href="https://news.google.com/rss/articles/CBMirgFBVV95cUxQWUNtZHNSV2ZuU2E5NW5wTGVHS0hoYkkzSi1hS1VDS2NPTDR5bTR5dnVIemVBdE9HaFZYeUw1UW8yVWpBMzQzVjlaUF9ncnE0eGlrRlpMTFVfdTJQVWhEbk0wcEZ4T0VKMVFGcEdETGt6UE9zdFotUWVrTzJ5V2dMeVo5bjB6emZ1TUs4NExDSU9TOEw3em9JN2VpbWxudzhaem92UjlhM3FDVWhFX1E?oc=5">China’s Nuclear Warhead Production Has Slowed And The Pentagon Isn’t Sure Why</a></li>
+<li class="raw-item"><div class="raw-meta"><span>36</span><span class="tag tag-en">EN</span><span>DroneXL</span><span>01.01 02:39</span></div><a class="raw-link" href="https://news.google.com/rss/articles/CBMijwFBVV95cUxNdjNxTTZNbWVkY2RkWWUyVm83LVl2bHBZSlEwaVNoSmc1dHU1ZlRIdlNWRjJpaFBhbWt1RGtpNFVKTlVNbUFtbDE5QmhfM2d3M2J4S3J3TncwS2VGc3VTOUNXV3h5X2s0ZmNIZEZrR1FIcjRLWjBYbFFQaTBEVGc0N2R2YTk4dUk4emFDa2VaWQ?oc=5">S4B Defense Launches Counter-UAS Accelerator Consortium</a></li>
+<li class="raw-item"><div class="raw-meta"><span>37</span><span class="tag tag-en">EN</span><span>The Defense Post</span><span>01.01 00:01</span></div><a class="raw-link" href="https://news.google.com/rss/articles/CBMickFVX3lxTFA2UkRvN3E3WkdxNXJqT1A0d3BPa0M5d2w2ZUx5LXQ3WXVlY0pnWjZDQzhFTlA3WGs4VTJDU3ZsN3czbEF2SDhfUm5CekJFMWN4SU9xSFItanZROERSbHpOT1J2SXVMNmdPSl9nRVdfMjQ2Zw?oc=5">Israel Says It Deployed 1 Million Square Meters of Anti-Drone Netting in 2026</a></li>
+<li class="raw-item"><div class="raw-meta"><span>38</span><span class="tag tag-en">EN</span><span>The Defense Post</span><span>12.31 19:07</span></div><a class="raw-link" href="https://news.google.com/rss/articles/CBMiekFVX3lxTE4xN2FwTXU2c2RLMTZKbGNoSDRYdVVzQXVDVVA2M2p0UXZoNUpfMHdrLXk1d1NXbDg1RGhkeFRrd0hwakx1a2paMkZNdVliODd3dmxmMkZZX1J2RGtBYkpzY3luOHBUdXhGajR0enZzcFY5NnZ6RmlEakh3?oc=5">Turkey Signs $274 Million Guided Munitions Contract With Aselsan</a></li>
+<li class="raw-item"><div class="raw-meta"><span>39</span><span class="tag tag-en">EN</span><span>The Jerusalem Post</span><span>12.31 18:25</span></div><a class="raw-link" href="https://news.google.com/rss/articles/CBMibkFVX3lxTE5XXzlLWkdNdmt6ZjBiM05zODdNUXVFRlZZeHZnaW1jeDd2MVZYaXpxdUxTUjRTeVE1UVpBMDdkSnF2NlF4YVpzSl81M1U0NnZmUVNPVmxyX3VSNXJYVW16bmQ2dkRYV1ZZUzdUUVlR?oc=5">Israel seeks clarity on US funding for Iron Dome, David&#x27;s Sling, and Arrow systems</a></li>
+<li class="raw-item"><div class="raw-meta"><span>40</span><span class="tag tag-en">EN</span><span>Newsradio WFLA Orlando</span><span>01.01 03:13</span></div><a class="raw-link" href="https://news.google.com/rss/articles/CBMi4wFBVV95cUxNLVZQMTcwTjBoUGpuYkE0NmVjZzFIbGkwdTJrZ0hBSWVVdW1ZQ0JTbGswWGhkem45Q05xQ2I5MU04N0NFUklqVWFXU2dPVUtMdUU5ZVpHQ2U3RVl3WnRNend3d0U0VHl2NE9lMGZaOUpDOVB2VmZsOTFkb1o5TGRnX0VUTHB2WkVkc25xWUc1ZFVMSWQzRE1SSkNYVlU4T0dNMi1ObTZmWV9OUTI2cU1HbkFCcXNxT2ljTWZTOEg0VHhJSlM0dktob1ppdTBMN0F2bENRMDJMOUpBUWdsNlRSVnhZRQ?oc=5">Surface-To-Air Missile Defense Systems Will Remain On Palm Beach Past Sunday</a></li>
+<li class="raw-item"><div class="raw-meta"><span>41</span><span class="tag tag-en">EN</span><span>Israel Hayom</span><span>12.31 18:15</span></div><a class="raw-link" href="https://news.google.com/rss/articles/CBMiiAFBVV95cUxQc1R1MkRPRURVMkN3VWktQkVjcmFEYXEyOXZEOS1hel9kRzBkSkJJaVlYbG1UdTV3M0dNdW1KbndoVkd6WDI0T2NHTWE1U2RKbURqdXRONFIwWGNsZzlhLXRLbUIwNkI1c1REdGpjc3p4alFyazh1UWlyVVlwMm1DSUUyRW5aUXdX?oc=5">US nuclear sites test lasers to counter rogue drone threats</a></li>
+<li class="raw-item"><div class="raw-meta"><span>42</span><span class="tag tag-en">EN</span><span>The Defense Post</span><span>12.31 19:05</span></div><a class="raw-link" href="https://news.google.com/rss/articles/CBMidEFVX3lxTE5DVm5rdDJXcUF1VElxUWpiVW5kSGJqQ1dfUGtobVN3UUlQLUNiODkzeXUxWTV4Vi1uMEFIZmd2YnZmME9NVGJOc0NJa2YwTnZWVU5MQkEzMGVFSkc1WFlWMGFrT3pKU09vM290X0hWajBCOEdk?oc=5">Saudi-Led Coalition Says It Intercepted Houthi Missile Fired at Riyadh</a></li>
+<li class="raw-item"><div class="raw-meta"><span>43</span><span class="tag tag-en">EN</span><span>www.dukagjini.com</span><span>01.01 02:12</span></div><a class="raw-link" href="https://news.google.com/rss/articles/CBMimwFBVV95cUxOZTcxdjdWbWVHRWlLaTNOSVAxdkxmTV9HTUhkcm9IR1FzTUFOZWdFdXMtd2huN2lHdEpiVVhGRG14M2UwQl9xV2N6aTBfU3BmQ3lDSVpURFFUWkE3eWYtdHZIcDFmQ0U1ZDF5X2hJNThaVHNGdm1va01qNzJVb3lTOG1HQ0h4Z2VPbTlPVVkxTzh0ZmFPQjF2dEs4Zw?oc=5">Why Putin acknowledged a Russian missile crossed into NATO territory</a></li>
+<li class="raw-item"><div class="raw-meta"><span>44</span><span class="tag tag-en">EN</span><span>DroneXL</span><span>01.01 01:20</span></div><a class="raw-link" href="https://news.google.com/rss/articles/CBMikwFBVV95cUxQSVEtN3ltQWNyNnpPWU5hN0JteUdNaUhudEhiUWp1MXp5ZVFYaDJyOVhyYXlTU2dWZTg5cWppM3AyaURKdUpnTDdVb1U2TGsteWRqTWs0eDN5SjBhbGZSRXp5bHRta1ZIRGN3YzlFUHk2TG1yWXM2U0FfSWxOT1lzeXJfM2JMUHRNUllHOEh1bmQ2MmM?oc=5">Pentagon&#x27;s Swarm Forge Will Test How Many Drones One Soldier Can Fly</a></li></ul>
+      </details>
+    </section>
+  </div>
+</article><article class="edition-panel" data-date="2026-12-31" hidden>
+  <div class="stack">
+    <section class="card hero">
+      <h1>12.31(목) 방산소식</h1>
+      <div class="meta">
+        <span>기준일 2026-12-31</span>
+        <span>분석 기사 38건 (국내 22 · 해외 16)</span>
+        <span>향후 60일 일정 6건</span>
+        <span>생성 2026-12-31 08:51 KST</span>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="section-head"><h2>오늘의 핵심 헤드라인 10선</h2></div>
+      <ol class="headline-list"><li class="headline-item"><span class="headline-num">1</span><span>한화에어로스페이스, 헬기용 국산 대전차 유도미사일 &#x27;천검&#x27; 첫 출하…양산 본격화</span></li>
+<li class="headline-item"><span class="headline-num">2</span><span>한화시스템, K1E2 전차 포수조준경 1,491억 원 규모 수주 및 233억 원 국방 AI 개발 착수</span></li>
+<li class="headline-item"><span class="headline-num">3</span><span>방사청, 고속전투주정 &#x27;청새치&#x27; 및 3,600톤급 호위함 &#x27;전남함&#x27; 인도</span></li>
+<li class="headline-item"><span class="headline-num">4</span><span>방사청, 무기 연구개발 입찰 기술배점 90점 상향…저가 경쟁 차단 및 제도 개편</span></li>
+<li class="headline-item"><span class="headline-num">5</span><span>LIG D&amp;A, KF-21용 장거리 공대공 유도탄 개발 사업 수주</span></li>
+<li class="headline-item"><span class="headline-num">6</span><span>일본, 무기 수출 8조 원 목표 및 유인 전투기 30대 대신 윙맨 드론 80대 도입 추진</span></li>
+<li class="headline-item"><span class="headline-num">7</span><span>미 국방부 중국 군사력 보고서 공개…6세대 함재기 검토 및 2025년 DeepSeek·알리바바 AI 확보 시도</span></li>
+<li class="headline-item"><span class="headline-num">8</span><span>튀르키예, 러시아산 S-400 방공체계 철수 확인 및 GÖKSUR 함대공 미사일 야간 시험 발사</span></li>
+<li class="headline-item"><span class="headline-num">9</span><span>미 특수전사령부·해병대, 샤헤드급 대응 자율 드론 요격체계 도입</span></li>
+<li class="headline-item"><span class="headline-num">10</span><span>대만, 반도체 경쟁력 기반으로 대중국 드론 산업 육성 가속</span></li></ol>
+    </section>
+
+    <section class="card">
+      <div class="section-head"><h2>분야별 주요 동향</h2></div>
+      <div class="cat-block"><h3 class="cat-title">정책·예산·획득</h3><div class="news-item"><p class="news-title">방사청, 무기 R&amp;D 기술배점 90점 상향…저가 입찰 차단</p><p class="news-summary">방위사업청이 무기체계 연구개발 사업의 기술배점을 90점으로 높여 저가 경쟁을 줄이고 기술력 중심으로 입찰제도를 개편한다. 병역지정업체 신청 인원 전원 배정과 광운대 전문인재 협력 강화도 함께 발표됐다.</p><div class="link-row"><a class="src-chip" href="https://news.google.com/rss/articles/CBMiggFBVV95cUxPSG14dlpqalQtOGp6SmtqOUZvd2d1S0NRTlk1b0d2Q2h5VzVQM2E2cWhzeUpCTFAzTGZUTVRwQ19tSzRfYVAzRzUybXlmYkR4NkxYVHJwNmZoXzhGeWo1aFl4OVJiM1BTMzl4Z0dXSEVpUkhGYWdrZm0zME5zaHdvNldB?oc=5"><span class="src-name">글로벌이코노믹</span><span>방위사업청, 무기 연구개발 기술배점 90점 상향…</span></a><a class="src-chip" href="https://news.google.com/rss/articles/CBMickFVX3lxTFBpeVRHbVE4SngwbVFvV2RGRnJEVnh5aldCVGEzbkFiZUJKMzF3dGdHSF9Zb0k5VVFuMUNjcG1mMGo2bHU0eVRTWkRHYm9TMTVtVnFBZlJPSHhIOXgwNl9CV3RYQS1RR2I5NnV1ejJad29idw?oc=5"><span class="src-name">굿모닝충청</span><span>방산 입찰제도 확 바뀐다… 기술력 높이고 저가 …</span></a><a class="src-chip" href="https://news.google.com/rss/articles/CBMickFVX3lxTE9VdjBXSmNuLXZOMzNvYnNBOHowTnRfUVhhcXJiOXdrcmYtaU14LTRJZGdobE1jN3c0V3Vfakw3Ul9VQXhaNS1QQ19WeEt0RXdpZ05Ya0Q5dS1FM01IdjJlVDJQZ19LWmhkOThKLU5LbDJNdw?oc=5"><span class="src-name">굿모닝충청</span><span>K-방산에 병역인력 힘 보탠다… 방산업체 신청 …</span></a><a class="src-chip" href="https://news.google.com/rss/articles/CBMiY0FVX3lxTE4wT3BpYU4zWWpxSmhIYWNOWWhYRXQyRHR0V083Z0xNZWxjelNIQk81V2ctYm1OQmZNRjE3NjFiSEtmZ2ZXOFhpVVBtV3FEbEtDMHFTTUYyUFZVX2ZIRW44azBhVQ?oc=5"><span class="src-name">불탑뉴스</span><span>방위사업청, 광운대와 방산 전문인재 육성 협력 …</span></a></div></div><div class="news-item"><p class="news-title">미 국방부 연례 중국 군사력 보고서 발간</p><p class="news-summary">미 국방부가 중국의 군사·안보 동향 연례 보고서를 공개하며 중국의 6세대 해상 전투기 개발 구상과 군의 AI 모델(DeepSeek·알리바바) 확보 시도를 지목했다.</p><div class="link-row"><a class="src-chip" href="https://news.google.com/rss/articles/CBMipgFBVV95cUxNYkJrNjZtelp3WGxtcjFFZUdmUXFWR3NQcFVfWVRHUjJCMHhxeW1oZUdaQTQzVS1fQy1ySEpPUWg5WjlLejBCeTNUdFhCS3VNdXFBQmFkSWtrVklWUzhGTFgxUkVjalR5R19CS25TMk1OcEtpMUJubHlQUzB0azdfX0M1aGt6b28tYVQ5ck15QjRVLTByN3dYdVZUcHpVZzkySV9IcE9B?oc=5"><span class="src-name">USNI News</span><span>Pentagon Annual Report on …</span></a><a class="src-chip" href="https://news.google.com/rss/articles/CBMiigFBVV95cUxOR1VRUVhva2E4b2xsZW96M0hQcV9NeEZuYzNCRzRYNm5QSEhRY0M0LXJ6OUdJN05wMEFDbEI0WjFYelZXWnlBOGFFaUxYY09kb0JlRzR3a1dRYUlBcnF1LTBOR1JTRFlaaTNxTGJpeGEyaEV1clNPMG9tMEtYaTJMZklSMWlQOUI0blE?oc=5"><span class="src-name">TWZ</span><span>China Eying Sixth-Generati…</span></a><a class="src-chip" href="https://news.google.com/rss/articles/CBMipwFBVV95cUxPZWlNMnVsNldLTG8yaXRhRmpwbU90R0FEVm5HUTBGY2hlLTJoZ3BlZTdWQ1VUOUdobVRnd0wxalM5UEk0UnE2QnpyTDRXYjlwZjd4bXVCMWhsSTRPS0ZxclRNOXJYSlpYSDloXzRfZ2F4eUR1cGpmczV6cnBCTUFWSV9VTHdVTTVXNEVRQ3hMMDNkRzFVQVNxcDBYUjNsMUdjd2xXVTJIQQ?oc=5"><span class="src-name">The Defense Post</span><span>US Says China’s Military S…</span></a></div></div></div>
+<div class="cat-block"><h3 class="cat-title">수출·글로벌 시장</h3><div class="news-item"><p class="news-title">일본, 무기 수출 8조 원 목표…K-방산 수출 문턱 경쟁 심화</p><p class="news-summary">무기 수출 규제를 완화한 일본이 8조 원 규모 수출 목표를 내걸며 K-방산과의 글로벌 수주 경쟁이 본격화될 전망이다. 2026년 방산 수출 결산에서는 수주 속도 조절과 수익성 확보 과제가 함께 부각됐다.</p><div class="link-row"><a class="src-chip" href="https://news.google.com/rss/articles/CBMiakFVX3lxTFBiOXFqekhOQlQ1YWdsajZSX2lCMHlLc1B3LU5faHJIZzhXdnB4c1N3MzJERVZRUjdvNlJhYU44ZnNiRUZuYjVKanQ0RlIya0Z2SG9TZnFibjdsaEUyb3k5cGplLVhwS0JlWXfSAW5BVV95cUxOZzJ0LVJQY1JhTzRvQWREdHM5cERHQ2tDX0lUaEl5T1Izb2xTN3JJVWJtU1AzMU5YQWd6OHRQSUtiSFI4RjFXMFl0U1ZHM0RwTjZHaFE5RFFPczloZGhjUDB5X1hibjRjVjR5VVdvdw?oc=5"><span class="src-name">뉴스버스</span><span>무기 수출 빗장 푼 일본, 수출 8조원 목표..…</span></a><a class="src-chip" href="https://news.google.com/rss/articles/CBMiX0FVX3lxTE1yNmtkbzdHbmhPTTdhazNJdkJ5WU5IMEsxX0pLY2hqcTgwd1VrNHVRbHdDUEdKVVhBYUdiamd5SFFoNzB5bW5mamRON2tFQ3lxbEN1bnB2amc4U2dxc0dj?oc=5"><span class="src-name">스마트투데이</span><span>[2027 산업 대전망] ④세계 재무장의 역설……</span></a><a class="src-chip" href="https://news.google.com/rss/articles/CBMicEFVX3lxTE9yUkVZSU9Ga21jaTQyWkpUdHo0SU53WWFCSVN2d3JJby1QVWhRVnF4M3c2SkxMeEt5T2wwYmthN3dVRmNaWXdFOWEyb0FOMFJPX3FzcFVHb0lrMWJyVVBmNEVKaUMyaUVsT242bUNOQWY?oc=5"><span class="src-name">신아일보</span><span>[2026 결산-⑪방산] 수출 수주 &#x27;반토막&#x27;……</span></a><a class="src-chip" href="https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ERTY5QmRIYUdWNngwZEpua216RTZxUlR3djhwdlhqY0tybFNXZWd3SUU1SnlGRlQwNU9vd0wybkxrZk5xMzdEcGRfYXNvcW1qakRkLVZIUGdIekxNWlozMmpiVQ?oc=5"><span class="src-name">에너지경제신문</span><span>잘 팔리는 K방산, 이제는 얼마를 남길건가 [2…</span></a></div></div><div class="news-item"><p class="news-title">튀르키예, 러시아산 S-400 철수로 대미 관계 재조정</p><p class="news-summary">튀르키예가 F-35 갈등의 핵심이던 러시아산 S-400 방공체계를 철수하며 미국과의 방산·외교 관계 회복을 모색하고 있다.</p><div class="link-row"><a class="src-chip" href="https://news.google.com/rss/articles/CBMiX0FVX3lxTE5hOXV0MDl4emZKclFDYXBfdzkzd1ZsSjExZ2V6eV9XZjYyb0lQZ2xfT2x0SVp1N3ZXQS1RMC00aTdsajh3VjdkWVV0bWFFOFppMk82NDJXZ3prTG9Qc053?oc=5"><span class="src-name">The Jerusalem Post</span><span>Turkey removes Russian S-4…</span></a></div></div></div>
+<div class="cat-block"><h3 class="cat-title">육·해·공 핵심전력</h3><div class="news-item"><p class="news-title">한화에어로스페이스 &#x27;천검&#x27; 첫 출하·LIG D&amp;A KF-21 공대공 유도탄 수주</p><p class="news-summary">국산 소형무장헬기(LAH)용 대전차 유도미사일 &#x27;천검&#x27;이 첫 출하되며 양산에 돌입했고, LIG D&amp;A는 KF-21용 장거리 공대공 유도탄 개발을 수주했다.</p><div class="link-row"><a class="src-chip" href="https://news.google.com/rss/articles/CBMibEFVX3lxTE1ZZEhqR00xdDZHVDh0NUlZMllKVHdCSVVpU0FUVnJFVjhKQlI5OUZQUlQzT3B5VUJvdGpZQUpRdFJDdWVXQW9XWDFUOU1xMkZBT3RVQmJXSmF2ZUlSenNYMHBWaXVWSGFpS3drZw?oc=5"><span class="src-name">굿모닝경제</span><span>한화에어로스페이스, 천검 첫 출하… 유도미사일 …</span></a><a class="src-chip" href="https://news.google.com/rss/articles/CBMic0FVX3lxTFBGTEhQWmRpWkZ0UzJUOEo2OEhpYTdfZk5xV1g3Y2pUcUpkT09QUGw1S1ZnaXN4UUYxQ0tudGF3ZExrNGFQVzlGcDNpM3lnN1lqVnlscEFlSnh6QkhQblpCRHZ6WlFXTVpEZ3hCcWFTSFdoQUk?oc=5"><span class="src-name">대한경제</span><span>한화에어로스페이스, 헬기용 유도미사일 ‘천검’ …</span></a><a class="src-chip" href="https://news.google.com/rss/articles/CBMiZkFVX3lxTE4yVGtsRHFmZV9QTXNMZHBSYXVXdkpTTkJrWjRNbjluakRIUjB4OGJYLV9wNFFYQUp0UkpDOS10bHZqX1VSY0pxZF9GcFVHdHpCdWs3aXpfRFQwY20zQUh2QzVlVzg4dw?oc=5"><span class="src-name">디일렉</span><span>LIG D&amp;A, KF-21용 장거리 공대공 유도…</span></a></div></div><div class="news-item"><p class="news-title">고속전투주정 &#x27;청새치&#x27; 및 3,600톤급 호위함 &#x27;전남함&#x27; 인도</p><p class="news-summary">방사청이 해병대용 고속전투주정 &#x27;청새치&#x27;와 해군 3,600톤급 호위함 &#x27;전남함&#x27; 인도를 완료했다.</p><div class="link-row"><a class="src-chip" href="https://news.google.com/rss/articles/CBMiZkFVX3lxTFBjWEhIZURQZG5FYUZEQmtjNnBWVlVacnRxMVBycmgzcm1OSGY4alJxeVpERzNiT3JzTXlSUDVyWjNQaVJiTlF4QmZSQ3ZTNG1PdXlGbnVIZXhEeGNXbExkQUc5c2xudw?oc=5"><span class="src-name">디일렉</span><span>방사청, 고속전투주정 &#x27;청새치&#x27; 인도</span></a><a class="src-chip" href="https://news.google.com/rss/articles/CBMiZkFVX3lxTE1yRk9aWjlJX25iZzE1Y1FjUHpkM3VaUmRzTkR0QWNTNTFLVGpUUFE0SUdwbG5udVA2d1pKLWxiY3F2Mm9oQnpxR01OU3VYYlJrbDJRSWg1ZVZCdWFnM3JxTUxpeGIzdw?oc=5"><span class="src-name">디일렉</span><span>방사청, 3600t급 호위함 &#x27;전남함&#x27; 인도</span></a></div></div><div class="news-item"><p class="news-title">튀르키예 GÖKSUR 야간 시험 발사 성공</p><p class="news-summary">튀르키예가 개발 중인 GÖKSUR 근접방공 미사일의 야간 수직 발사 시험을 진행했다.</p><div class="link-row"><a class="src-chip" href="https://news.google.com/rss/articles/CBMiugFBVV95cUxNc0JSTnFhMmhVNkNTTlJSSUxGc0RKWlJXTGNBT2h0b1RkdHF0b3hZWkNsVGMwRjNMeGIxMm5naG1KMm5lZXNDX1ZNaXJwZkZ5VTBoTGF3MUdMaUk0WkRWYkhwTi1aWWY3V3BuR2xQNGpmV2tGODI5VHYxZUxWenRZdDFHdExELXpfaGdCcG9fR1pVOUNDRTVlZE5WM1B5UkdSZUpjd3Mya2k1clVfRk9yeWxGOEpFaG9PMFE?oc=5"><span class="src-name">The Defense Post</span><span>Turkey’s GÖKSUR Air Defens…</span></a></div></div></div>
+<div class="cat-block"><h3 class="cat-title">미래기술·무인·AI·우주</h3><div class="news-item"><p class="news-title">한화시스템, 233억 원 규모 국방 AI 기술 개발 착수</p><p class="news-summary">한화시스템이 233억 원 규모의 국방 AI 기술 개발 과제에 착수하며 지능형 무기체계·전장 지원 역량을 확대한다.</p><div class="link-row"><a class="src-chip" href="https://news.google.com/rss/articles/CBMiZEFVX3lxTE0takdoc0toY0lVYXZnbS0tYjBJNFpnM0ZkbmFjV25WejNhRTNiSEFLVWF2bHY4b0d5cE1qSWNDQ1QxRzFVd19LSERYX2lZcW1GZVloa3d2d0I4Q2RnbWVwOEtqWk8?oc=5"><span class="src-name">주간동아</span><span>한화시스템, 233억 원 규모 국방 AI 기술 …</span></a></div></div><div class="news-item"><p class="news-title">일본 윙맨 드론 80대 구상·미군 자율 드론 요격체계 도입</p><p class="news-summary">일본은 유인 전투기 약 30대 대신 윙맨(협업) 드론 80대 도입을 검토 중이며, 미 특수전사령부·해병대는 샤헤드급 대응 자율 드론 요격체계를 확보했다. 대만도 반도체 역량을 활용한 드론 산업 육성에 속도를 내고 있다.</p><div class="link-row"><a class="src-chip" href="https://news.google.com/rss/articles/CBMirwFBVV95cUxPeVRKOEdRazNLSlZVT3VjQUxXbmZwNWNKTldMa202THdLSV9wYWlFVmc0OFAzUE42Z291RlE2eHJLS1dnLVA5NnJKSXVpSjE4S0tPRlRYX0tiaTY4MGNMeWUxSjcwN25qR1RESEU1RWpxR0pZQ2czOHRMYWUwU1JmY24zSFZ4LTVXekN4Z1hROHBHZnVEMERYM2NGdEVwYXkwb1Z1cS16dkpXY3hsWV8w?oc=5"><span class="src-name">The Defense Post</span><span>Japan Plans 80 Wingman Dro…</span></a><a class="src-chip" href="https://news.google.com/rss/articles/CBMixwFBVV95cUxNQUdZZXc2TXNPZWgydERXQi1oWHk4c19Sa3FUNmdVODlRWmNnaHFQRDJBWDJ2M2lKLWpTSFo4S1pIbWZ4RURmVDVLSjltT0xQVVNwLXBWbGM5RFZ4LUZwUjQ1LVJKZ0M2bE5zVTVMNVYxWHE4cmNsYzRvVEZyYm1YamhXdFpRc01meVV3Qm9oNEdQSFBqQmJ3dUsxVXUwQ01OM2ZJVm0yUXFvaE1TTEFZWEk3cmtIYU5ydTFBRzZGQ1Vndjd0VTM4?oc=5"><span class="src-name">Military Times</span><span>SOCOM, Marines get autonom…</span></a><a class="src-chip" href="https://news.google.com/rss/articles/CBMipgFBVV95cUxNUHA1UHpTdXppWVIyRlA1eGRWVzdRaDhNTGNKV0dIM2lpTVRxRnk2MFpHTC14bkQ4eFlVelZOOF80ZU83Rl82RnIycHFNeHctbXlyN05ydFdjZXJRZVFNbHQzdXJIYl8weWdHRVhOc0p4OUl5OUhxcS1Udy0ycEl0Z1hkV3RTaU01bXNUb3VBSG9LZ0xDUmszWTFZdGl6LUVIV1BwVjJ3?oc=5"><span class="src-name">Aviation Week</span><span>Taiwan Taps Chipmaking Pro…</span></a></div></div><div class="news-item"><p class="news-title">호르무즈 해협 드론 공격·독일 드론 공급사 대상 공작 수사 확대</p><p class="news-summary">호르무즈 해협에서 화물선 드론 피격으로 인도 선원이 숨졌다고 인도 정부가 밝혔으며, 독일은 드론 공급업체를 겨냥한 러시아 연루 의혹 수사를 확대했다.</p><div class="link-row"><a class="src-chip" href="https://news.google.com/rss/articles/CBMitwFBVV95cUxNOEo1OGtINFJldU5uajZiblNETkQ1akRleTQyRXRNWHNSMTdjdGp0Mks1RXpkRU5ibkhfTWFmSGdOUk10NjdDU05YVUZBalJJNDJ1OTByQXpLRGhNeERVM3VNT0l6RDZSUkFuRGdsOVBRNkVWUlp6S3htZGlaUXgwLU13b1hudDAxZUJCWVJfNkFYeXV3WUhzUmZyVWZhNXBJVGpHWTNjNmJKYU1fLWR1Mjl5cVJoQUk?oc=5"><span class="src-name">The Defense Post</span><span>Drone Attack Kills Indian …</span></a><a class="src-chip" href="https://news.google.com/rss/articles/CBMid0FVX3lxTFBDWU4xRmMtQ2h5cHBVc2VqUFQ4QmhMYTRLOUwxNHNnMzYwYjRHNkhheDE2el9ZWVk3X19VR3dabkFPSF8wMFdUUkFaNXRIa1JsaG1mSVhiSTljQkNTQ2JlZDdNSDZXa3ctdDBDMC1IQjNxQVFqRmc0?oc=5"><span class="src-name">The Defense Post</span><span>Germany Widens Probe Into …</span></a></div></div></div>
+<div class="cat-block"><h3 class="cat-title">방산기업·공급망·MRO</h3><div class="news-item"><p class="news-title">한화시스템 1,491억 원 전차 포수조준경 수주·KAI 부품 납품</p><p class="news-summary">한화시스템이 전차 성능개량 사업에서 1,491억 원 규모 포수조준경을 수주했다. 테크트랜스는 항공·방산용 실리콘폼을 KAI에 납품 완료했고, 현대로템은 조직개편을 통해 의사결정 속도를 높이고 있다.</p><div class="link-row"><a class="src-chip" href="https://news.google.com/rss/articles/CBMiUkFVX3lxTE95dHBPaF9rTThLSWwwNFFiOGgyUmpwSUJoTmR5eGV4SWtmaXlTcGY1bFZOekM2UDFOampRd3ZUNzNPWkxSSjZTeUw4RW1oek5jRFE?oc=5"><span class="src-name">한국정경신문</span><span>한화시스템, 전차 성능개량 사업서 추가 일감..…</span></a><a class="src-chip" href="https://news.google.com/rss/articles/CBMib0FVX3lxTE1YQ202UEhtX2MyYVE3dlRnSVF1MWZFX2o1R3dTZDJ6THZDVFFuZnJXaEtHdnJsY0NFcUd0ZWJ5WlV0Wm5DNVpXS3FBNDgyWDNFRVJOeTJ0VGR6Q0R5ZXlueVY3SjZlaDV2OTZMbVp0WQ?oc=5"><span class="src-name">전남일보|진일보</span><span>한화시스템, 1491억원 규모 전차 포수조준경 …</span></a><a class="src-chip" href="https://news.google.com/rss/articles/CBMiTkFVX3lxTE1IQ2dHQmhVczVLRWJoRnU5cGdoa1l5UHNieTVoU29pNkk1dmtzWmFlaDYwMnNuUHlvSXduUmVyQ3puclFvZjhuOGQzQnFXUQ?oc=5"><span class="src-name">전자신문</span><span>테크트랜스, 코모텍 기술 기반 항공·방산 실리콘…</span></a><a class="src-chip" href="https://news.google.com/rss/articles/CBMilwFBVV95cUxPTG9ZMHJVdmNKX3EwUmpLQWtIbWJnZUt6aUNFVmNtbUx2YktKSkQtRzVFdHIwNmt1UnU1X09jVWZkMUh1N01rUkhwTlpGNjhGdkFGNmxndnh5Umt5cE9CWlNITldXSWpteDBzdjFpaG1NdDduWmR5Y1ROU28xcFluYkVVcGFYYWhiQ2lHTWZBbXZ1UWN1emZF?oc=5"><span class="src-name">코리아비즈니스리뷰</span><span>현대로템 조직개편으로 본 의사결정 속도</span></a></div></div><div class="news-item"><p class="news-title">국내 방산주 연말 차별화·미 군사 보건 계약</p><p class="news-summary">국내 증시에서 엠앤씨솔루션·한화시스템이 강세를 보인 반면 한화에어로스페이스는 약세 흐름을 나타냈다. 미국에서는 헌츠빌 소재 업체가 군 보건 지원 관련 1,340만 달러 계약을 따냈다.</p><div class="link-row"><a class="src-chip" href="https://news.google.com/rss/articles/CBMiaEFVX3lxTE5HX1ljTTk0c01TVTFScEZrZnd0WkhMWVNGaUhLbzlZUldRT3BaR3J4Ul9wRGRvWjRGUGNXSU1aRGJucFJRajlFSDEzcjR3MXNSVDhHaFZpWjAyTDQ1cGxxRHFIbW4yNWpr?oc=5"><span class="src-name">CBC뉴스</span><span>방산주, 엠앤씨솔루션 10%대 강세에 한화시스템…</span></a><a class="src-chip" href="https://news.google.com/rss/articles/CBMinAFBVV95cUxQZXRQaDNvdHB3ejdOVkN3a3FFWWc1dWtGczVod25xN0RRbGVFYkNOR0p3c2ZqUE9oR3ZNWk1nY1hEOVowazNFR2d6R05WdVZRTWVIRDR4QWZGX1Zfc2xlNlNjS0dCRHFuY0dBYUpkaDRndXhDR1RER0k1U1JLTjFZNktaa21mWThNQ2JDOXR1Xy1FZkd5VmdrQjVoMUk?oc=5"><span class="src-name">256 Today</span><span>Huntsville firm awarded $1…</span></a><a class="src-chip" href="https://news.google.com/rss/articles/CBMibEFVX3lxTFBHXy0tZG9qa1E2LUd5V2lBVTQ5bzR6c1hWaEJPVzIyWFYwbmNjRk9CNHhTSndJZUJXMnFpTldJMGFoWkZtN3A5bkFDd0s2bTR4dG9NOGdqY2RyeDBQUEREMl92cnhYQmg0eUhPXw?oc=5"><span class="src-name">뉴시안</span><span>[2026 K-산업 결산 조선·방산⑧] 잘 벌고…</span></a><a class="src-chip" href="https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ySmtTYjFzOXRSZ0NuQ09jWFFLTU10MVAzMEVaVXMzZ2NaUUlZTjExaDQ5V3Rndl8zX2I0YVM0QjFEeFVvMno1eWlrUE5TdXNiRERQU0d3?oc=5"><span class="src-name">중앙일보</span><span>[Vision 2027] 방산·항공·조선 경쟁력…</span></a></div></div></div>
+    </section>
+
+    <section class="card">
+      <div class="section-head"><h2>향후 60일 주요 방산 일정</h2><span class="count">국내·국제</span></div>
+      <div class="event-list"><div class="event-item"><div class="event-top"><span class="event-date">2027-01-12 ~ 01-14</span></div><p class="event-name"><a href="https://www.navysna.org/national-symposium">SNA 2027 (미 해군 수상함 협회 연례 심포지엄)</a></p><p class="event-loc">미국 버지니아주 알링턴</p><p class="event-desc">미 해군 수상전력 현대화, 함정 MRO, 해상 무인체계 및 방공·미사일 방어 논의</p></div>
+<div class="event-item"><div class="event-top"><span class="event-date">2027-01-19 ~ 01-21</span></div><p class="event-name"><a href="https://www.defenceiq.com/events-internationalarmouredvehicles">IAV 2027 (국제 장갑차량 컨퍼런스)</a></p><p class="event-loc">영국 판버러</p><p class="event-desc">차세대 전차·장갑차, 능동방호체계(APS), 지상 무인전투차량(UGV) 획득 전략</p></div>
+<div class="event-item"><div class="event-top"><span class="event-date">2027-01-19 ~ 01-22</span></div><p class="event-name"><a href="https://shotshow.org/">SHOT Show 2027 (국제 총기·전술장비 전시회)</a></p><p class="event-loc">미국 네바다주 라스베이거스</p><p class="event-desc">소화기·탄약·광학장비·전술장비 및 특수전 장비 종합 전시회</p></div>
+<div class="event-item"><div class="event-top"><span class="event-date">2027-01-25 ~ 01-29</span></div><p class="event-name"><a href="https://www.idexuae.ae/">IDEX &amp; NAVDEX 2027 (아부다비 국제 방위·해양방위 전시회)</a></p><p class="event-loc">UAE 아부다비 (ADNEC)</p><p class="event-desc">중동·아프리카 최대 격년 종합 방산·해양방위 전시회로 지상·해상·방공·유도무기 수출 상담이 집중되는 핵심 행사</p></div>
+<div class="event-item"><div class="event-top"><span class="event-date">2027-01-26 ~ 01-28</span></div><p class="event-name"><a href="https://www.militaryam.com/">Military Additive Manufacturing Summit</a></p><p class="event-loc">미국 플로리다주 탬파</p><p class="event-desc">3D 프린팅·적층제조 기반 군수·MRO 혁신 논의</p></div>
+<div class="event-item"><div class="event-top"><span class="event-date">2027-02-15 ~ 02-19</span></div><p class="event-name"><a href="https://www.aeroindia.gov.in/">Aero India 2027 (인도 국제 항공우주·방위 전시회)</a></p><p class="event-loc">인도 벵갈루루</p><p class="event-desc">전투기·무인기·항공전자 및 인도 현지 공동생산 협력 논의</p></div></div>
+    </section>
+
+    <section class="card">
+      <details>
+        <summary>
+          <span>수집 원문 전체 목록 (38건)</span>
+          <span class="toggle-label">펼쳐보기</span>
+        </summary>
+        <ul class="raw-list"><li class="raw-item"><div class="raw-meta"><span>1</span><span class="tag tag-kr">KR</span><span>디일렉</span><span>12.31 06:10</span></div><a class="raw-link" href="https://news.google.com/rss/articles/CBMiZkFVX3lxTFBjWEhIZURQZG5FYUZEQmtjNnBWVlVacnRxMVBycmgzcm1OSGY4alJxeVpERzNiT3JzTXlSUDVyWjNQaVJiTlF4QmZSQ3ZTNG1PdXlGbnVIZXhEeGNXbExkQUc5c2xudw?oc=5">방사청, 고속전투주정 &#x27;청새치&#x27; 인도</a></li>
+<li class="raw-item"><div class="raw-meta"><span>2</span><span class="tag tag-kr">KR</span><span>에너지경제신문</span><span>12.31 08:05</span></div><a class="raw-link" href="https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ERTY5QmRIYUdWNngwZEpua216RTZxUlR3djhwdlhqY0tybFNXZWd3SUU1SnlGRlQwNU9vd0wybkxrZk5xMzdEcGRfYXNvcW1qakRkLVZIUGdIekxNWlozMmpiVQ?oc=5">잘 팔리는 K방산, 이제는 얼마를 남길건가 [2027 투자노트-③방산]</a></li>
+<li class="raw-item"><div class="raw-meta"><span>3</span><span class="tag tag-kr">KR</span><span>주간동아</span><span>12.31 07:00</span></div><a class="raw-link" href="https://news.google.com/rss/articles/CBMiZEFVX3lxTE0takdoc0toY0lVYXZnbS0tYjBJNFpnM0ZkbmFjV25WejNhRTNiSEFLVWF2bHY4b0d5cE1qSWNDQ1QxRzFVd19LSERYX2lZcW1GZVloa3d2d0I4Q2RnbWVwOEtqWk8?oc=5">한화시스템, 233억 원 규모 국방 AI 기술 개발 착수</a></li>
+<li class="raw-item"><div class="raw-meta"><span>4</span><span class="tag tag-kr">KR</span><span>신아일보</span><span>12.31 05:00</span></div><a class="raw-link" href="https://news.google.com/rss/articles/CBMicEFVX3lxTE9yUkVZSU9Ga21jaTQyWkpUdHo0SU53WWFCSVN2d3JJby1QVWhRVnF4M3c2SkxMeEt5T2wwYmthN3dVRmNaWXdFOWEyb0FOMFJPX3FzcFVHb0lrMWJyVVBmNEVKaUMyaUVsT242bUNOQWY?oc=5">[2026 결산-⑪방산] 수출 수주 &#x27;반토막&#x27;…한화-KAI 인수 논란·LIG 비리 의혹</a></li>
+<li class="raw-item"><div class="raw-meta"><span>5</span><span class="tag tag-kr">KR</span><span>글로벌이코노믹</span><span>12.31 04:09</span></div><a class="raw-link" href="https://news.google.com/rss/articles/CBMiggFBVV95cUxPSG14dlpqalQtOGp6SmtqOUZvd2d1S0NRTlk1b0d2Q2h5VzVQM2E2cWhzeUpCTFAzTGZUTVRwQ19tSzRfYVAzRzUybXlmYkR4NkxYVHJwNmZoXzhGeWo1aFl4OVJiM1BTMzl4Z0dXSEVpUkhGYWdrZm0zME5zaHdvNldB?oc=5">방위사업청, 무기 연구개발 기술배점 90점 상향...저가 입찰 차단</a></li>
+<li class="raw-item"><div class="raw-meta"><span>6</span><span class="tag tag-kr">KR</span><span>뉴시안</span><span>12.31 06:42</span></div><a class="raw-link" href="https://news.google.com/rss/articles/CBMibEFVX3lxTFBHXy0tZG9qa1E2LUd5V2lBVTQ5bzR6c1hWaEJPVzIyWFYwbmNjRk9CNHhTSndJZUJXMnFpTldJMGFoWkZtN3A5bkFDd0s2bTR4dG9NOGdqY2RyeDBQUEREMl92cnhYQmg0eUhPXw?oc=5">[2026 K-산업 결산 조선·방산⑧] 잘 벌고도 고민 깊었던 K-조선·방산…내년엔 다시 뛴다</a></li>
+<li class="raw-item"><div class="raw-meta"><span>7</span><span class="tag tag-kr">KR</span><span>스마트투데이</span><span>12.31 08:00</span></div><a class="raw-link" href="https://news.google.com/rss/articles/CBMiX0FVX3lxTE1yNmtkbzdHbmhPTTdhazNJdkJ5WU5IMEsxX0pLY2hqcTgwd1VrNHVRbHdDUEdKVVhBYUdiamd5SFFoNzB5bW5mamRON2tFQ3lxbEN1bnB2amc4U2dxc0dj?oc=5">[2027 산업 대전망] ④세계 재무장의 역설…한국 방산, 높아진 수출 문턱 넘을까</a></li>
+<li class="raw-item"><div class="raw-meta"><span>8</span><span class="tag tag-kr">KR</span><span>뉴스버스</span><span>12.31 00:53</span></div><a class="raw-link" href="https://news.google.com/rss/articles/CBMiakFVX3lxTFBiOXFqekhOQlQ1YWdsajZSX2lCMHlLc1B3LU5faHJIZzhXdnB4c1N3MzJERVZRUjdvNlJhYU44ZnNiRUZuYjVKanQ0RlIya0Z2SG9TZnFibjdsaEUyb3k5cGplLVhwS0JlWXfSAW5BVV95cUxOZzJ0LVJQY1JhTzRvQWREdHM5cERHQ2tDX0lUaEl5T1Izb2xTN3JJVWJtU1AzMU5YQWd6OHRQSUtiSFI4RjFXMFl0U1ZHM0RwTjZHaFE5RFFPczloZGhjUDB5X1hibjRjVjR5VVdvdw?oc=5">무기 수출 빗장 푼 일본, 수출 8조원 목표...K-방산에 도전장</a></li>
+<li class="raw-item"><div class="raw-meta"><span>9</span><span class="tag tag-kr">KR</span><span>중앙일보</span><span>12.31 05:31</span></div><a class="raw-link" href="https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ySmtTYjFzOXRSZ0NuQ09jWFFLTU10MVAzMEVaVXMzZ2NaUUlZTjExaDQ5V3Rndl8zX2I0YVM0QjFEeFVvMno1eWlrUE5TdXNiRERQU0d3?oc=5">[Vision 2027] 방산·항공·조선 경쟁력 높이는 상생 강화</a></li>
+<li class="raw-item"><div class="raw-meta"><span>10</span><span class="tag tag-kr">KR</span><span>굿모닝경제</span><span>12.31 06:30</span></div><a class="raw-link" href="https://news.google.com/rss/articles/CBMibEFVX3lxTE1ZZEhqR00xdDZHVDh0NUlZMllKVHdCSVVpU0FUVnJFVjhKQlI5OUZQUlQzT3B5VUJvdGpZQUpRdFJDdWVXQW9XWDFUOU1xMkZBT3RVQmJXSmF2ZUlSenNYMHBWaXVWSGFpS3drZw?oc=5">한화에어로스페이스, 천검 첫 출하… 유도미사일 양산 본격화</a></li>
+<li class="raw-item"><div class="raw-meta"><span>11</span><span class="tag tag-kr">KR</span><span>굿모닝충청</span><span>12.30 19:18</span></div><a class="raw-link" href="https://news.google.com/rss/articles/CBMickFVX3lxTFBpeVRHbVE4SngwbVFvV2RGRnJEVnh5aldCVGEzbkFiZUJKMzF3dGdHSF9Zb0k5VVFuMUNjcG1mMGo2bHU0eVRTWkRHYm9TMTVtVnFBZlJPSHhIOXgwNl9CV3RYQS1RR2I5NnV1ejJad29idw?oc=5">방산 입찰제도 확 바뀐다… 기술력 높이고 저가 경쟁 방지</a></li>
+<li class="raw-item"><div class="raw-meta"><span>12</span><span class="tag tag-kr">KR</span><span>한국정경신문</span><span>12.31 07:15</span></div><a class="raw-link" href="https://news.google.com/rss/articles/CBMiUkFVX3lxTE95dHBPaF9rTThLSWwwNFFiOGgyUmpwSUJoTmR5eGV4SWtmaXlTcGY1bFZOekM2UDFOampRd3ZUNzNPWkxSSjZTeUw4RW1oek5jRFE?oc=5">한화시스템, 전차 성능개량 사업서 추가 일감..1491억원 규모 장비 공급</a></li>
+<li class="raw-item"><div class="raw-meta"><span>13</span><span class="tag tag-kr">KR</span><span>톱뉴스</span><span>12.31 07:51</span></div><a class="raw-link" href="https://news.google.com/rss/articles/CBMib0FVX3lxTE1sY2lmRzJMNjZBVDRCNFN4M0g3OHNuSWFjMTQ2T3JsamtaWmR3bE1qSHhhNFA3ODdmRUJvZm04a1VvdlY4cEE3d2VUMDViS1RFcVJ3Q3dndEIxWXdtMVQ2clR0d051NmZ1V2pjSkZ3dw?oc=5">방산고, 고3 전환기 교육과정 &#x27;스물 ON 방산&#x27; 운영…졸업 후의 삶을 준비한다</a></li>
+<li class="raw-item"><div class="raw-meta"><span>14</span><span class="tag tag-kr">KR</span><span>전자신문</span><span>12.30 18:22</span></div><a class="raw-link" href="https://news.google.com/rss/articles/CBMiTkFVX3lxTE1IQ2dHQmhVczVLRWJoRnU5cGdoa1l5UHNieTVoU29pNkk1dmtzWmFlaDYwMnNuUHlvSXduUmVyQ3puclFvZjhuOGQzQnFXUQ?oc=5">테크트랜스, 코모텍 기술 기반 항공·방산 실리콘폼 KAI 납품 완료</a></li>
+<li class="raw-item"><div class="raw-meta"><span>15</span><span class="tag tag-kr">KR</span><span>CBC뉴스</span><span>12.31 06:55</span></div><a class="raw-link" href="https://news.google.com/rss/articles/CBMiaEFVX3lxTE5HX1ljTTk0c01TVTFScEZrZnd0WkhMWVNGaUhLbzlZUldRT3BaR3J4Ul9wRGRvWjRGUGNXSU1aRGJucFJRajlFSDEzcjR3MXNSVDhHaFZpWjAyTDQ1cGxxRHFIbW4yNWpr?oc=5">방산주, 엠앤씨솔루션 10%대 강세에 한화시스템 2%대…한화에어로스페이스는 3%대 약세</a></li>
+<li class="raw-item"><div class="raw-meta"><span>16</span><span class="tag tag-kr">KR</span><span>전남일보|진일보</span><span>12.30 16:32</span></div><a class="raw-link" href="https://news.google.com/rss/articles/CBMib0FVX3lxTE1YQ202UEhtX2MyYVE3dlRnSVF1MWZFX2o1R3dTZDJ6THZDVFFuZnJXaEtHdnJsY0NFcUd0ZWJ5WlV0Wm5DNVpXS3FBNDgyWDNFRVJOeTJ0VGR6Q0R5ZXlueVY3SjZlaDV2OTZMbVp0WQ?oc=5">한화시스템, 1491억원 규모 전차 포수조준경 수주</a></li>
+<li class="raw-item"><div class="raw-meta"><span>17</span><span class="tag tag-kr">KR</span><span>디일렉</span><span>12.31 06:10</span></div><a class="raw-link" href="https://news.google.com/rss/articles/CBMiZkFVX3lxTE1yRk9aWjlJX25iZzE1Y1FjUHpkM3VaUmRzTkR0QWNTNTFLVGpUUFE0SUdwbG5udVA2d1pKLWxiY3F2Mm9oQnpxR01OU3VYYlJrbDJRSWg1ZVZCdWFnM3JxTUxpeGIzdw?oc=5">방사청, 3600t급 호위함 &#x27;전남함&#x27; 인도</a></li>
+<li class="raw-item"><div class="raw-meta"><span>18</span><span class="tag tag-kr">KR</span><span>굿모닝충청</span><span>12.30 19:16</span></div><a class="raw-link" href="https://news.google.com/rss/articles/CBMickFVX3lxTE9VdjBXSmNuLXZOMzNvYnNBOHowTnRfUVhhcXJiOXdrcmYtaU14LTRJZGdobE1jN3c0V3Vfakw3Ul9VQXhaNS1QQ19WeEt0RXdpZ05Ya0Q5dS1FM01IdjJlVDJQZ19LWmhkOThKLU5LbDJNdw?oc=5">K-방산에 병역인력 힘 보탠다… 방산업체 신청 인원 전원 배정</a></li>
+<li class="raw-item"><div class="raw-meta"><span>19</span><span class="tag tag-kr">KR</span><span>디일렉</span><span>12.31 06:10</span></div><a class="raw-link" href="https://news.google.com/rss/articles/CBMiZkFVX3lxTE4yVGtsRHFmZV9QTXNMZHBSYXVXdkpTTkJrWjRNbjluakRIUjB4OGJYLV9wNFFYQUp0UkpDOS10bHZqX1VSY0pxZF9GcFVHdHpCdWs3aXpfRFQwY20zQUh2QzVlVzg4dw?oc=5">LIG D&amp;A, KF-21용 장거리 공대공 유도탄 개발 수주</a></li>
+<li class="raw-item"><div class="raw-meta"><span>20</span><span class="tag tag-kr">KR</span><span>코리아비즈니스리뷰</span><span>12.31 07:28</span></div><a class="raw-link" href="https://news.google.com/rss/articles/CBMilwFBVV95cUxPTG9ZMHJVdmNKX3EwUmpLQWtIbWJnZUt6aUNFVmNtbUx2YktKSkQtRzVFdHIwNmt1UnU1X09jVWZkMUh1N01rUkhwTlpGNjhGdkFGNmxndnh5Umt5cE9CWlNITldXSWpteDBzdjFpaG1NdDduWmR5Y1ROU28xcFluYkVVcGFYYWhiQ2lHTWZBbXZ1UWN1emZF?oc=5">현대로템 조직개편으로 본 의사결정 속도</a></li>
+<li class="raw-item"><div class="raw-meta"><span>21</span><span class="tag tag-kr">KR</span><span>불탑뉴스</span><span>12.30 22:59</span></div><a class="raw-link" href="https://news.google.com/rss/articles/CBMiY0FVX3lxTE4wT3BpYU4zWWpxSmhIYWNOWWhYRXQyRHR0V083Z0xNZWxjelNIQk81V2ctYm1OQmZNRjE3NjFiSEtmZ2ZXOFhpVVBtV3FEbEtDMHFTTUYyUFZVX2ZIRW44azBhVQ?oc=5">방위사업청, 광운대와 방산 전문인재 육성 협력 강화</a></li>
+<li class="raw-item"><div class="raw-meta"><span>22</span><span class="tag tag-kr">KR</span><span>대한경제</span><span>12.30 13:45</span></div><a class="raw-link" href="https://news.google.com/rss/articles/CBMic0FVX3lxTFBGTEhQWmRpWkZ0UzJUOEo2OEhpYTdfZk5xV1g3Y2pUcUpkT09QUGw1S1ZnaXN4UUYxQ0tudGF3ZExrNGFQVzlGcDNpM3lnN1lqVnlscEFlSnh6QkhQblpCRHZ6WlFXTVpEZ3hCcWFTSFdoQUk?oc=5">한화에어로스페이스, 헬기용 유도미사일 ‘천검’ 출하</a></li>
+<li class="raw-item"><div class="raw-meta"><span>23</span><span class="tag tag-en">EN</span><span>Reuters</span><span>12.31 04:21</span></div><a class="raw-link" href="https://news.google.com/rss/articles/CBMivAFBVV95cUxQQVhLNlBlZ2ZfYnlxZEFMVV8wUXpGTl9wQmlYZUVfZzM4NW9CN0MxU0Frc1EzOEFzNXJrSWMybWJ6N1pGc0t3X2IxNHFWT1NWaEpCQ0Z0aHN4SlY0czVTSnJkQzA0ZXF1SFRHN3VsU3BkUXlGR3RwSkNiRGlyWGx2amdjeEhvQkJmU1BoTEk1UVdTVkdodzBDMzlCYXRpa19KNGtYWGhRY0doTnFBd09fSFo2ZUZUUGU0ZDU1bQ?oc=5">EXCLUSIVE: Trump saw Israeli intelligence suggesting Cuba threat, sources say</a></li>
+<li class="raw-item"><div class="raw-meta"><span>24</span><span class="tag tag-en">EN</span><span>TWZ</span><span>12.31 04:24</span></div><a class="raw-link" href="https://news.google.com/rss/articles/CBMiigFBVV95cUxOR1VRUVhva2E4b2xsZW96M0hQcV9NeEZuYzNCRzRYNm5QSEhRY0M0LXJ6OUdJN05wMEFDbEI0WjFYelZXWnlBOGFFaUxYY09kb0JlRzR3a1dRYUlBcnF1LTBOR1JTRFlaaTNxTGJpeGEyaEV1clNPMG9tMEtYaTJMZklSMWlQOUI0blE?oc=5">China Eying Sixth-Generation Naval Fighter: Pentagon Report</a></li>
+<li class="raw-item"><div class="raw-meta"><span>25</span><span class="tag tag-en">EN</span><span>The Defense Post</span><span>12.31 07:03</span></div><a class="raw-link" href="https://news.google.com/rss/articles/CBMiugFBVV95cUxNc0JSTnFhMmhVNkNTTlJSSUxGc0RKWlJXTGNBT2h0b1RkdHF0b3hZWkNsVGMwRjNMeGIxMm5naG1KMm5lZXNDX1ZNaXJwZkZ5VTBoTGF3MUdMaUk0WkRWYkhwTi1aWWY3V3BuR2xQNGpmV2tGODI5VHYxZUxWenRZdDFHdExELXpfaGdCcG9fR1pVOUNDRTVlZE5WM1B5UkdSZUpjd3Mya2k1clVfRk9yeWxGOEpFaG9PMFE?oc=5">Turkey’s GÖKSUR Air Defense Missile Fires Straight Up in the Dark for Night Test</a></li>
+<li class="raw-item"><div class="raw-meta"><span>26</span><span class="tag tag-en">EN</span><span>Military Times</span><span>12.31 04:36</span></div><a class="raw-link" href="https://news.google.com/rss/articles/CBMixwFBVV95cUxNQUdZZXc2TXNPZWgydERXQi1oWHk4c19Sa3FUNmdVODlRWmNnaHFQRDJBWDJ2M2lKLWpTSFo4S1pIbWZ4RURmVDVLSjltT0xQVVNwLXBWbGM5RFZ4LUZwUjQ1LVJKZ0M2bE5zVTVMNVYxWHE4cmNsYzRvVEZyYm1YamhXdFpRc01meVV3Qm9oNEdQSFBqQmJ3dUsxVXUwQ01OM2ZJVm0yUXFvaE1TTEFZWEk3cmtIYU5ydTFBRzZGQ1Vndjd0VTM4?oc=5">SOCOM, Marines get autonomous drone killer that can take out Shaheds</a></li>
+<li class="raw-item"><div class="raw-meta"><span>27</span><span class="tag tag-en">EN</span><span>WPEC</span><span>12.31 04:19</span></div><a class="raw-link" href="https://news.google.com/rss/articles/CBMiqAFBVV95cUxNU25fT2d6ZXZuR09jeFR3R3FxY2hkV2Q3MmwtV1M2VzRDc3VXbWFCM2VaUV9RY0Vtdzl4dFhMWHVhZzAzb3ZZOHlSSDZNUjExSGZOMlBhYmU0THNHQzdiU3BpSlRoc0tmTFpMWG1WWVVuSUJNS1NaOVYzX1JzOHBMWFdNQ3dGRWh6SHlsSXR2ZUo1d2xHdzNxcWNfNDhQal82anNMdTZoNEI?oc=5">Missile launchers on the shoreline: Trump&#x27;s Palm Beach defenses staying longer</a></li>
+<li class="raw-item"><div class="raw-meta"><span>28</span><span class="tag tag-en">EN</span><span>USNI News</span><span>12.30 23:52</span></div><a class="raw-link" href="https://news.google.com/rss/articles/CBMipgFBVV95cUxNYkJrNjZtelp3WGxtcjFFZUdmUXFWR3NQcFVfWVRHUjJCMHhxeW1oZUdaQTQzVS1fQy1ySEpPUWg5WjlLejBCeTNUdFhCS3VNdXFBQmFkSWtrVklWUzhGTFgxUkVjalR5R19CS25TMk1OcEtpMUJubHlQUzB0azdfX0M1aGt6b28tYVQ5ck15QjRVLTByN3dYdVZUcHpVZzkySV9IcE9B?oc=5">Pentagon Annual Report on Chinese Military and Security Developments</a></li>
+<li class="raw-item"><div class="raw-meta"><span>29</span><span class="tag tag-en">EN</span><span>WPTV</span><span>12.31 07:05</span></div><a class="raw-link" href="https://news.google.com/rss/articles/CBMi-wFBVV95cUxOblVwcEZ4cElrUVpUWmQ4UzFsNnlNbUlxcnVfWWJDLXRzRm0xTU1uam9IQ2lpV01xRjUySnVNdjEtaWZFZDBYNjVLel9Ua2dyMTIxYTBOUVdKM3hsYVBFUUZ0Y0txN2I4cllMNEVURG92aDJqLXVyUXQ1bDhaOEFmT2xYS2FkekhBbGU5YUpZQXE1a2Vfa2oyeWFRMmVBM0hqNzBGN0lKenFBZHBfRnYySi1SUjcwNHFpbWpuUjY1T3YwWGhHWWNDbzV0VjlXdU5Kb1Q1NXhhdDdkUmtHQzd5ek0yZEw0bFhyVlc0SWZHYjZ4SnZkMWFJQVQ4Zw?oc=5">U.S. Army seeks to keep missile defense systems near Mar-a-Lago longer, raising questions among residents</a></li>
+<li class="raw-item"><div class="raw-meta"><span>30</span><span class="tag tag-en">EN</span><span>Aviation Week</span><span>12.31 07:48</span></div><a class="raw-link" href="https://news.google.com/rss/articles/CBMipgFBVV95cUxNUHA1UHpTdXppWVIyRlA1eGRWVzdRaDhNTGNKV0dIM2lpTVRxRnk2MFpHTC14bkQ4eFlVelZOOF80ZU83Rl82RnIycHFNeHctbXlyN05ydFdjZXJRZVFNbHQzdXJIYl8weWdHRVhOc0p4OUl5OUhxcS1Udy0ycEl0Z1hkV3RTaU01bXNUb3VBSG9LZ0xDUmszWTFZdGl6LUVIV1BwVjJ3?oc=5">Taiwan Taps Chipmaking Prowess To Counter China With Drone Sector</a></li>
+<li class="raw-item"><div class="raw-meta"><span>31</span><span class="tag tag-en">EN</span><span>The Jerusalem Post</span><span>12.31 02:14</span></div><a class="raw-link" href="https://news.google.com/rss/articles/CBMiX0FVX3lxTE5hOXV0MDl4emZKclFDYXBfdzkzd1ZsSjExZ2V6eV9XZjYyb0lQZ2xfT2x0SVp1N3ZXQS1RMC00aTdsajh3VjdkWVV0bWFFOFppMk82NDJXZ3prTG9Qc053?oc=5">Turkey removes Russian S-400 defense systems, seeks to reshape ties with US</a></li>
+<li class="raw-item"><div class="raw-meta"><span>32</span><span class="tag tag-en">EN</span><span>24/7 Wall St.</span><span>12.31 04:58</span></div><a class="raw-link" href="https://news.google.com/rss/articles/CBMihAJBVV95cUxQT01yUkU3YUNpcHJmMElaZm13eWpzd0NubGl0b2Jud1hpSXFkaHN3cHNUMURvYzZMNG9KeDlNUzJndS1Pc2NuNEpFQ05BRl9CX2RVY2xaNWtGZGo1SzQ5a3cwa2lIVENaUmtBSFB0NVpfY0dqaXd2SXMyZmluMVd4WG5sdTU2amJMTjE4STRWU0ZRbloyYlpIVTZBbnlEVDV1R1BDRWtERkphTlJjdUh3VmI2S1FkTG5sSW05aEtQX0lPMGFPTDdjM1d5SXJKdUVQUXdxVjdRRzhGN1M0blp0YWNiUTgyaDBBdkJieDFMWnlLRGYzSVp5bXNKbkxwVGJ0azRKZw?oc=5">Red Cat Is Down 7% Today and 72% This Year as Drone Stocks Slide After the Fed Minutes. What Will It Take to Get RCAT Stock Back to $3?</a></li>
+<li class="raw-item"><div class="raw-meta"><span>33</span><span class="tag tag-en">EN</span><span>256 Today</span><span>12.30 23:00</span></div><a class="raw-link" href="https://news.google.com/rss/articles/CBMinAFBVV95cUxQZXRQaDNvdHB3ejdOVkN3a3FFWWc1dWtGczVod25xN0RRbGVFYkNOR0p3c2ZqUE9oR3ZNWk1nY1hEOVowazNFR2d6R05WdVZRTWVIRDR4QWZGX1Zfc2xlNlNjS0dCRHFuY0dBYUpkaDRndXhDR1RER0k1U1JLTjFZNktaa21mWThNQ2JDOXR1Xy1FZkd5VmdrQjVoMUk?oc=5">Huntsville firm awarded $13.4 million to support military health operations</a></li>
+<li class="raw-item"><div class="raw-meta"><span>34</span><span class="tag tag-en">EN</span><span>The Defense Post</span><span>12.31 07:03</span></div><a class="raw-link" href="https://news.google.com/rss/articles/CBMitwFBVV95cUxNOEo1OGtINFJldU5uajZiblNETkQ1akRleTQyRXRNWHNSMTdjdGp0Mks1RXpkRU5ibkhfTWFmSGdOUk10NjdDU05YVUZBalJJNDJ1OTByQXpLRGhNeERVM3VNT0l6RDZSUkFuRGdsOVBRNkVWUlp6S3htZGlaUXgwLU13b1hudDAxZUJCWVJfNkFYeXV3WUhzUmZyVWZhNXBJVGpHWTNjNmJKYU1fLWR1Mjl5cVJoQUk?oc=5">Drone Attack Kills Indian Sailor on Cargo Ship in Strait of Hormuz, India Says</a></li>
+<li class="raw-item"><div class="raw-meta"><span>35</span><span class="tag tag-en">EN</span><span>The Defense Post</span><span>12.31 07:03</span></div><a class="raw-link" href="https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSFdESnJSVDdfY2xuUWNCYUhLM0N1d1FSMjJLdHJFNlNuSWlqZlBKUllQWXVjbGxpSy1NTm9vc00wcE53YW5GTXZ5ZVV0dHRHc3kxSVlNUUV0MXhfcFdPMXNSWUl5ZGdlZXFYNU5PNmFXaHBLZTZPcy1ZQl95UnV0RjVuSkFfNE9HYkgwRm5Ha2Iyb3p2SlN1S0x3ZUlTVHo0a0I2c0FuM2c?oc=5">Shield of the Americas Leaders Back US Security Concerns Over Cuba</a></li>
+<li class="raw-item"><div class="raw-meta"><span>36</span><span class="tag tag-en">EN</span><span>The Defense Post</span><span>12.31 07:03</span></div><a class="raw-link" href="https://news.google.com/rss/articles/CBMipwFBVV95cUxPZWlNMnVsNldLTG8yaXRhRmpwbU90R0FEVm5HUTBGY2hlLTJoZ3BlZTdWQ1VUOUdobVRnd0wxalM5UEk0UnE2QnpyTDRXYjlwZjd4bXVCMWhsSTRPS0ZxclRNOXJYSlpYSDloXzRfZ2F4eUR1cGpmczV6cnBCTUFWSV9VTHdVTTVXNEVRQ3hMMDNkRzFVQVNxcDBYUjNsMUdjd2xXVTJIQQ?oc=5">US Says China’s Military Sought DeepSeek, Alibaba AI Models in 2025</a></li>
+<li class="raw-item"><div class="raw-meta"><span>37</span><span class="tag tag-en">EN</span><span>The Defense Post</span><span>12.31 07:03</span></div><a class="raw-link" href="https://news.google.com/rss/articles/CBMirwFBVV95cUxPeVRKOEdRazNLSlZVT3VjQUxXbmZwNWNKTldMa202THdLSV9wYWlFVmc0OFAzUE42Z291RlE2eHJLS1dnLVA5NnJKSXVpSjE4S0tPRlRYX0tiaTY4MGNMeWUxSjcwN25qR1RESEU1RWpxR0pZQ2czOHRMYWUwU1JmY24zSFZ4LTVXekN4Z1hROHBHZnVEMERYM2NGdEVwYXkwb1Z1cS16dkpXY3hsWV8w?oc=5">Japan Plans 80 Wingman Drones in Place of About 30 More Crewed Fighters</a></li>
+<li class="raw-item"><div class="raw-meta"><span>38</span><span class="tag tag-en">EN</span><span>The Defense Post</span><span>12.30 23:02</span></div><a class="raw-link" href="https://news.google.com/rss/articles/CBMid0FVX3lxTFBDWU4xRmMtQ2h5cHBVc2VqUFQ4QmhMYTRLOUwxNHNnMzYwYjRHNkhheDE2el9ZWVk3X19VR3dabkFPSF8wMFdUUkFaNXRIa1JsaG1mSVhiSTljQkNTQ2JlZDdNSDZXa3ctdDBDMC1IQjNxQVFqRmc0?oc=5">Germany Widens Probe Into Suspected Russian Plot Against Drone Supplier</a></li></ul>
+      </details>
+    </section>
+  </div>
+</article>
   <p class="footer-note">매일 오전 06:00 KST 갱신 · 요약 전용 큐레이션 · 원문 저작권은 각 언론사에 있습니다.</p>
 </main>
-<script src="data.js"></script>
 <script>
-  const editions = window.BRIEFING_EDITIONS || [];
-  let activeIdx = 0;
+  const btns = Array.from(document.querySelectorAll(".date-btn"));
+  const panels = Array.from(document.querySelectorAll(".edition-panel"));
 
-  function esc(str) {
-    return String(str == null ? "" : str)
-      .replace(/&/g, "&amp;")
-      .replace(/</g, "&lt;")
-      .replace(/>/g, "&gt;")
-      .replace(/"/g, "&quot;");
+  function showDate(date) {
+    btns.forEach(b => b.classList.toggle("active", b.dataset.date === date));
+    panels.forEach(p => { p.hidden = p.dataset.date !== date; });
   }
 
-  function renderNav() {
-    const nav = document.getElementById("dateNav");
-    if (editions.length <= 1) {
-      nav.style.display = "none";
-      return;
-    }
-    nav.style.display = "flex";
-    nav.innerHTML = editions.map((ed, idx) =>
-      `<button class="date-btn ${idx === activeIdx ? "active" : ""}" data-idx="${idx}">${esc(ed.label)}</button>`
-    ).join("");
-    nav.querySelectorAll(".date-btn").forEach(btn => {
-      btn.addEventListener("click", () => {
-        activeIdx = Number(btn.dataset.idx);
-        sessionStorage.setItem("defense_active_date", editions[activeIdx].date);
-        renderNav();
-        renderEdition(editions[activeIdx]);
-      });
+  btns.forEach(btn => {
+    btn.addEventListener("click", () => {
+      const d = btn.dataset.date;
+      sessionStorage.setItem("defense_active_date", d);
+      showDate(d);
     });
+  });
+
+  const saved = sessionStorage.getItem("defense_active_date");
+  if (saved && panels.some(p => p.dataset.date === saved)) {
+    showDate(saved);
   }
 
-  function renderEdition(ed) {
-    if (!ed) return;
-    const el = document.getElementById("content");
-
-    const headlinesHtml = (ed.headlines || []).map((h, i) => `
-      <li class="headline-item">
-        <span class="headline-num">${i + 1}</span>
-        <span>${esc(h)}</span>
-      </li>
-    `).join("");
-
-    const sectionsHtml = (ed.sections || []).map(sec => `
-      <div class="cat-block">
-        <h3 class="cat-title">${esc(sec.name)}</h3>
-        ${(sec.items || []).map(item => `
-          <div class="news-item">
-            <p class="news-title">${esc(item.title)}</p>
-            <p class="news-summary">${esc(item.summary)}</p>
-            <div class="link-row">
-              ${(item.links || []).map(lk => `
-                <a class="src-chip" href="${esc(lk.url)}" target="_blank" rel="noopener noreferrer">
-                  <span class="src-name">${esc(lk.source || "원문")}</span>
-                  <span>${esc((lk.title || "").slice(0, 26))}${(lk.title || "").length > 26 ? "…" : ""}</span>
-                </a>
-              `).join("")}
-            </div>
-          </div>
-        `).join("")}
-      </div>
-    `).join("");
-
-    const eventsHtml = (ed.events || []).map(ev => `
-      <div class="event-item">
-        <div class="event-top">
-          <span class="event-date">${esc(ev.date)}</span>
-          ${ev.mine ? '<span class="tag tag-mine">원재 님 일정</span>' : ""}
-        </div>
-        <p class="event-name">${ev.url ? `<a href="${esc(ev.url)}" target="_blank" rel="noopener noreferrer">${esc(ev.name)}</a>` : esc(ev.name)}</p>
-        <p class="event-loc">${esc(ev.location)}</p>
-        <p class="event-desc">${esc(ev.desc)}</p>
-      </div>
-    `).join("");
-
-    const rawHtml = (ed.raw || []).map((r, idx) => `
-      <li class="raw-item">
-        <div class="raw-meta">
-          <span>${idx + 1}</span>
-          <span class="tag ${r.lang === "KR" ? "tag-kr" : "tag-en"}">${esc(r.lang)}</span>
-          <span>${esc(r.source || "")}</span>
-          <span>${esc(r.pub || "")}</span>
-        </div>
-        <a class="raw-link" href="${esc(r.link)}" target="_blank" rel="noopener noreferrer">${esc(r.title)}</a>
-      </li>
-    `).join("");
-
-    el.innerHTML = `
-      <div style="display:flex;flex-direction:column;gap:14px;">
-        <section class="card hero">
-          <h1>${esc(ed.title)}</h1>
-          <div class="meta">
-            <span>기준일 ${esc(ed.date)}</span>
-            <span>분석 기사 ${esc(ed.article_count)}건 (국내 ${esc(ed.kr_count)} · 해외 ${esc(ed.en_count)})</span>
-            <span>향후 60일 일정 ${esc((ed.events || []).length)}건</span>
-            <span>생성 ${esc(ed.generated_at)}</span>
-          </div>
-        </section>
-
-        <section class="card">
-          <div class="section-head">
-            <h2>오늘의 핵심 헤드라인 10선</h2>
-          </div>
-          <ol class="headline-list">${headlinesHtml}</ol>
-        </section>
-
-        <section class="card">
-          <div class="section-head">
-            <h2>분야별 주요 동향</h2>
-          </div>
-          ${sectionsHtml}
-        </section>
-
-        <section class="card">
-          <div class="section-head">
-            <h2>향후 60일 주요 방산 일정</h2>
-            <span class="count">국내·국제</span>
-          </div>
-          <div class="event-list">${eventsHtml}</div>
-        </section>
-
-        <section class="card">
-          <details>
-            <summary>
-              <span>수집 원문 전체 목록 (${esc((ed.raw || []).length)}건)</span>
-              <span class="toggle-label">펼쳐보기</span>
-            </summary>
-            <ul class="raw-list">${rawHtml}</ul>
-          </details>
-        </section>
-      </div>
-    `;
-
-    const det = el.querySelector("details");
-    const lbl = el.querySelector(".toggle-label");
-    if (det && lbl) {
-      det.addEventListener("toggle", () => {
-        lbl.textContent = det.open ? "접기" : "펼쳐보기";
-      });
-    }
-  }
-
-  const savedDate = sessionStorage.getItem("defense_active_date");
-  if (savedDate) {
-    const found = editions.findIndex(e => e.date === savedDate);
-    if (found >= 0) activeIdx = found;
-  }
-  renderNav();
-  renderEdition(editions[activeIdx]);
+  document.querySelectorAll("details").forEach(det => {
+    const lbl = det.querySelector(".toggle-label");
+    if (!lbl) return;
+    det.addEventListener("toggle", () => {
+      lbl.textContent = det.open ? "접기" : "펼쳐보기";
+    });
+  });
 </script>
 </body>
 </html>
