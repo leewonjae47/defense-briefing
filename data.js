@@ -1,5 +1,707 @@
 window.BRIEFING_EDITIONS = [
   {
+    "date": "2027-01-02",
+    "label": "01.02(토)",
+    "title": "01.02(토) 방산소식",
+    "generated_at": "2027-01-02 05:51 KST",
+    "article_count": 44,
+    "kr_count": 22,
+    "en_count": 22,
+    "headlines": [
+      "김일동 방사청장 신년사: '핵추진잠수함·KF-21 빈틈없이 관리'…100대 무기체계 공급망 조기경보체계 완비",
+      "현대로템, 3.3조 개량 승부수…'드론 잡는' K2 가디언 공개·슬로바키아 K2 후보 재부상",
+      "KAI, KF-21 8대 인도 완수·개발비 1.2조 절감…2027 매출 6조·2030년 11조 목표",
+      "한화에어로스페이스, '개량형 K9' 개발 완료…내후년(2028년) 본격 양산 추진",
+      "브라질 방산 수출 승인액 34.2억 달러 돌파(4년 연속 최고치)·베트남 비엣텔 첫 자국 설계 헬기 VT-H1 비행 성공",
+      "미 정보당국, 쿠바·니카라과 드론 전력 중국 의존 경고…미 공습 피격 시설 드론 제조 확인",
+      "핀란드, Kh-101 미사일 사건 후 NATO 합동 방공망 합류·폴란드, 러시아 드론 추락 사진 증거 제시",
+      "Palantir 기업가치 5,000억 달러 돌파…미 국방부 대형 계약 급증·Swarm Forge 드론 군집 확대",
+      "우크라이나·노르웨이 'Desna' 방공체계 협력·미사일 인도 지연 속 신규 방공 협정 체결",
+      "이스라엘, 개량형 아이언돔 드론·순항미사일 대응 시험 완료"
+    ],
+    "sections": [
+      {
+        "name": "정책·예산·획득",
+        "items": [
+          {
+            "title": "김일동 방사청장 신년사: 방산 4강 도약·핵잠·공급망 조기경보",
+            "summary": "김일동 방위사업청장은 신년사에서 핵추진잠수함과 KF-21 사업을 빈틈없이 관리하고, 100대 무기체계 공급망 조기경보체계 완비와 국방첨단전력사업법 제정을 촉구했다. 지자체(논산·순천)도 방산·우주 클러스터 육성을 새해 과제로 제시했다.",
+            "links": [
+              {
+                "source": "매일일보",
+                "title": "[신년사]김일동 방위사업청장 “차세대 수출품목 발굴…K-방산 제2의 도약”",
+                "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9taC00Xzlfb0FyTjE5azRPeGhIMzVJS0RUdGpDdzRJYXlOUnllcE1xa0xKTWpMN01fQWxZZ0FUZlA4bzZRSzVKYjhJU1FobTdaMlRMTmpHem1tOGQ3U2h3Y1l4ajA?oc=5",
+                "pub": "01.01 14:38"
+              },
+              {
+                "source": "연합뉴스TV",
+                "title": "[신년사] 방사청장 \"K-방산 제2 도약의 해로…핵추진잠수함 빈틈없이 관리\"",
+                "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBaZVVjQy1SVjRINVR2YWFmbkJQbndRallrVEI4UnlxSm5pQTBpSW1DWEhWb1lwT2NWNC1wbU1EczJQWDB2TEJTOGRkaHFLUGluQVpRQ0xyZUtUNTh1amlJQk5wbFNfVkU?oc=5",
+                "pub": "01.01 09:32"
+              },
+              {
+                "source": "한국경제",
+                "title": "방사청 “핵잠·KF-21 빈틈없이 관리\"…보훈부 \"민주유공자법 하위법령 마련\"",
+                "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5kRXBwdVhjUEstaUNNRnNfZndDcFAtemRjQUkyXzBkSDU1N1NnMlNUM2ladUdhY1lUTTExRWFVX29lSnoxTHdmeHY5RjZMdkEtRzJCSDdlZmlvdw?oc=5",
+                "pub": "01.01 10:16"
+              },
+              {
+                "source": "이뉴스투데이",
+                "title": "[신년사] 방사청장 “K방산, 제2의 도약 위해 역량 하나로”",
+                "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE04Z2ZjNG5PZmYtNFQ2TzllYWxLZkRPR19nVjlxTWNoUWRLNVBZWHU0SHh4c2F5cS1DMHFmbnVWZnY5MDU0ek8zSzA2WnJrQUlnUVRSRVVGMDl0cXhxREtnaUs2S3NfaHlxcmcxQ0NiUTPSAXRBVV95cUxNTUlncjB5Nm9EdHczNkl3U3VKbVV6QnAxa0Y1emMxX1ZZUHppUml0ZXllS0dtZXZvbHNEVS1nWG5OMVN6S1dFMnBuZFgwckszY05Mdjd6bVJqa1RqNktPNURQdzUzRmJHVFlvN1hLT0Q3WUhJTw?oc=5",
+                "pub": "01.01 16:03"
+              },
+              {
+                "source": "뉴스로드",
+                "title": "[신년사] 김일동 방사청장 “100대 무기체계 공급망 조기경보체계 조속히 완비”",
+                "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1yQzNPSmYxMGVvN28xSW9FdTFORzNSWkF4bXJ5V1ZMU0NjRHJqTlNwWC1XOEpRTTktRmhkeVRKckFacF9RdW1ZSEU1U0NmRHhhQllTQTBVS3VLMDZsdTRFNDlUTkl2TTFILUp30gFvQVVfeXFMT2x4eUoweW0xcmdmRXlBZUpnLWw0ZThaU2FFRFQ4VXR1dHEzamRkWl9aVFBFdERIUU1nQkZCclY2S2lEbE9YemZsVWZaOXFWRlgyT05mX3I3ZERPVG9oc3NnWFRRUFQ0Z3lpanBsMzFr?oc=5",
+                "pub": "01.01 20:24"
+              },
+              {
+                "source": "굿뉴스365",
+                "title": "논산시, 방산·딸기산업 새해 도약 다짐",
+                "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1aWXdScmFqZ0huREc0SXhaNkVSV3I0Q1RRYV9JU0tIRFpUb0ZybDVla1R1Z0UwQ0ZGUGZUbmNWU3NqWDRTQ1Azc25rYUJhWVFfVEVyZA?oc=5",
+                "pub": "01.01 13:49"
+              },
+              {
+                "source": "아이뉴스24",
+                "title": "김일동 방사청장 '안주 말고 방산 4강 준비'…국방첨단전력사업법 제정 촉구[신년사]",
+                "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9oVWVCMUlPckdlSERlb1lIY3RQMVVWZVE4aHpXSDgzQ01ub0pJemk3NWhGMDlsSGp0QzNsVlZ1UDloTnY3ckNvbU9nUTY?oc=5",
+                "pub": "01.01 10:31"
+              },
+              {
+                "source": "서울경제TV",
+                "title": "[신년사] 손훈모 순천시장 “방산·우주·반도체로 미래경제도시 도약하겠다”",
+                "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5idXBZQTUzb015ZjBTMFRETlVUYVhzUWFRNHctSzUyMzB3MWkxRWl1cWpPSHI1SHBOdnBGZFViRjNKa0Y5QXRPVXAyOF9jd2htTzNLSGxuV3RBRDI4U3Zmb2FNdUc?oc=5",
+                "pub": "01.01 08:30"
+              }
+            ]
+          },
+          {
+            "title": "미 정보당국 쿠바 드론 위협 경고 및 핀란드 NATO 방공망 합류",
+            "summary": "미국 정보당국이 쿠바·니카라과의 중국·러시아산 드론 의존 확대를 경고했고, 핀란드는 Kh-101 미사일 사건 이후 NATO 합동 방공망에 공식 합류했다. 폴란드도 영공에 추락한 러시아 드론 사진 증거를 모스크바에 제시했다.",
+            "links": [
+              {
+                "source": "Axios",
+                "title": "U.S. intelligence chiefs warn of Cuba's growing drone capabilities",
+                "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTVNXU3ZZWVpyWVRoNnd3SkI5d1RYNEJadW5BOTJTOGdUektzVUNGRWlNU09laS1oYXh4OTB3ZDE0YzI2SE5jWUwtd2x0aUxvNDhqSkJkbVc0TG9meEhTNXVzNnJLYjUtdVdTWF9kaC1jeWR0YVZEd1A4eHQ2ZHRhWV83WEU5Vl9qNnRvSkln?oc=5",
+                "pub": "01.02 01:43"
+              },
+              {
+                "source": "Reuters",
+                "title": "Cuba says drones built at bombed military site were strictly for defense",
+                "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNYUg0MmlMWjBLY0MtRDhvOG0zd3pCMy1kN2Ita0dEQjRsZ3k2M3VEd2VSTkFGeXhQZE1mcjZVX1J5aXlzbkw4UGw0ekJNOS1NQW0tUXZ6eUFwRU1XeWNMLWVWODRYOVBZbzJ4cFIxUndlRGtKaFQ2eFhBNmdjNE1lMlhURHk4UGRRYmlFWWprY2dLTTBXd052R093OWxBM2l0RWg3cFZZWEtGS0hpdVZ3Vk9pZzQyX3QzNWgzVkVGNWZ0UlRBSG5v?oc=5",
+                "pub": "01.02 02:51"
+              },
+              {
+                "source": "South China Morning Post",
+                "title": "Cuba and Nicaragua depending on China for drone systems, US intelligence says",
+                "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNOGt6Rk5jZExIS3dab25NaUU1WmFuY0FuQkFhZjF5akRxUWdRTDhKMmJiVmc3cGc0MXZVdVpwVjl4aVA5Z0s5Z3RjU1l2QkZpalZaclU5em4xeWYyQlRCSi1TbS1sVVB0MDhhMTF3SVdrbl84dTBudXNTOVd6QUVkLUJ1Y2RTSWh1Y3JqVTlNVTRoYXhYVFBvR2tBc1hYekpZeGdaaWM5UzBxV2FfNy1OY0k5NDE2RGpGUk9QSlBBT1B0bWNi?oc=5",
+                "pub": "01.02 02:57"
+              },
+              {
+                "source": "Facebook",
+                "title": "NBC 6. . New images show the damage to facilities targeted by U.S. strikes in Cuba. The Cuban government also confirmed that it was manufacturing drones and acknowledged that the photos released by the United States were authentic.",
+                "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNTzQ2TDJMOHRacURpR3lfM2RIZ1VHYmd5aVlFam4tN2dNQzFUTm16dVZSTHo3c2pyNklFaWRZM0xtQlp3NTdfbFJJV1NGbGZIS3pVOTU2ck5MZEdkUWR0SV9OaVpYdG54aE8tTTRIM0VWaE5EZnpMLWZMV0p0VWZuNW5GYnYtWEhhaVdremdxaExXeGw4WEpsRHMyVm0tR0JLbUszb09ESXUwZXFoYnRQZDZkT3E0QUs3YzdIZWhlNG1IOTg5SUZHRXBxN195RHlwY0FmeWhqOUljRE45aGhlbw?oc=5",
+                "pub": "01.02 04:40"
+              },
+              {
+                "source": "شبكة يافا الإخبارية",
+                "title": "US Intelligence Warns of Cuba's Growing Military Drone Capabilities",
+                "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5BekU5dUl5MDdIQkpTOTlXRWM4Q1N2c3htU3Z5U0R5MFhCMjdEb1UyeklKbHI2anF4cDRud2R1d1djWkNxTk1HakEtSi1FRTJw?oc=5",
+                "pub": "01.02 04:04"
+              },
+              {
+                "source": "CBS News",
+                "title": "Cuba says drones made at military site bombed by U.S. were \"purely defensive\"",
+                "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQczVwTDFEOE0teTdkaWsxRGNNVWZ4eXIwUUUzN2NURW5pN1ZEWWpVOGpKMHVMbmh0NWxEdHJwSnBvYzJiSUNIS3RpUHBZc0pRWmhOR21NZ1Y3bzJsYzlYekp4WnAyc3RyRDI2WjZad1MyaDBwZnRtc0Uyak15ckJwekZBRQ?oc=5",
+                "pub": "01.02 03:11"
+              },
+              {
+                "source": "Centre Daily Times",
+                "title": "Cuba, Nicaragua depending on China for drone systems, US intelligence says",
+                "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1ERVhweENxTTVGcW9rLWJ1dmdlUHV3ZHpGandLN3RfdUhfYVdTRWE2U2FrZ3RVSUFBbmxTTmJweEhQcEtWMTFVemJWWG9QUk9aVjZpOXAwaDlLMFg5blhqbzdvVWR2QjFjeEJrNVMxYVVjSkxJb19Jb3pDZEdIZw?oc=5",
+                "pub": "01.02 01:43"
+              },
+              {
+                "source": "BBC",
+                "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+                "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5FSTU2dERlYWh2RTNTaEYxWkdvdkozZmZ6S3hOUlBtUHo5VEFldzlVaWRER2lYX3pvQkJLYkJONHRHVHhuWmwxem13RkxkSkRuRThYeHpnMHItejA?oc=5",
+                "pub": "01.02 03:18"
+              },
+              {
+                "source": "Al Jazeera",
+                "title": "Cuba relying on China to develop drones, US intel assessment claims",
+                "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNb3VSdlVHdFFpako0ci1iM3hzMGlPSGtSRE94OW14RHpkT1FvVjBJLUhDeWVVV0d6dWxFUk0yOWhfRS1LTkd2LVZnVU51TmYwd01HY3M4UUlnTHZYUkN4VXJXZzNKdGliazJFQjVJaG1YMjNXalY5OUN4REpfamJHcWFOUExac1Y2eFN2Qnc0YkRsa0JjUFA0TmFnbHktLVNJckYzTVJtd1JHeVdJU0d1bkI4UdIBuAFBVV95cUxQcXpib0NmZGdvWFdSbmtZMVBtQ2lTSWNUZlBzeHFmQVlLRGZaT2RWV1BXS05PWlgyOVV5WHFoMVAtTUNKVGRYRFp0U053eEZtUEdKVTFrdFBvVW1PMzRKamVlRnVDWEtSY0NsVHlmeEVzWUJETXRtQkNXeElTT2YxLUtxbnhVYjZ3c0JuWjYzRXVRWHdabjlIcmlzRFhlTjF6RGtFNHpUYVVyMU1rSE0wd1lhLXgwR2JL?oc=5",
+                "pub": "01.02 02:42"
+              },
+              {
+                "source": "UNITED24 Media",
+                "title": "Poland Confronts Moscow With Photographic Evidence After Russian Drone Crashes on NATO Territory",
+                "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZGo3Y3NESHVNUGlaM0JxMkFzSVlHeXU3VjVqeXd2VTVZdmFiWDU1bmU4ZGkxbW5QY1pNdXI0VGFtVFZRaE0zOUhwOGJTTzJnajAtWjVoUlN1dVo0dHRodG5HODVBaWFRc3BHNGNOTHFlb2RoVF94dkJGNDcwZnBjUHd1b2pIdktLRkFxQmlrbXh3ZlJuSmUxU09jcHVoYmwtQ1BraldEZ1JxNUJFUTRSVV9UQnk4TXQzUlZBbm13ZWNpOWxWMFFFNklEZHh2Smc?oc=5",
+                "pub": "01.02 02:33"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "수출·글로벌 시장",
+        "items": [
+          {
+            "title": "슬로바키아 K2 후보 재부상·나토 20조 방산시장 한일 경쟁",
+            "summary": "슬로바키아 전차 사업에서 K2가 레오파르트 대비 30% 낮은 가격 조건으로 후보에 다시 올랐다. 나토 20조 원 규모 방산시장을 두고 한국·일본 간 경쟁이 가열되는 가운데, KF-21 수출과 함께 미사일 패키지 확보 필요성도 제기됐다.",
+            "links": [
+              {
+                "source": "디펜스투데이",
+                "title": "[글로벌 방산] 슬로바키아 공화국 수립일: 후보에 다시 오른 K2, 조건은 레오파르트보다 30% 낮은 가격",
+                "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9wZEJnc2ZCUkh3X3FQYndzdnFLTDlEX0g0TzRtb0hObjdSZEpDeW5IVjJLTWpqdUFtNnZwYkFkREszSHJQSWtnNTg1ZGhIWVhmSUFlRXJYOUwxRHVJUkxFcGJseFZ3WHFKTzJRdHh3?oc=5",
+                "pub": "01.01 19:41"
+              },
+              {
+                "source": "한국소통저널",
+                "title": "(최인식 AI경영이야기) 한국·일본, 나토 20조 방산시장 격돌…승부는 무기가 아닌 국가 신뢰다",
+                "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9hUnpJV1dmalN1dUw1OUlTWWNUVkdubUVDSUNOdWdEYXptZUVtaTNDVGwtTmV5UE5SRm81SmdSRVIzd0tmZmdaaExSSlZsRDFyc0tGMUt6eFlfYlpGYjRwSjF3MTNPTVJP?oc=5",
+                "pub": "01.01 22:53"
+              },
+              {
+                "source": "글로벌이코노믹",
+                "title": "KF-21 팔아도 미사일 시장 놓치면 반쪽 성공…한국 방산의 다음 승부",
+                "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOTHU1TVg5LTJ1WmVQTUJlcjVSUjgxdXB2YldlUkJDYWlRdzNIdi1QazlUOGlVdjlsMTk0TUdGcDNfVnFZdjE3Y0xGN0RpMzRMUFI2TFVIQ21wWTNfM2hyOVRMQ3d6UFJsQldKckdTU2tvQjByOGtSUnhpNE5OU0pJelMtTXk4dw?oc=5",
+                "pub": "01.01 15:03"
+              }
+            ]
+          },
+          {
+            "title": "브라질 방산 수출 승인 34.2억 달러 사상 최대·베트남 VT-H1 첫 비행",
+            "summary": "브라질의 연간 방산 수출 승인액이 34억 2,000만 달러를 돌파해 4년 연속 최고치를 경신했다. 베트남 비엣텔은 자국 설계 첫 헬기 VT-H1 시험 비행에 성공하며 방산 자립에 첫발을 디뎠다.",
+            "links": [
+              {
+                "source": "글로벌이코노믹",
+                "title": "브라질 방산 수출 승인액 34억 2000만 달러 돌파...4년 연속 최고치 경신",
+                "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcjJ6emxXNTBOcTVVVW9nX3QyeUtCV2xicnNMUnlTYXB6LTR6RTNvejVyLXQ1VEp6SWJjbTlGS3Zud1pBcThFaGN1aXFJSlFLNmpIWHVLTGVPRXplRVd0ckpobmNvNXNuSEs5eTJ2blUzSHN1OURPSFlyei1TSnl3bQ?oc=5",
+                "pub": "01.02 03:24"
+              },
+              {
+                "source": "글로벌이코노믹",
+                "title": "베트남 비엣텔, 자국 설계 첫 헬기 VT-H1 비행 성공...방산 자립 첫발",
+                "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOWmZDQktmeGxweEJvcTN5c0o3VUVGYVNuVERLSzd4em81c010TUtNSWQzS1VzNEZNdHkzazdvdW1qbHJmZmI5d1RRWjF4QUpKbmxkTzlPZnZXazU3eGdsMU9RUk9lRDFTYUxud1JDYWc0YWZpNkxjYlN4Yk43SkxmLUJ3?oc=5",
+                "pub": "01.02 03:26"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "육·해·공 핵심전력",
+        "items": [
+          {
+            "title": "현대로템 '드론 잡는' K2 가디언 공개·한화 개량형 K9 양산 로드맵",
+            "summary": "현대로템이 3.3조 원 규모 개량 시장을 겨냥해 대드론 능력을 강화한 K2 가디언을 공개했다. 한화에어로스페이스는 개량형 K9 개발을 완료하고 2028년 본격 양산을 추진 중이다.",
+            "links": [
+              {
+                "source": "한국신용신문",
+                "title": "현대로템, 3.3조 개량 승부수…'드론 잡는' K2 가디언 공개",
+                "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1YMmUxMHZfSXhZZFZPMllrdl9yaVJYQVFjdDlMdUs3cEhZUnQ1WjAwVThaRlFqcFF0ZXhIbGxwUDBMd2ZXbHVmTUUxZDJVN1pUOFNYYkNkNDcweGx1X0gyQWJ3ZzVTNXVqdURR?oc=5",
+                "pub": "01.01 17:49"
+              },
+              {
+                "source": "머니투데이",
+                "title": "한화에어로스페이스, '개량형 K9' 개발 완료…내후년 본격 양산",
+                "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ONFhPVWt2Q3p2bTNKc3ZoT1AtcVFsMWpNSVBlYlVhaHEwNTNDZmxvTGtDemxjU2dETlBwTXA4ZkFLLVVPTzlyRzlRY0VlUDRQX2RzeGFRWUlXUFloVUdWUUloOTlCM0JKcFVGQ9IBckFVX3lxTE0yUDVYVTdCRkNvS3NMTms4bGlOWW1kZ0dFVUJBUUJiNkJyRGl2d3VYdWwtU2Y2OXJyeG9vc3Vwa3RWc0UwZEQtX2w4ekN6MEE0ZHZfZ2NteWJaVXlXcF9QcjVXbnBlX240cnVHQ29kZ0pfUQ?oc=5",
+                "pub": "01.01 14:49"
+              }
+            ]
+          },
+          {
+            "title": "KAI, KF-21 8대 인도 완료·개발비 1.2조 절감",
+            "summary": "KAI가 KF-21 양산 8호기를 공군에 인도하며 첫해 공급 목표 100%를 달성했고 개발비 1조 2,000억 원을 절감했다. 김종출 사장은 올해 매출 6조 원, 2030년 11조 원 돌파 목표를 제시했다.",
+            "links": [
+              {
+                "source": "머니투데이",
+                "title": "KAI, KF-21 양산 8호기 공군에 인도…올해 목표 100% 달성",
+                "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5IdzRrRHp6YUpjaG9QNm1aZk44ajJ3OWVFUFh3WmZoV1dmNmJrcTNjSVc3ZHJoNlREVEh1N0YxcDNFREtsaFk4UTJqWWlXeTg4X0FxUTBtN1VfY2dyVEtXaldfYjc2MGhWdFEwZdIBckFVX3lxTE9ZYWVQczVWM0ZiZ1NnS1ZPNmxfZUIzTVdTbTI2TDVnVGlJVDh6VENmY2QzNjJzVWExazdEeVVEYXd5QXRNQVc5eW40c0l3S3FKWDJWLUNSUFVkTXQtemx0NVI3Q0gzbW1mekNmMHRtVVlrQQ?oc=5",
+                "pub": "01.01 23:59"
+              },
+              {
+                "source": "경남신문",
+                "title": "KAI ‘KF-21 8대 인도’ 완수",
+                "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1CX3I2Sm13ZlRLSGx5Z0xXUUoyRjB5VlZPY1hqc0JSbmVrbW9NTzdqQzlnRU1FcjRmWFlIWEUwTXRldldRZ2VZYmswNUp5a3VNRFpWN1dBSEE4bFJBb25fZVdIZjRGM0E3MTl3?oc=5",
+                "pub": "01.01 14:51"
+              },
+              {
+                "source": "지디넷코리아",
+                "title": "KAI, KF-21 8대 인도 약속 지켰다…개발비도 1.2조 절감",
+                "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5VeGNWbUdKdFFucWdGSUJ6OXM3R2g5LXBOZlhONExHOEI5RmwwYWRYaE9FVVJLdkFxWU5rbGQ5OENmUEhsSXR2cVVfSW1Mdm5vZWNOYTBB?oc=5",
+                "pub": "01.01 13:05"
+              },
+              {
+                "source": "팍스경제TV",
+                "title": "김종출의 KAI, KF-21 8대 공군 인도 완료…'양산 첫 해 목표 100% 달성'",
+                "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA1YmpNcUI3dzRiWWtTcFZ1SDI0ekkwcjRub3hBNFRRc2d4bmpJaW5TWXM2bkdTZUhvMF9SbHlmbURzb0JEcWtCOW0wMlI0LTJPX213djg3VFA1bFhvaFRmaThuRHVqUndK?oc=5",
+                "pub": "01.01 11:56"
+              },
+              {
+                "source": "아시아투데이",
+                "title": "김종출 KAI 사장 “ 올해 매출 6조 목표…2030년 11조 돌파”",
+                "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE82Y05tRGhBMXdEcjRSMjVNeFFGTlhMQjNtZFdZalhyb04xcjl1SXpGaHBBWU5rWm1MSUdiNEV5TThvSUxEeVZhU0xEOVlwM0hjcVpWWWZ0UHF4UXVDb1pBUmIxdy1zUnJBanJxcU9R?oc=5",
+                "pub": "01.01 07:00"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "미래기술·무인·AI·우주",
+        "items": [
+          {
+            "title": "미 국방부 Swarm Forge 드론 증강·대드론 방어망 점검",
+            "summary": "미 법무부가 항소심에서 국방부의 드론 방어 역량 부족을 언급할 만큼 본토·기지 대드론 대응이 핵심 현안으로 떠올랐다. 국방부의 Swarm Forge 드론 군집 파일럿 시험과 이스라엘 개량형 아이언돔의 드론·순항미사일 대응 시험이 진행됐다.",
+            "links": [
+              {
+                "source": "WPBF",
+                "title": "Palm Beach missile defense systems receive extended stay as Caribbean security alert is issued",
+                "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPeDlnQVlEOExjbUVqUU5UdTVIQ0YzU2ZBUVRFLUZ1REJiN3BpdU5OTjM5T2RjNjdmVF9nWW1VUkpQazlSZmNRV0hyQlJXRU4xdUdYajlQY2FENlcyY0VpTThIR0R2TkdqU29vVlhPZGNCUG9DdHlGMlAwUHd0dlZlVFVmZEppNFE?oc=5",
+                "pub": "01.01 18:28"
+              },
+              {
+                "source": "DroneXL",
+                "title": "DOJ Calls Pentagon's Drone Defense 'Inadequate' in Trump Arch Appeal",
+                "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZ21PUmtvV2RtdlNoTGw2YzJZam5pQXVEUE1aVS1WYmRxT2o4VWJDUVVXZ19ORVJLZjkyUnY5dzNWREE3QjRkNDhtYzREOGItX0VHbExrUjBGd0hlVlM4d2lqc1YzVFgtZ1YyMXl6YTU1LUJVZ0V1WFdvSHRnZnBCUXUzWWJEQU5UVTR2Z1NVSmdYcDJSZVYxWllR?oc=5",
+                "pub": "01.02 04:51"
+              },
+              {
+                "source": "Hoodline",
+                "title": "Pentagon Drone Buildup and Swarm Forge Pilot Test Explained",
+                "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSTBxWENpMjBQeEYzd1c3UkZJNUpuNy1nWmJrYjVwbmdTR3A5U0s4WHRfQzl3eVZTTkw3WFJ0U3RNLVhWa0diaHJqazMyU3hZdWwwTGduU1czYmxtZnZNRWhwclVwNnZTbnVEc05tSm1ONnZkdl9IRWQ3N1pKQm5TaGxrejJpQ2x5R3hVYWs3Ukd6MnZ2Rmx3dWJlNXRrZnlQWUduZEY5SzZHOW5HLTNOdQ?oc=5",
+                "pub": "01.02 04:41"
+              },
+              {
+                "source": "The Defense Post",
+                "title": "Israel Puts Upgraded Iron Dome Through Drone, Cruise Missile Test",
+                "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQnM5TGhzQklleGpTOVRkdVlpdnYwUXlzdXZraDBfdVJDWUVmSE0yQlpJWC1hV19uejNmYUxmTzNraWJGS2hTSDlIV1ctSXBGZ2Z1c0RGUWJMU1Y1ZVdONXRHTFB3eXQtanRJUWpueExfbUpEN1llcWZQZnhPSFZnUzlnRXNyb28tVzRVcUZEQk9lM2tLbEtIRmZFMWMzZ2w1UXduVjhB?oc=5",
+                "pub": "01.01 20:35"
+              }
+            ]
+          },
+          {
+            "title": "우크라이나·노르웨이 'Desna' 방공체계 협력 확대",
+            "summary": "미사일 인도 지연 속에서 우크라이나가 노르웨이와 공동 개발한 Desna 방공체계 등 신규 방공 협정 체결을 통해 러시아 공습 대응력을 보강하고 있다.",
+            "links": [
+              {
+                "source": "RBC-Ukraine",
+                "title": "Cuba enhances drone military capabilities - US intelligence services",
+                "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNm5wYUNPaGU1Z2ZMQ3BVRVFWMV9kUklBU1h0bnpiTXBCbFNkUm9IdmJ3cV9WQ2pUUGZKVkpjV0FRV0ZGUEdTRTdPcnNJN2M0b1ZHaVdneUpHUkxtUktQWWV2WWhxd0dRZWJiaDNVbU1DUmxoOXNWdmJZVGpJcDEycENZOUR0aVYxWjUtZWJlamlLV28?oc=5",
+                "pub": "01.02 03:25"
+              },
+              {
+                "source": "The Kyiv Independent",
+                "title": "What Ukrainian-Norwegian Desna air defense system could mean for Russian strikes",
+                "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZE9oV2RPZUwxV0lsM3JHaVZQSW5pV3J5ZGhtSFpSYklnN0dyMTZLUjNVWVdOakZiYXpSbjktWUczRlM3eGxTSlFrQnVCbkV0UjMzOFg1UnQ0WkYzejhkXzZkY1BfZFd2VGx3UWRkZU1UUEtpNnE0U0NNelMyRUsxVWFpRVM0dXNUdTdwR0NRRW1oSlJhOHZLUk0yV2xfd1VfT2VqclJrTW9Db0U0WFE?oc=5",
+                "pub": "01.01 23:55"
+              },
+              {
+                "source": "Zona Militar",
+                "title": "As missile deliveries are delayed, Ukraine reaches new agreements to strengthen its air defense",
+                "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPVVI2MXNjcU5FUzhkOXJ4WmZZN0xTNlJpcjRpTDhfM0NucktRUUVrNVFHVjhRRDNKZGNjWXpWQ19Rd09jbDlVVkhIYVZueWJvdlhLUzJyRXhXZm51LVlnOTBFcjJ5c0tOdV9PZ01tQ3FNOURsU0Nmdk5GNVJIV1hNZUd6RVZOSlNCWGJZdTNMZ0xsUVlhakxNdjdvQjFkQnQ5N3FYQm1iN2VFM2t2VXZaLXhwY28wSTBORk1ZV21GTUlqVDNOTEJuVzEwMElQR19pcEV0NQ?oc=5",
+                "pub": "01.02 02:05"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "방산기업·공급망·MRO",
+        "items": [
+          {
+            "title": "Palantir 기업가치 5,000억 달러 돌파·전후 방산기업 생존 전략",
+            "summary": "미 국방부 대형 계약 급증으로 Palantir 기업가치가 5,000억 달러를 넘어섰다. 국내에서는 전쟁 이후 방산기업들의 기술 확보·생존 경쟁을 짚는 분석이 이어졌다.",
+            "links": [
+              {
+                "source": "Yahoo Finance",
+                "title": "Palantir Crosses a $500 Billion Valuation as Its Biggest Pentagon Contract Surges. So What’s the Catch?",
+                "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONWVSTUlRMWdsc0Z3YXBRMTJEdE1hc01kbUlUWTF3Q3RSNENhWFdqUFMzRS15UFpNTEgxVHRzUmRENnktemF2WUVDRjgweVgwSWhOa3ByR2s0V3BIOS1Rd3BwLUhuR1lzV25mZWl2WERTd2FNVDZBNTlNQnVTRzAycERKZzJrZDlGSU1BbXhrUk80ekR0dU83cGp1MkFEempINGNraWR3?oc=5",
+                "pub": "01.01 20:47"
+              },
+              {
+                "source": "매일경제",
+                "title": "전쟁이 끝나고 난 뒤 … 생존을 건 전투에 돌입한 방산기업들",
+                "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1fS0FEem1EV1hOd2RQQWt2Z1FCVGFtUncwSTlwMVVyYkZ5NjBvQlBOb05qVTctWDl1bWE0SFgweWM3SDUxOTd3eVpDRjV2N1B1YkVXS05n?oc=5",
+                "pub": "01.02 05:00"
+              },
+              {
+                "source": "매일경제",
+                "title": "망할뻔한 기업이 '방산거인'으로 … 전쟁은 기술 집어삼키며 커진다",
+                "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE03Qk5DRzc3R1YtT0hvN2hMejEtbEFMUW9YenlGaGdkN0tlU3ZBUEl0UHN3NXNTbVpIMGhqU3ZUZExmT1VUQWNRckVGU0Q4Yy1fX21iVg?oc=5",
+                "pub": "01.01 16:13"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "events": [
+      {
+        "date": "2027-01-12 ~ 01-14",
+        "name": "SNA 2027 (미 해군 수상함 협회 연례 심포지엄)",
+        "location": "미국 버지니아주 알링턴",
+        "desc": "미 해군 수상전력 현대화, 함정 MRO, 해상 무인체계 및 방공·미사일 방어 논의",
+        "url": "https://snanational.com/",
+        "mine": false
+      },
+      {
+        "date": "2027-01-19 ~ 01-21",
+        "name": "IAV 2027 (국제 장갑차량 컨퍼런스)",
+        "location": "영국 판버러",
+        "desc": "차세대 전차·장갑차, 능동방호체계(APS), 지상 무인전투차량(UGV) 획득 전략",
+        "url": "https://www.defenceiq.com/events-internationalarmouredvehicles",
+        "mine": false
+      },
+      {
+        "date": "2027-01-19 ~ 01-22",
+        "name": "SHOT Show 2027 (국제 총기·전술장비 전시회)",
+        "location": "미국 네바다주 라스베이거스",
+        "desc": "소화기·탄약·광학장비·전술장비 및 특수전 장비 종합 전시회",
+        "url": "https://shotshow.org/",
+        "mine": false
+      },
+      {
+        "date": "2027-01-25 ~ 01-29",
+        "name": "IDEX & NAVDEX 2027 (아부다비 국제 방위·해양방위 전시회)",
+        "location": "UAE 아부다비 (ADNEC)",
+        "desc": "중동·아프리카 최대 격년 종합 방산·해양방위 전시회로 지상·해상·방공·유도무기 수출 상담이 집중되는 핵심 행사",
+        "url": "https://www.idexuae.ae/",
+        "mine": false
+      },
+      {
+        "date": "2027-01-26 ~ 01-28",
+        "name": "Military Additive Manufacturing Summit",
+        "location": "미국 플로리다주 탬파",
+        "desc": "3D 프린팅·적층제조 기반 군수·MRO 혁신 논의",
+        "url": "https://www.militaryam.com/",
+        "mine": false
+      },
+      {
+        "date": "2027-02-08 ~ 02-12",
+        "name": "Aero India 2027 (인도 국제 항공우주·방위 전시회)",
+        "location": "인도 벵갈루루",
+        "desc": "전투기·무인기·항공전자 및 인도 현지 공동생산 협력 논의",
+        "url": "https://aeroindia.gov.in/",
+        "mine": false
+      }
+    ],
+    "raw": [
+      {
+        "lang": "KR",
+        "source": "글로벌이코노믹",
+        "title": "브라질 방산 수출 승인액 34억 2000만 달러 돌파...4년 연속 최고치 경신",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcjJ6emxXNTBOcTVVVW9nX3QyeUtCV2xicnNMUnlTYXB6LTR6RTNvejVyLXQ1VEp6SWJjbTlGS3Zud1pBcThFaGN1aXFJSlFLNmpIWHVLTGVPRXplRVd0ckpobmNvNXNuSEs5eTJ2blUzSHN1OURPSFlyei1TSnl3bQ?oc=5",
+        "pub": "01.02 03:24"
+      },
+      {
+        "lang": "KR",
+        "source": "매일경제",
+        "title": "전쟁이 끝나고 난 뒤 … 생존을 건 전투에 돌입한 방산기업들",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1fS0FEem1EV1hOd2RQQWt2Z1FCVGFtUncwSTlwMVVyYkZ5NjBvQlBOb05qVTctWDl1bWE0SFgweWM3SDUxOTd3eVpDRjV2N1B1YkVXS05n?oc=5",
+        "pub": "01.02 05:00"
+      },
+      {
+        "lang": "KR",
+        "source": "머니투데이",
+        "title": "KAI, KF-21 양산 8호기 공군에 인도…올해 목표 100% 달성",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5IdzRrRHp6YUpjaG9QNm1aZk44ajJ3OWVFUFh3WmZoV1dmNmJrcTNjSVc3ZHJoNlREVEh1N0YxcDNFREtsaFk4UTJqWWlXeTg4X0FxUTBtN1VfY2dyVEtXaldfYjc2MGhWdFEwZdIBckFVX3lxTE9ZYWVQczVWM0ZiZ1NnS1ZPNmxfZUIzTVdTbTI2TDVnVGlJVDh6VENmY2QzNjJzVWExazdEeVVEYXd5QXRNQVc5eW40c0l3S3FKWDJWLUNSUFVkTXQtemx0NVI3Q0gzbW1mekNmMHRtVVlrQQ?oc=5",
+        "pub": "01.01 23:59"
+      },
+      {
+        "lang": "KR",
+        "source": "매일일보",
+        "title": "[신년사]김일동 방위사업청장 “차세대 수출품목 발굴…K-방산 제2의 도약”",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9taC00Xzlfb0FyTjE5azRPeGhIMzVJS0RUdGpDdzRJYXlOUnllcE1xa0xKTWpMN01fQWxZZ0FUZlA4bzZRSzVKYjhJU1FobTdaMlRMTmpHem1tOGQ3U2h3Y1l4ajA?oc=5",
+        "pub": "01.01 14:38"
+      },
+      {
+        "lang": "KR",
+        "source": "디펜스투데이",
+        "title": "[글로벌 방산] 슬로바키아 공화국 수립일: 후보에 다시 오른 K2, 조건은 레오파르트보다 30% 낮은 가격",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9wZEJnc2ZCUkh3X3FQYndzdnFLTDlEX0g0TzRtb0hObjdSZEpDeW5IVjJLTWpqdUFtNnZwYkFkREszSHJQSWtnNTg1ZGhIWVhmSUFlRXJYOUwxRHVJUkxFcGJseFZ3WHFKTzJRdHh3?oc=5",
+        "pub": "01.01 19:41"
+      },
+      {
+        "lang": "KR",
+        "source": "연합뉴스TV",
+        "title": "[신년사] 방사청장 \"K-방산 제2 도약의 해로…핵추진잠수함 빈틈없이 관리\"",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBaZVVjQy1SVjRINVR2YWFmbkJQbndRallrVEI4UnlxSm5pQTBpSW1DWEhWb1lwT2NWNC1wbU1EczJQWDB2TEJTOGRkaHFLUGluQVpRQ0xyZUtUNTh1amlJQk5wbFNfVkU?oc=5",
+        "pub": "01.01 09:32"
+      },
+      {
+        "lang": "KR",
+        "source": "경남신문",
+        "title": "KAI ‘KF-21 8대 인도’ 완수",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1CX3I2Sm13ZlRLSGx5Z0xXUUoyRjB5VlZPY1hqc0JSbmVrbW9NTzdqQzlnRU1FcjRmWFlIWEUwTXRldldRZ2VZYmswNUp5a3VNRFpWN1dBSEE4bFJBb25fZVdIZjRGM0E3MTl3?oc=5",
+        "pub": "01.01 14:51"
+      },
+      {
+        "lang": "KR",
+        "source": "한국소통저널",
+        "title": "(최인식 AI경영이야기) 한국·일본, 나토 20조 방산시장 격돌…승부는 무기가 아닌 국가 신뢰다",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9hUnpJV1dmalN1dUw1OUlTWWNUVkdubUVDSUNOdWdEYXptZUVtaTNDVGwtTmV5UE5SRm81SmdSRVIzd0tmZmdaaExSSlZsRDFyc0tGMUt6eFlfYlpGYjRwSjF3MTNPTVJP?oc=5",
+        "pub": "01.01 22:53"
+      },
+      {
+        "lang": "KR",
+        "source": "한국경제",
+        "title": "방사청 “핵잠·KF-21 빈틈없이 관리\"…보훈부 \"민주유공자법 하위법령 마련\"",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5kRXBwdVhjUEstaUNNRnNfZndDcFAtemRjQUkyXzBkSDU1N1NnMlNUM2ladUdhY1lUTTExRWFVX29lSnoxTHdmeHY5RjZMdkEtRzJCSDdlZmlvdw?oc=5",
+        "pub": "01.01 10:16"
+      },
+      {
+        "lang": "KR",
+        "source": "한국신용신문",
+        "title": "현대로템, 3.3조 개량 승부수…'드론 잡는' K2 가디언 공개",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1YMmUxMHZfSXhZZFZPMllrdl9yaVJYQVFjdDlMdUs3cEhZUnQ1WjAwVThaRlFqcFF0ZXhIbGxwUDBMd2ZXbHVmTUUxZDJVN1pUOFNYYkNkNDcweGx1X0gyQWJ3ZzVTNXVqdURR?oc=5",
+        "pub": "01.01 17:49"
+      },
+      {
+        "lang": "KR",
+        "source": "지디넷코리아",
+        "title": "KAI, KF-21 8대 인도 약속 지켰다…개발비도 1.2조 절감",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5VeGNWbUdKdFFucWdGSUJ6OXM3R2g5LXBOZlhONExHOEI5RmwwYWRYaE9FVVJLdkFxWU5rbGQ5OENmUEhsSXR2cVVfSW1Mdm5vZWNOYTBB?oc=5",
+        "pub": "01.01 13:05"
+      },
+      {
+        "lang": "KR",
+        "source": "이뉴스투데이",
+        "title": "[신년사] 방사청장 “K방산, 제2의 도약 위해 역량 하나로”",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE04Z2ZjNG5PZmYtNFQ2TzllYWxLZkRPR19nVjlxTWNoUWRLNVBZWHU0SHh4c2F5cS1DMHFmbnVWZnY5MDU0ek8zSzA2WnJrQUlnUVRSRVVGMDl0cXhxREtnaUs2S3NfaHlxcmcxQ0NiUTPSAXRBVV95cUxNTUlncjB5Nm9EdHczNkl3U3VKbVV6QnAxa0Y1emMxX1ZZUHppUml0ZXllS0dtZXZvbHNEVS1nWG5OMVN6S1dFMnBuZFgwckszY05Mdjd6bVJqa1RqNktPNURQdzUzRmJHVFlvN1hLT0Q3WUhJTw?oc=5",
+        "pub": "01.01 16:03"
+      },
+      {
+        "lang": "KR",
+        "source": "팍스경제TV",
+        "title": "김종출의 KAI, KF-21 8대 공군 인도 완료…'양산 첫 해 목표 100% 달성'",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA1YmpNcUI3dzRiWWtTcFZ1SDI0ekkwcjRub3hBNFRRc2d4bmpJaW5TWXM2bkdTZUhvMF9SbHlmbURzb0JEcWtCOW0wMlI0LTJPX213djg3VFA1bFhvaFRmaThuRHVqUndK?oc=5",
+        "pub": "01.01 11:56"
+      },
+      {
+        "lang": "KR",
+        "source": "뉴스로드",
+        "title": "[신년사] 김일동 방사청장 “100대 무기체계 공급망 조기경보체계 조속히 완비”",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1yQzNPSmYxMGVvN28xSW9FdTFORzNSWkF4bXJ5V1ZMU0NjRHJqTlNwWC1XOEpRTTktRmhkeVRKckFacF9RdW1ZSEU1U0NmRHhhQllTQTBVS3VLMDZsdTRFNDlUTkl2TTFILUp30gFvQVVfeXFMT2x4eUoweW0xcmdmRXlBZUpnLWw0ZThaU2FFRFQ4VXR1dHEzamRkWl9aVFBFdERIUU1nQkZCclY2S2lEbE9YemZsVWZaOXFWRlgyT05mX3I3ZERPVG9oc3NnWFRRUFQ0Z3lpanBsMzFr?oc=5",
+        "pub": "01.01 20:24"
+      },
+      {
+        "lang": "KR",
+        "source": "굿뉴스365",
+        "title": "논산시, 방산·딸기산업 새해 도약 다짐",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1aWXdScmFqZ0huREc0SXhaNkVSV3I0Q1RRYV9JU0tIRFpUb0ZybDVla1R1Z0UwQ0ZGUGZUbmNWU3NqWDRTQ1Azc25rYUJhWVFfVEVyZA?oc=5",
+        "pub": "01.01 13:49"
+      },
+      {
+        "lang": "KR",
+        "source": "글로벌이코노믹",
+        "title": "베트남 비엣텔, 자국 설계 첫 헬기 VT-H1 비행 성공...방산 자립 첫발",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOWmZDQktmeGxweEJvcTN5c0o3VUVGYVNuVERLSzd4em81c010TUtNSWQzS1VzNEZNdHkzazdvdW1qbHJmZmI5d1RRWjF4QUpKbmxkTzlPZnZXazU3eGdsMU9RUk9lRDFTYUxud1JDYWc0YWZpNkxjYlN4Yk43SkxmLUJ3?oc=5",
+        "pub": "01.02 03:26"
+      },
+      {
+        "lang": "KR",
+        "source": "머니투데이",
+        "title": "한화에어로스페이스, '개량형 K9' 개발 완료…내후년 본격 양산",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ONFhPVWt2Q3p2bTNKc3ZoT1AtcVFsMWpNSVBlYlVhaHEwNTNDZmxvTGtDemxjU2dETlBwTXA4ZkFLLVVPTzlyRzlRY0VlUDRQX2RzeGFRWUlXUFloVUdWUUloOTlCM0JKcFVGQ9IBckFVX3lxTE0yUDVYVTdCRkNvS3NMTms4bGlOWW1kZ0dFVUJBUUJiNkJyRGl2d3VYdWwtU2Y2OXJyeG9vc3Vwa3RWc0UwZEQtX2w4ekN6MEE0ZHZfZ2NteWJaVXlXcF9QcjVXbnBlX240cnVHQ29kZ0pfUQ?oc=5",
+        "pub": "01.01 14:49"
+      },
+      {
+        "lang": "KR",
+        "source": "글로벌이코노믹",
+        "title": "KF-21 팔아도 미사일 시장 놓치면 반쪽 성공…한국 방산의 다음 승부",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOTHU1TVg5LTJ1WmVQTUJlcjVSUjgxdXB2YldlUkJDYWlRdzNIdi1QazlUOGlVdjlsMTk0TUdGcDNfVnFZdjE3Y0xGN0RpMzRMUFI2TFVIQ21wWTNfM2hyOVRMQ3d6UFJsQldKckdTU2tvQjByOGtSUnhpNE5OU0pJelMtTXk4dw?oc=5",
+        "pub": "01.01 15:03"
+      },
+      {
+        "lang": "KR",
+        "source": "아이뉴스24",
+        "title": "김일동 방사청장 '안주 말고 방산 4강 준비'…국방첨단전력사업법 제정 촉구[신년사]",
+        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9oVWVCMUlPckdlSERlb1lIY3RQMVVWZVE4aHpXSDgzQ01ub0pJemk3NWhGMDlsSGp0QzNsVlZ1UDloTnY3ckNvbU9nUTY?oc=5",
+        "pub": "01.01 10:31"
+      },
+      {
+        "lang": "KR",
+        "source": "매일경제",
+        "title": "망할뻔한 기업이 '방산거인'으로 … 전쟁은 기술 집어삼키며 커진다",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE03Qk5DRzc3R1YtT0hvN2hMejEtbEFMUW9YenlGaGdkN0tlU3ZBUEl0UHN3NXNTbVpIMGhqU3ZUZExmT1VUQWNRckVGU0Q4Yy1fX21iVg?oc=5",
+        "pub": "01.01 16:13"
+      },
+      {
+        "lang": "KR",
+        "source": "서울경제TV",
+        "title": "[신년사] 손훈모 순천시장 “방산·우주·반도체로 미래경제도시 도약하겠다”",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5idXBZQTUzb015ZjBTMFRETlVUYVhzUWFRNHctSzUyMzB3MWkxRWl1cWpPSHI1SHBOdnBGZFViRjNKa0Y5QXRPVXAyOF9jd2htTzNLSGxuV3RBRDI4U3Zmb2FNdUc?oc=5",
+        "pub": "01.01 08:30"
+      },
+      {
+        "lang": "KR",
+        "source": "아시아투데이",
+        "title": "김종출 KAI 사장 “ 올해 매출 6조 목표…2030년 11조 돌파”",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE82Y05tRGhBMXdEcjRSMjVNeFFGTlhMQjNtZFdZalhyb04xcjl1SXpGaHBBWU5rWm1MSUdiNEV5TThvSUxEeVZhU0xEOVlwM0hjcVpWWWZ0UHF4UXVDb1pBUmIxdy1zUnJBanJxcU9R?oc=5",
+        "pub": "01.01 07:00"
+      },
+      {
+        "lang": "EN",
+        "source": "Axios",
+        "title": "U.S. intelligence chiefs warn of Cuba's growing drone capabilities",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTVNXU3ZZWVpyWVRoNnd3SkI5d1RYNEJadW5BOTJTOGdUektzVUNGRWlNU09laS1oYXh4OTB3ZDE0YzI2SE5jWUwtd2x0aUxvNDhqSkJkbVc0TG9meEhTNXVzNnJLYjUtdVdTWF9kaC1jeWR0YVZEd1A4eHQ2ZHRhWV83WEU5Vl9qNnRvSkln?oc=5",
+        "pub": "01.02 01:43"
+      },
+      {
+        "lang": "EN",
+        "source": "Reuters",
+        "title": "Cuba says drones built at bombed military site were strictly for defense",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNYUg0MmlMWjBLY0MtRDhvOG0zd3pCMy1kN2Ita0dEQjRsZ3k2M3VEd2VSTkFGeXhQZE1mcjZVX1J5aXlzbkw4UGw0ekJNOS1NQW0tUXZ6eUFwRU1XeWNMLWVWODRYOVBZbzJ4cFIxUndlRGtKaFQ2eFhBNmdjNE1lMlhURHk4UGRRYmlFWWprY2dLTTBXd052R093OWxBM2l0RWg3cFZZWEtGS0hpdVZ3Vk9pZzQyX3QzNWgzVkVGNWZ0UlRBSG5v?oc=5",
+        "pub": "01.02 02:51"
+      },
+      {
+        "lang": "EN",
+        "source": "South China Morning Post",
+        "title": "Cuba and Nicaragua depending on China for drone systems, US intelligence says",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNOGt6Rk5jZExIS3dab25NaUU1WmFuY0FuQkFhZjF5akRxUWdRTDhKMmJiVmc3cGc0MXZVdVpwVjl4aVA5Z0s5Z3RjU1l2QkZpalZaclU5em4xeWYyQlRCSi1TbS1sVVB0MDhhMTF3SVdrbl84dTBudXNTOVd6QUVkLUJ1Y2RTSWh1Y3JqVTlNVTRoYXhYVFBvR2tBc1hYekpZeGdaaWM5UzBxV2FfNy1OY0k5NDE2RGpGUk9QSlBBT1B0bWNi?oc=5",
+        "pub": "01.02 02:57"
+      },
+      {
+        "lang": "EN",
+        "source": "Facebook",
+        "title": "NBC 6. . New images show the damage to facilities targeted by U.S. strikes in Cuba. The Cuban government also confirmed that it was manufacturing drones and acknowledged that the photos released by the United States were authentic.",
+        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNTzQ2TDJMOHRacURpR3lfM2RIZ1VHYmd5aVlFam4tN2dNQzFUTm16dVZSTHo3c2pyNklFaWRZM0xtQlp3NTdfbFJJV1NGbGZIS3pVOTU2ck5MZEdkUWR0SV9OaVpYdG54aE8tTTRIM0VWaE5EZnpMLWZMV0p0VWZuNW5GYnYtWEhhaVdremdxaExXeGw4WEpsRHMyVm0tR0JLbUszb09ESXUwZXFoYnRQZDZkT3E0QUs3YzdIZWhlNG1IOTg5SUZHRXBxN195RHlwY0FmeWhqOUljRE45aGhlbw?oc=5",
+        "pub": "01.02 04:40"
+      },
+      {
+        "lang": "EN",
+        "source": "WPBF",
+        "title": "Palm Beach missile defense systems receive extended stay as Caribbean security alert is issued",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPeDlnQVlEOExjbUVqUU5UdTVIQ0YzU2ZBUVRFLUZ1REJiN3BpdU5OTjM5T2RjNjdmVF9nWW1VUkpQazlSZmNRV0hyQlJXRU4xdUdYajlQY2FENlcyY0VpTThIR0R2TkdqU29vVlhPZGNCUG9DdHlGMlAwUHd0dlZlVFVmZEppNFE?oc=5",
+        "pub": "01.01 18:28"
+      },
+      {
+        "lang": "EN",
+        "source": "شبكة يافا الإخبارية",
+        "title": "US Intelligence Warns of Cuba's Growing Military Drone Capabilities",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5BekU5dUl5MDdIQkpTOTlXRWM4Q1N2c3htU3Z5U0R5MFhCMjdEb1UyeklKbHI2anF4cDRud2R1d1djWkNxTk1HakEtSi1FRTJw?oc=5",
+        "pub": "01.02 04:04"
+      },
+      {
+        "lang": "EN",
+        "source": "DroneXL",
+        "title": "DOJ Calls Pentagon's Drone Defense 'Inadequate' in Trump Arch Appeal",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZ21PUmtvV2RtdlNoTGw2YzJZam5pQXVEUE1aVS1WYmRxT2o4VWJDUVVXZ19ORVJLZjkyUnY5dzNWREE3QjRkNDhtYzREOGItX0VHbExrUjBGd0hlVlM4d2lqc1YzVFgtZ1YyMXl6YTU1LUJVZ0V1WFdvSHRnZnBCUXUzWWJEQU5UVTR2Z1NVSmdYcDJSZVYxWllR?oc=5",
+        "pub": "01.02 04:51"
+      },
+      {
+        "lang": "EN",
+        "source": "CBS News",
+        "title": "Cuba says drones made at military site bombed by U.S. were \"purely defensive\"",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQczVwTDFEOE0teTdkaWsxRGNNVWZ4eXIwUUUzN2NURW5pN1ZEWWpVOGpKMHVMbmh0NWxEdHJwSnBvYzJiSUNIS3RpUHBZc0pRWmhOR21NZ1Y3bzJsYzlYekp4WnAyc3RyRDI2WjZad1MyaDBwZnRtc0Uyak15ckJwekZBRQ?oc=5",
+        "pub": "01.02 03:11"
+      },
+      {
+        "lang": "EN",
+        "source": "Centre Daily Times",
+        "title": "Cuba, Nicaragua depending on China for drone systems, US intelligence says",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1ERVhweENxTTVGcW9rLWJ1dmdlUHV3ZHpGandLN3RfdUhfYVdTRWE2U2FrZ3RVSUFBbmxTTmJweEhQcEtWMTFVemJWWG9QUk9aVjZpOXAwaDlLMFg5blhqbzdvVWR2QjFjeEJrNVMxYVVjSkxJb19Jb3pDZEdIZw?oc=5",
+        "pub": "01.02 01:43"
+      },
+      {
+        "lang": "EN",
+        "source": "BBC",
+        "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5FSTU2dERlYWh2RTNTaEYxWkdvdkozZmZ6S3hOUlBtUHo5VEFldzlVaWRER2lYX3pvQkJLYkJONHRHVHhuWmwxem13RkxkSkRuRThYeHpnMHItejA?oc=5",
+        "pub": "01.02 03:18"
+      },
+      {
+        "lang": "EN",
+        "source": "Al Jazeera",
+        "title": "Cuba relying on China to develop drones, US intel assessment claims",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNb3VSdlVHdFFpako0ci1iM3hzMGlPSGtSRE94OW14RHpkT1FvVjBJLUhDeWVVV0d6dWxFUk0yOWhfRS1LTkd2LVZnVU51TmYwd01HY3M4UUlnTHZYUkN4VXJXZzNKdGliazJFQjVJaG1YMjNXalY5OUN4REpfamJHcWFOUExac1Y2eFN2Qnc0YkRsa0JjUFA0TmFnbHktLVNJckYzTVJtd1JHeVdJU0d1bkI4UdIBuAFBVV95cUxQcXpib0NmZGdvWFdSbmtZMVBtQ2lTSWNUZlBzeHFmQVlLRGZaT2RWV1BXS05PWlgyOVV5WHFoMVAtTUNKVGRYRFp0U053eEZtUEdKVTFrdFBvVW1PMzRKamVlRnVDWEtSY0NsVHlmeEVzWUJETXRtQkNXeElTT2YxLUtxbnhVYjZ3c0JuWjYzRXVRWHdabjlIcmlzRFhlTjF6RGtFNHpUYVVyMU1rSE0wd1lhLXgwR2JL?oc=5",
+        "pub": "01.02 02:42"
+      },
+      {
+        "lang": "EN",
+        "source": "UNITED24 Media",
+        "title": "Poland Confronts Moscow With Photographic Evidence After Russian Drone Crashes on NATO Territory",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZGo3Y3NESHVNUGlaM0JxMkFzSVlHeXU3VjVqeXd2VTVZdmFiWDU1bmU4ZGkxbW5QY1pNdXI0VGFtVFZRaE0zOUhwOGJTTzJnajAtWjVoUlN1dVo0dHRodG5HODVBaWFRc3BHNGNOTHFlb2RoVF94dkJGNDcwZnBjUHd1b2pIdktLRkFxQmlrbXh3ZlJuSmUxU09jcHVoYmwtQ1BraldEZ1JxNUJFUTRSVV9UQnk4TXQzUlZBbm13ZWNpOWxWMFFFNklEZHh2Smc?oc=5",
+        "pub": "01.02 02:33"
+      },
+      {
+        "lang": "EN",
+        "source": "Yahoo Finance",
+        "title": "Palantir Crosses a $500 Billion Valuation as Its Biggest Pentagon Contract Surges. So What’s the Catch?",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONWVSTUlRMWdsc0Z3YXBRMTJEdE1hc01kbUlUWTF3Q3RSNENhWFdqUFMzRS15UFpNTEgxVHRzUmRENnktemF2WUVDRjgweVgwSWhOa3ByR2s0V3BIOS1Rd3BwLUhuR1lzV25mZWl2WERTd2FNVDZBNTlNQnVTRzAycERKZzJrZDlGSU1BbXhrUk80ekR0dU83cGp1MkFEempINGNraWR3?oc=5",
+        "pub": "01.01 20:47"
+      },
+      {
+        "lang": "EN",
+        "source": "Hoodline",
+        "title": "Pentagon Drone Buildup and Swarm Forge Pilot Test Explained",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSTBxWENpMjBQeEYzd1c3UkZJNUpuNy1nWmJrYjVwbmdTR3A5U0s4WHRfQzl3eVZTTkw3WFJ0U3RNLVhWa0diaHJqazMyU3hZdWwwTGduU1czYmxtZnZNRWhwclVwNnZTbnVEc05tSm1ONnZkdl9IRWQ3N1pKQm5TaGxrejJpQ2x5R3hVYWs3Ukd6MnZ2Rmx3dWJlNXRrZnlQWUduZEY5SzZHOW5HLTNOdQ?oc=5",
+        "pub": "01.02 04:41"
+      },
+      {
+        "lang": "EN",
+        "source": "Florida’s Voice",
+        "title": "Trump invokes Communist Control Act over Cuba ties as intelligence chiefs detail island's drone buildup",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZjlzYUUydE9xSThheXRtWEgtZzBwQlltemE4azBIeHpxWFpyZWNoQWlvcW1UUDQ0OTBHVlZ5YVdJMEh0V29FTTdycFpQcklwX282NnBldUVYWWl2b3poVUhzdzc4OGQ0dmhRTVVWUzF1OHdubWdwa3JDWUZubFpzSUMtaEl1enJsNGhsTjFMZXJ4Ykp3MGpsQUxad2xwcmsyblBDMVY5TGJLRTFnbVdaeVBjSEVmVTJnZVd6VkZyYmdFQ1dZc3c?oc=5",
+        "pub": "01.02 03:35"
+      },
+      {
+        "lang": "EN",
+        "source": "UkrMedia News",
+        "title": "Finland joins NATO joint air defence network after Kh-101 missile incident",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9wU012MGtqSW5TZ2RtOUhLT0VuZV9jcHVFQlZzempqWlphV0pqcDdUX01DbTVCTmVIV1k1cDB5QmdyTHA3bDdVUkNWWFlCZi00cERQX3JBM05PYUhBSF9fbFNQN3JPdWZoTHI4WlIzd2RqeE5yZXRHc3NHc0dnOEk?oc=5",
+        "pub": "01.02 04:51"
+      },
+      {
+        "lang": "EN",
+        "source": "RBC-Ukraine",
+        "title": "Cuba enhances drone military capabilities - US intelligence services",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNm5wYUNPaGU1Z2ZMQ3BVRVFWMV9kUklBU1h0bnpiTXBCbFNkUm9IdmJ3cV9WQ2pUUGZKVkpjV0FRV0ZGUEdTRTdPcnNJN2M0b1ZHaVdneUpHUkxtUktQWWV2WWhxd0dRZWJiaDNVbU1DUmxoOXNWdmJZVGpJcDEycENZOUR0aVYxWjUtZWJlamlLV28?oc=5",
+        "pub": "01.02 03:25"
+      },
+      {
+        "lang": "EN",
+        "source": "The Kyiv Independent",
+        "title": "What Ukrainian-Norwegian Desna air defense system could mean for Russian strikes",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZE9oV2RPZUwxV0lsM3JHaVZQSW5pV3J5ZGhtSFpSYklnN0dyMTZLUjNVWVdOakZiYXpSbjktWUczRlM3eGxTSlFrQnVCbkV0UjMzOFg1UnQ0WkYzejhkXzZkY1BfZFd2VGx3UWRkZU1UUEtpNnE0U0NNelMyRUsxVWFpRVM0dXNUdTdwR0NRRW1oSlJhOHZLUk0yV2xfd1VfT2VqclJrTW9Db0U0WFE?oc=5",
+        "pub": "01.01 23:55"
+      },
+      {
+        "lang": "EN",
+        "source": "The Jerusalem Post",
+        "title": "US intelligence. says drone threat to US soil increasing",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBWSDR0V2NSN0pzZTh1b29Sc2YySU40NFJWUjMyWVVUZV9jWWc1dWxCN3d1THZrYnJaWjhibFRWWUJXaDZiSE9ZSWRhMWxwdUZHeDV6RG1GR2EzUHpLTEdJ?oc=5",
+        "pub": "01.02 00:42"
+      },
+      {
+        "lang": "EN",
+        "source": "Washington Examiner",
+        "title": "Intelligence chiefs warn that China and Russia aiding Cuba with drones",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNMy1pbENhZWZSdmhwMFJsUmxRSUl6QU4taFdKT0pwYlFVTnF6TDlaQk5nWVYwUHk4bjlOVFMzaE9ybzdqMHhxX0pxS3B5SHp5bHI0VFgtbUE0UzY5R2d5cXNZbUkxNWNaZDlLaWQyUmhMM3pLZkppY1RSb095ZFlUVEhyaUpRV2JUMkV4bTN2RmE3WFJYWm9Hck9lb2ZncWZSTHozX1BmNlVEeGkxSU9nbmd5ZGpiQ3c5d3hLVllELXNVLXNxNms5UGNicTNUSjM4?oc=5",
+        "pub": "01.02 03:06"
+      },
+      {
+        "lang": "EN",
+        "source": "Zona Militar",
+        "title": "As missile deliveries are delayed, Ukraine reaches new agreements to strengthen its air defense",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPVVI2MXNjcU5FUzhkOXJ4WmZZN0xTNlJpcjRpTDhfM0NucktRUUVrNVFHVjhRRDNKZGNjWXpWQ19Rd09jbDlVVkhIYVZueWJvdlhLUzJyRXhXZm51LVlnOTBFcjJ5c0tOdV9PZ01tQ3FNOURsU0Nmdk5GNVJIV1hNZUd6RVZOSlNCWGJZdTNMZ0xsUVlhakxNdjdvQjFkQnQ5N3FYQm1iN2VFM2t2VXZaLXhwY28wSTBORk1ZV21GTUlqVDNOTEJuVzEwMElQR19pcEV0NQ?oc=5",
+        "pub": "01.02 02:05"
+      },
+      {
+        "lang": "EN",
+        "source": "The Defense Post",
+        "title": "Israel Puts Upgraded Iron Dome Through Drone, Cruise Missile Test",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQnM5TGhzQklleGpTOVRkdVlpdnYwUXlzdXZraDBfdVJDWUVmSE0yQlpJWC1hV19uejNmYUxmTzNraWJGS2hTSDlIV1ctSXBGZ2Z1c0RGUWJMU1Y1ZVdONXRHTFB3eXQtanRJUWpueExfbUpEN1llcWZQZnhPSFZnUzlnRXNyb28tVzRVcUZEQk9lM2tLbEtIRmZFMWMzZ2w1UXduVjhB?oc=5",
+        "pub": "01.01 20:35"
+      }
+    ]
+  },
+  {
     "date": "2027-01-01",
     "label": "01.01(금)",
     "title": "01.01(금) 방산소식",
